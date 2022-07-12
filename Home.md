@@ -1,0 +1,742 @@
+Welcome to the ArXiv wiki!
+Post on interesting papers daily, mainly focus on the interest of myself.
+# 2022.07
+https://arxiv.org/pdf/2207.04322.pdf
+Virial masses of late type galaxies from the SDSS DR16
+A. Nigoche-Netro1⋆, E. de la Fuente2,3∗, R. J. Diaz et al.
+we calculate virial masses of a sample of approximately 126,000 LTGs from SDSS DR16 using effective radius and velocity dispersion of stars/gas. The calculated masses were calibrated using a sample of spiral galaxies with velocity rotation curves.
+secondary parameters: Sersic index n, concentration index and colour of the stars.
+
+https://arxiv.org/pdf/2207.04152.pdf
+The merger fraction of post-starburst galaxies in UNIONS
+Scott Wilkinson1★, Sara L. Ellison1, Connor Bottrell2, Robert W. Bickley1, Stephen Gwyn3,
+Jean-Charles Cuillandre4, Vivienne Wild5
+Post-starburst (PSB) galaxies are defined as having experienced a recent burst of star formation, followed by a prompt truncation in further activity. Merger fractions of PSBs represent an excess of 3-46× relative to non-PSB control samples. Our results demonstrate that mergers play a significant role in generating PSBs.
+
+https://arxiv.org/pdf/2207.03984.pdf
+A direct measurement of galaxy major and minor merger rates and stellar mass accretion histories at z < 3 using galaxy pairs in the REFINE survey
+Christopher J. Conselice,1, 2 Carl J. Mundy,2 Leonardo Ferreira,2 and Kenneth Duncan2
+over 0 < z < 3 major mergers with mass ratios greater than 1:4 occur 0.85+0.19 times on average, while −0.20
+minor mergers down to ratios of 1:10 occur on average 1.43+0.5 times per galaxy.
+minor mergers are over predicted in Illustris and in semi-analytical models
+
+https://arxiv.org/pdf/2207.03872.pdf
+Investigating the link between inner gravitational potential and star-formation quenching in CALIFA galaxies
+V. Kalinova1, D. Colombo1, S. F. Sánchez2, E. Rosolowsky et al.
+the relation between rotation curve shape and galaxy star formation/quenching.
+
+https://arxiv.org/pdf/2207.03968.pdf
+Do minor interactions trigger star formation in galaxy pairs?
+Apashanka Das1⋆, Biswajit Pandey1† and Suman Sarkar2‡
+We analyze the galaxy pairs in a set of volume limited samples from the SDSS to study the effects of minor interactions on the star formation rate (SFR) and colour of galaxies. 
+Control stellar mass, redshift and local density, minor interactions quench galaxies in the present Universe.
+
+https://arxiv.org/pdf/2207.02906.pdf
+Dark Matter Halos and Scaling Relations of Extremely Massive Spiral
+Galaxies from Extended HI Rotation Curves
+Enrico M. Di Teodoro1,2★, Lorenzo Posti3 et al.
+We present new and archival atomic hydrogen (Hi) observations of 15 of the most massive spiral galaxies in the local Universe
+(𝑀★ > 10^11 M).  the stellar (and baryon)-to-halo ratios M rises monotonically with 𝑀★ and 𝑀h.
+n discs grow by relatively smooth and gradual inflow, isolated
+from disruptive events such as major mergers and strong AGN feedback, in contrast to the more chaotic growth of spheroids.
+
+https://arxiv.org/pdf/2207.01624.pdf
+Testing the Limits of AGN Feedback and the Onset of Thermal Instability in the Most Rapidly Star Forming Brightest Cluster Galaxies
+1 1 2 3,4,5 6
+Michael S. Calzadilla, Michael McDonald, Megan Donahue,
+This implies a close connection between the multiphase filaments, the thermodynamics of the cooling core, and the dynamics of X-ray bubbles.
+
+https://arxiv.org/pdf/2207.01968.pdf
+Lessons from the massive relic NGC 1277: remaining in-situ star formation in the cores of massive galaxies
+N. Salvador-Rusiñol1,2, ★ A. Ferré-Mateu1,2,3, A. Vazdekis 1,2, M. A. Beasley1,2
+Near-ultraviolet (NUV) spectroscopic studies have suggested that passively evolving massive, early-type galaxies host sub-one percent fractions of young stars in their innermost regions. 
+a 0.8% mass fraction of young stars in the centre of NGC 1277
+
+https://arxiv.org/pdf/2207.01807.pdf
+Emergence of a new H i 21-cm absorption component at 𝑧 ∼1.1726 towards the 𝛾−ray blazar PKS 2355-106
+Raghunathan Srianand 1★, Neeraj Gupta1, Patrick Petitjean et al.
+
+https://arxiv.org/pdf/2207.00031.pdf
+The Giant Metrewave Radio Telescope Cold-HI AT z ≈ 1 Survey 
+ADITYA CHOWDHURY,1 NISSIM KANEKAR,1 AND JAYARAM N. CHENGALUR1
+We obtained high-quality HI 21 cm spectra for 11,419 blue star-forming galaxies at z = 0.74 − 1.45
+
+https://arxiv.org/pdf/2206.15443.pdf
+Inferring dark matter halo properties for HI-selected galaxies
+Tariq Yasin,1★ Harry Desmond,1,2,3 Julien Devriendt,1 and Adrianne Slyz1
+We set constraints on the dark matter halo mass and concentration of ~22,000 individual galaxies visible both in HI (from the ALFALFA survey) and optical light (from the SDSS). 
+ This is achieved by combining two Bayesian models, one for the HI line width as a function of the stellar and neutral hydrogen mass distributions in a galaxy using kinematic modelling, and the other for the galaxy’s total baryonic mass using the technique of inverse subhalo abundance matching. 
+
+# 2022.06
+https://arxiv.org/pdf/2206.14544.pdf
+A baseline correction algorithm for FAST
+De-Jian Liu1,2, Ye Xu1, Ying-Jie Li1, Ze-Hao Lin1,2, Shuai-Bo Bian1,2, Chao-Jie Hao1,2
+we proposed an algorithm that combines fast Fourier transforms and extreme envelope curves to automatically correct the baselines of FAST H I spectra and remove standing waves from the baselines.
+
+https://arxiv.org/pdf/2206.13533.pdf
+The Arecibo Galaxy Environment Survey (AGES) XI: the expanded Abell 1367 field
+Data catalogue⋆ and H i census over the surveyed volume Boris Deshev1, Rhys Taylor1, Robert Minchin2, Tom C. Scott3, and Elias Brinks4
+ To measure the effects that different environments have on the H i content of their constituent galaxies.
+high environmental density, high H I non-detection fraction.
+
+https://arxiv.org/pdf/2206.11915.pdf
+Formation of S0s in extreme environments III: the role of environment in the formation pathways.
+Lodovico Coccato1★, Amelia Fraser-McKelvie2,3, Yara L. Jaffé4, Evelyn J. Johnston5, Arianna Cortesi6,7,
+Diego Pallero4
+It is well established that there are at least two main channels to form lenticular (or S0) galaxies. The first, which we name "faded spiral" scenario, includes quenching events that led to consumption or removal of gas from a spiral progenitor. The second, which we call "merger" scenario, includes merger-like events and interactions between galaxies. 
+
+https://arxiv.org/pdf/2206.09940.pdf
+Mapping H i 21-cm in the Klemola 31 group at z = 0.029: emission and absorption towards PKS 2020-370
+E. K. Maina1⋆, Abhisek Mohapatra,2 G. I. G. J ́ozsa et al.
+
+https://arxiv.org/pdf/2206.08399.pdf
+Cold Gas Reservoirs of Low- and High-mass Central Galaxies Differ in Response to Active Galactic Nucleus Feedback
+HONG GUO   ,1, ∗ MICHAEL G. JONES   ,2, ∗ AND JING WANG   3, ∗
+Our result suggests that low-mass and gas-rich AGN host central galaxies would first form dense cores before AGN feedback is trig- gered, removing their neutral hydrogen gas.
+
+https://arxiv.org/pdf/2206.08878.pdf
+BUDDI-MaNGA II: The Star-Formation Histories of Bulges and Discs of S0s
+Evelyn J. Johnston1★, Boris Häußler2, Keerthana Jegatheesan et al.
+
+https://arxiv.org/pdf/2206.07763.pdf
+The ALMA REBELS Survey: The Cosmic H i Gas Mass Density in Galaxies at z ≈ 7
+K. E. Heintz ,1, 2 P. A. Oesch et al.
+a recent calibration of the [C ii]-to-H i conversion factor
+
+https://arxiv.org/pdf/2206.06548.pdf
+A slow lopsided bar in the interacting dwarf galaxy IC 3167
+V. Cuomo,1★ E. M. Corsini,2,3 L. Morelli,1 J. A. L. Aguerri,4,5 Y. H. Lee,6 L. Coccato,7 A. Pizzella,2,3
+C. Buttitta,2 and D. Gasparri1
+infer that the formation of this bar was triggered by the ongoing interaction rather than to internal processes.
+
+https://arxiv.org/pdf/2206.07062.pdf
+SDSS-IV MaNGA: pyPipe3D analysis release for 10,000 galaxies
+S.F.Sa ́nchez,1 J.K.Barrera-Ballesteros,1 E.Lacerda
+The article provides details on (i) the performed analysis, (ii) a description of the pipeline, (iii) the adopted stellar population library, (iv) the morphological and photometric analysis, (v) the adopted datamodel for the derived spatially resolved properties and (vi) the individual integrated and characteristic galaxy properties included in a final catalog.
+
+https://arxiv.org/pdf/2206.06374.pdf
+The Lyman Alpha Reference Sample XIII:
+High-Angular Resolution 21cm HI observations of Lyα emitting galaxies
+Alexandra Le Reste,1 Matthew Hayes,1 John M. Cannon et al.
+We present observations of Lyα and 21-cm HI emission at comparable scales with the goal to qualitatively investigate how the neutral interstellar medium (ISM) properties impact Lyα transfer in galaxies. 
+
+https://arxiv.org/pdf/2206.06330.pdf
+On the H I Content of MaNGA Major Merger Pairs
+Qingzheng Yu (余清正)   ,1 Taotao Fang (方陶陶)   ,1 Shuai Feng (冯帅) et al.
+ a sample of 66 major-merger galaxy pairs and 433 control galaxies from the SDSS-IV MaNGA IFU survey.
+ the H I gas fraction of major-merger pairs on average is marginally decreased by ∼ 15% relative to isolated galaxies, implying mild H I depletion during galaxy interactions.
+
+https://arxiv.org/pdf/2206.05913.pdf
+The ALMaQUEST survey. VIII. What causes the velocity discrepancy between CO and Hα rotation curves in galaxies?
+YUNG-CHAU SU   ,1, 2 LIHWAI LIN   ,2 HSI-AN PAN et al.
+We compare the CO(1-0) and Hα kinematics in 34 nearby galaxies, selected from the ALMaQUEST and EDGE-CALIFA surveys.
+Our result shows that ∼56% (19/34) of our galaxies present slower Hα rotation curves compared to the CO rotation curves, with a median value of 6.5 km/s. The remaining galaxies (15/34) show consistent CO-Hα rotation velocity within uncertainties. 
+the velocity difference between the CO and Hα rotation velocity is found to correlate with the velocity dispersion difference between CO and Hα, suggesting that the gas pressure plays a role in the velocity discrepancy. 
+
+https://arxiv.org/pdf/2206.06207.pdf
+Gaia Data Release 3:
+Mapping the asymmetric disc of the Milky Way⋆
+Gaia Collaboration, R. Drimmel   1 , M. Romero-Gómez et al.
+
+https://arxiv.org/pdf/2206.05217.pdf
+Bulge formation inside quiescent lopsided stellar disks: connecting accretion, star formation and morphological transformation in a z ∼ 3 galaxy group
+Boris S. Kalita1, Emanuele Daddi1, Frederic Bournaud et al.
+the strong mass lopsidedness in the disks (ranging from factors of 1.6 to >3), likely generated under the effects of accreted gas and clumps, is responsible for their star-formation suppression, while funnelling gas into the nuclei and thus creating the central starbursts.
+
+https://arxiv.org/pdf/2206.04707.pdf
+Aging of galaxies along the morphological sequence, marked by bulge growth and disk quenching
+Quilley, L.⋆ de Lapparent, V
+The galaxy profiles from the SDSS gri images are decomposed as bulge+disk.
+processes that act as local (bright HII regions) or global (spiral arms, flocculence) increases of the star formation determine the limited scatter of the Main Sequence of star-forming galaxies (Blue Cloud). 
+internal dynamics, likely triggered by flybys or (minor) mergers, may be the key to the bulge growth of massive disk galaxies, marker of the aging of galaxies from star forming to quiescence. 
+
+https://arxiv.org/pdf/2206.03503.pdf
+The ISM of high-redshift galaxies: clues from C iii] and [C ii] lines V. Markov1, S. Carniani1, L. Vallini1, A. Ferrara1, A. Pallottini1, R. Maiolino2,3,4, S. Gallerani1, L. Pentericci5
+the whole KS relation might be shifted upwards at early times.
+all the high-z galaxies of our sample lie below the Σ[C ii] − ΣSFR local relation.
+
+https://arxiv.org/pdf/2206.03510.pdf
+ALPINE: A Large Survey to Understand Teenage Galaxies
+Andreas L. Faisst 1,∗ , Lin Yan 2 , Matthieu Béthermin 3 , Paolo Cassata et al.
+Combined with ancillary data at UV through near-IR wavelengths, ALPINE provides the currently largest multiwavelength sample of post-reionization galaxies and has advanced our understanding of (i) the demographics of C+ emission; (ii) the relation of star formation and C+ emission; (iii) the gas content; (iv) outflows and enrichment of the intergalactic medium; and (v) the kinematics, emergence of disks, and merger rates in galaxies at z > 4.
+
+https://arxiv.org/pdf/2206.03300.pdf
+Optimizing spectral stacking for 21-cm observations of galaxies: accuracy assessment and symmetrized stacking
+Francesco Sinigaglia,1,2,3,4⋆ Ed Elson,5 Giulia Rodighiero,1,2 and Mattia Vaccari 6,7,8
+We present an assessment of the accuracy of common operations performed in 21-cm spectral line stacking experi- ments. 
+We also present a novel tech- nique to increase the effective size of the galaxy sample by exploiting the geometric symmetries of galaxy cubelets, potentially enhancing the SNR by a factor ∼ 2 when analyzing the final stacked spectrum (a factor 4 in a cubelet).
+
+https://arxiv.org/pdf/2205.15334.pdf
+Insufficient Gas Accretion Caused the Decline in Cosmic Star-Formation Activity 8 Billion Years Ago
+ADITYA CHOWDHURY,1 NISSIM KANEKAR,1 AND JAYARAM N. CHENGALUR1
+ the dependence of the average HI mass of star-forming galaxies at z = 0.74 − 1.45 on their average stellar mass and redshift, by stacking their HI 21 cm emission signals. We divide our sample of 11,419 main-sequence galaxies at z = 0.74 − 1.45。
+We find that the average HI mass of galaxies with ⟨M∗⟩ ≈ 1010 M⊙ declines steeply over a period of ≈ 1 billion years, from (33.6 ± 6.4) × 109 M⊙ at ⟨z⟩ ≈ 1.3 to (10.6 ± 1.9) × 109 M⊙ at ⟨z⟩ ≈ 1.0, i.e. by a factor 􏰁 3. We thus find direct evidence that accretion of HI onto star-forming galaxies at z ≈ 1 is insufficient to replenish their HI reservoirs and sustain their SFRs, thus resulting in the decline in the cosmic SFR density 8 billion years ago.
+
+https://arxiv.org/pdf/2206.01195.pdf
+Star Formation and AGN Feedback in the Local Universe:
+Combining LOFAR and MaNGA
+C. R. Mulcahey1, 2?, S. K. Leslie1, 3??, T. M. Jackson456, J. E. Young2 et al.
+the star-forming properties of 307 local (z < 0.15) galaxies that host radio-detected AGN (RDAGN). We
+compare our results to a robust control sample of non-active galaxies that each match the stellar mass, redshift, visual morphology,
+and inclination of a RDAGN host. We find that RDAGN and control galaxies have broad SFR distributions, typically lie below the
+star-forming main-sequence, and have negative stellar light-weighted age gradients. These results indicate that AGN selected based on
+their current activity are not responsible for suppressing their host galaxies’ star formation.
+
+https://arxiv.org/pdf/2206.01886.pdf
+The ALMA REBELS Survey: Average [CII] 158 µm sizes of Star-Forming Galaxies from z ∼ 7 to z ∼ 4
+Y. Fudamoto,1, 2 R. Smit,3 R. A. A. Bowler,4 P. A. Oesch,5, 6 R. Bouwens,7 et al.
+star-forming galaxies, on average, show no evolution in the size of the
+[CII] 158 µm emitting regions at redshift between z ∼ 7 and z ∼ 4.
+
+https://arxiv.org/pdf/2206.00682.pdf
+SDSS IV MaNGA: Characteristics of Edge-on Galaxies with a Counter-rotating Gaseous Disk
+Minje Beom,1★ Dmitry Bizyaev,2,3,4 René A. M. Walterbos1 and Yanmei Chen5,6,7
+Counter-rotating components in galaxies are one of the most direct forms of evidence for past gas accretion or merging. We discovered ten edge-on disk gaseous counter-rotators in a sample of 523 edge-on galaxies identified in the final MaNGA (Mapping Nearby Galaxies at APO) IFU sample. 
+This may be representative case of a gaseous counter-rotator forming through a merger origin
+
+https://arxiv.org/pdf/2205.14899.pdf
+Close Major Merger Pairs at z = 0: Bulge-to-Total Ratio and Star Formation Enhancement
+Chuan He,1, 2 Cong Kevin Xu,1 Donovan Domingue,3 Chen Cao,4, 5 and Jia-sheng Huang1
+ the bulge-to-total ratio (B/T) of a Ks-band-selected sample of 88 close major- merger pairs of galaxies (H-KPAIR) based on 2-D decomposition of SDSS r-band images with galfit.
+Disky SFGs in S+S show significant (> 4σ) enhancement in the molecular gas content (MH2/Mstar),
+The star formation efficiency of either the total gas (SFEgas = SFR/Mgas) or the molecular gas (SFEH2 = SFR/MH2 ) does not depend on the B/T ratio. 
+
+https://arxiv.org/pdf/2205.13668.pdf
+Galaxy Pairs in the Sloan Digital Sky Survey XV: Properties of Ionised Outflows
+William Matzko1★, Shobita Satyapal1, Sara L. Ellison2, Remington O. Sexton1,3, Nathan J. Secrest3
+Gabriela Canalizo4 et al.
+Our sample contains ∼4,000 paired galaxies and ∼250 post-mergers in the local universe (0.02 ≤ 𝑧 ≤ 0.2) from the SDSS DR 7
+matched in stellar mass, redshift, local density of galaxies, and [OIII] 𝜆5007 luminosity to a control sample of isolated galaxies.
+Therefore, while interactions are predicted to drive gas inflows and subsequently trigger nuclear star formation and accretion
+activity
+
+# 2022.05
+https://arxiv.org/pdf/2205.11955.pdf
+Diagnosing the interstellar medium of galaxies with far-infrared
+emission lines II. [C ii], [O i], [O iii], [N ii] and [N iii] up to z=6
+Andrés F. Ramos Padilla ?1, 2, L. Wang1, 2, F. F. S. van der Tak1, 2, and S. C. Trager
+We find that [C ii] is the best SFR tracer of the FIR lines even though it traces multiple ISM phases, while [O iii] and
+[N ii] can be used to understand the DIG-Hii balance in the ionised phase. In addition, line ratios like [Cii]/[O iii] and [N ii]/[O i] are
+useful to trace parameters such as ISRF, metallicity and specific star-formation rate.
+
+https://arxiv.org/pdf/2205.13136.pdf
+Calibration of the Tully-Fisher relation in the WISE W1 (3.4𝜇m) and W2 (4.6𝜇m) Bands
+Rianna Bell1★, Khaled Said1, Tamara Davis1, T.H. Jarrett2
+using large samples 848 galaxies and 857 galaxies from 31 clusters.
+Compare with TFR in  near-infrared J, H and K bands, The differences between these relations can be explained by considering the different regions and components of spiral galaxies that are traced by the different wavelengths.
+
+https://arxiv.org/pdf/2205.12977.pdf
+The impact of gas disc flaring on rotation curve decomposition and revisiting baryonic and dark-matter relations for nearby galaxies
+Pavel E. Mancera Piña1,2★, Filippo Fraternali1, Tom Oosterloo2,1, Elizabeth A. K. Adams2,1, Enrico di Teodoro3,4, Cecilia Bacchini5, and Giuliano Iorio5,6
+We find that the effect of the gas flaring in the rotation curve decomposition
+can play an important role only for the smallest, gas-dominated dwarfs, while for most of the galaxies the effect is minor
+and can be ignored. 
+
+https://arxiv.org/pdf/2205.12343.pdf
+CHANG-ES XXIX: The Sub-kpc Nuclear Bubble of NGC 4438
+Jiang-Tao Li,1, 2 Q. Daniel Wang,3 Theresa Wiegert,4 Joel N. Bregman,1 Rainer Beck,5 Ancor Damas-Segovia,4 Judith A. Irwin,6 Li Ji,2 Yelena Stein,7 Wei Sun,2 and Yang Yang2, 8
+ we present the latest Chandra observations of the Virgo cluster galaxy NGC 4438, which hosts multi-scale bubbles detected in various bands. The galaxy also has low current star formation activity, so these bubbles are evidently produced by the AGN rather than a starburst.
+
+https://arxiv.org/pdf/2205.10263.pdf
+HI Vertical Structure of Nearby Edge-on Galaxies from CHANG-ES
+Yun Zheng1, Jing Wang1, Judith Irwin2, et al. 
+We explore the feasibility of photometrically deriving the HI disk scale-heights from the moment-0 images of the relatively edge-on galaxies with inclination >80 deg
+
+https://arxiv.org/pdf/2205.08543.pdf
+CLEAR: The Evolution of Spatially Resolved Star Formation in Galaxies between 0.5 􏰁 z 􏰁 1.7 using Hα Emission Line Maps
+  JASLEEN MATHARU   ,1, 2 CASEY PAPOVICH   ,1, 2 RAYMOND C. SIMONS et al.
+Using spatially resolved Hα emission line maps of star-forming galaxies, we study the evolution of gradients in galaxy assembly over a wide range in redshift (0.5 <z <1.7). 
+For star-forming galaxies with Log(M∗/M⊙) > 8.96, the mean Hα effective radius is 1.2 ± 0.1 times larger than that of the stellar continuum, implying inside-out growth via star formation.
+Our results are consistent with inside-out quenching following in the wake of inside-out growth, the former of which drives the significant drop in Σ1kpc,Hα from z ∼ 1 to z ∼ 0.5.
+
+https://arxiv.org/pdf/2205.08161.pdf
+Comparison of spatial distributions of Intracluster light and Dark Matter
+Jaewon Yoo   ,1, 2 Jongwan Ko   ,1, 2 Cristiano G. Sabiu et al.
+
+https://arxiv.org/pdf/2205.08331.pdf
+The role of inner HI mass in regulating the scatter of the mass–metallicity relation
+XinkaiChen,1,2 JingWang,3 and Xu Kong
+789 (596 H i detections) disk-like, star-forming galaxies from H i follow-up observations for the SDSS-IV MaNGA survey to study the possible role of inner H i gas in causing secondary dependences in the mass–gas phase metallicity relation. 
+We confirm the anti-correlation between total Hi mass and gas- phase metallicity at a fixed stellar mass, but the anti-correlation is significantly strengthened when the total H i mass is replaced by the inner H i mass.
+the scatter in the mass–metallicity relation is regulated by gas accretion but not directly by SFR
+
+https://arxiv.org/pdf/2205.06886.pdf
+Satellite galaxies in groups in the CIELO Project I. Gas removal from galaxies and its re-distribution in the intragroup medium
+S. Rodr ́ıguez1 ⋆, D. Garcia Lambas1,2, N. D. Padilla1, P. Tissera3,4, L. Bignone5,
+R. Dominguez-Tenreiro6, R. Gonzalez4 and S. Pedrosa5
+eight disc satellite galaxies from the CIELO suite of hydrodynamical simulations
+We measure tidal torques, ram pressure and specific star formation rates (sSFR) as a function of time, and correlate them with the amount of gas lost by satellites along their orbits. 
+ Satellites are not totally quenched when the galaxies reach their first peripassage, and continue forming about 10% of the final stellar mass after this event. The fraction of removed gas is found to be the product of the joint action of tidal torque and ram pressure, which can also trigger new star formation activity and subsequent supernova feedback.
+
+https://arxiv.org/pdf/2205.07776.pdf
+Towards Optimal Foreground Mitigation Strategies for Interferometric Hi Intensity Mapping in the Low-Redshift Universe
+Zhaoting Chen,1★ Laura Wolz,1 and Richard Battye
+developing optimal foreground mitigation strategies for neutral hydrogen (Hi) intensity mapping using radio interferometers at low redshifts.
+for ongoing and future surveys using MeerKAT and SKAO
+ component separation in visibility space provides a more accurate estimation of Hi clustering comparing to foreground avoidance
+
+https://arxiv.org/pdf/2205.05698.pdf
+VERTICO II: How Hi-identified environmental mechanisms affect the molecular gas in cluster galaxies
+Nikki Zabel,1 Toby Brown,2, 3 Christine D. Wilson,3 et al.
+12CO(2–1) in 51 spiral galaxies in the Virgo cluster
+galaxies that have large Hi deficiencies have relatively steep and truncated molecular gas radial profiles, which is due to the removal of low-surface density molecular gas on the outskirts.
+
+https://arxiv.org/pdf/2205.05258.pdf
+Enhanced Star Formation Activity of Extreme Jellyfish Galaxies in Massive Clusters and the Role of Ram Pressure Stripping
+Jeong Hwan Lee,1 Myung Gyoon Lee,1 Jae Yeon Mun,2 Brian S. Cho,1 and Jisu Kang1
+ the short-term effects of ram pressure stripping (RPS) on star formation in cluster environments.
+Hα-based star formation rates (SFRs) of five jellyfish galaxies in massive clusters (σv,cl 􏰀 1000 km s−1) at z ∼ 0.3 − 0.4
+the jellyfish galaxies with strong RPS features show a higher SFR and a stronger central concentration than those with weak RPS features.
+RPS and star formation activity of jellyfish galaxies depends on the host cluster properties and strength of ram pressure.
+
+# 2022.04
+https://arxiv.org/pdf/2204.11881.pdf
+Some post-starburst E+A galaxies are not truly post starburst
+Dalya Baron1⋆, Hagai Netzer1, K. Decker French2, Dieter Lutz3, Ric I. Davies3 & J. Xavier Prochaska4
+The combination of optical, far-infrared, and CO observations indicates that some regions within these galaxies have been re- cently quenched, while others are still forming stars at a high rate.
+
+https://arxiv.org/pdf/2204.11883.pdf
+The Nature of Low Surface Brightness Galaxies in the Hyper Suprime-Cam Survey
+Jenny E. Greene,1 Johnny P. Greco,2 Andy D. Goulding,1 et al.
+statistical redshift distribution of a large sample of low surface brightness (LSB) galaxies identified in the first 200 deg2 of the Hyper Suprime-Cam Strategic Survey Program
+LSB galaxies do not form a smooth extension of the mass-size relation of higher surface brightness galaxies, perhaps suggesting that the LSB galaxy population is distinct in its formation path.
+
+https://arxiv.org/pdf/2204.07588.pdf
+Cosmic evolution of low-excitation radio galaxies in the LOFAR Two-meter Sky Survey Deep Fields
+Rohit Kondapally,1⋆ Philip N. Best,1 Rachel K. Cochrane,2,3 José Sabater et al.
+10 481 low-excitation radio galaxies to z~2.5
+
+https://arxiv.org/pdf/2204.08099.pdf
+Baryon Cycles in the Biggest Galaxies
+Megan Donahuea,∗, G. Mark Voita
+
+https://arxiv.org/pdf/2204.07445.pdf
+Ram pressure stripping in the z ∼ 0.5 galaxy cluster MS 0451.6-0305
+F. Durret1, L. Degott1, C. Lobo2, 3, H. Ebeling4, M. Jauzac5, 6, 7, 8, and S.-I. Tam9 ⋆
+
+https://arxiv.org/pdf/2204.10570.pdf
+Stellar populations of a sample of far-IR AGN and non-AGN green valley galaxies
+Antoine Mahoro 1, 2⋆, Mirjana Povic ́3, 4, 5, Petri Väisänen1, 6, Pheneas Nkundabakura7, and
+Kurt van der Heyden
+most of our FIR AGN (38%) compared to FIR non-AGN (27%) might have experienced a burst of SF more than 0.1 Gyr ago. We also found that our FIR AGN and non-AGN green valley galaxies have similar quenching time-scales of ∼ 70 Myr
+--> no negative AGN feedback
+
+https://arxiv.org/pdf/2204.09181.pdf
+CLASSY III: The Properties of Starburst-Driven Warm Ionized Outflows∗
+XINFENG XU,1 TIMOTHY HECKMAN,1 ALAINA HENRY,1, 2 DANIELLE A. BERG, et al. 
+ galactic outflows in a sample of 45 low-redshift starburst galaxies
+We further use different line multiplets and doublets to determine the covering fraction, column density, and ionization state as a function of velocity for each outflow.
+ the outflows typically carry about 10 to 100% of the momentum injected by massive stars and about 1 to 20 % of the kinetic energy.
+
+https://arxiv.org/pdf/2204.09288.pdf
+Lightweight HI source finding for next generation radio surveys
+Emma Tolleya,b, Damien Korbera, Aymeric Galan et al.
+ LiSA, a set of python modules for the denoising, detection and characterization of HI sources in 3D spectral data.
+
+https://arxiv.org/pdf/2204.06022.pdf
+ALMA/ACA CO Survey of the IC 1459 and NGC 4636 Groups: Environmental Effects on the Molecular Gas of Group Galaxies
+Bumhyun Lee ,1, 2, 3 Jing Wang   ,1 Aeree Chung   ,3 Luis C. Ho ,1, 4 Ran Wang et al.
+We obtained well-resolved CO data (∼0.7 − 1.5 kpc) for a total of 16 galaxies in two environments.
+the group environment can change the distribution of cold gas components, including the molecular gas, and star formation properties of galaxies.
+
+https://arxiv.org/pdf/2204.06596.pdf
+Stellar haloes from the The Dragonfly Edge-on Galaxies Survey
+ColleenGilhuly,1,2 AllisonMerritt,3 RobertoAbraham,1,2 et al.
+
+https://arxiv.org/pdf/2204.06937.pdf
+CO Emission, Molecular Gas, and Metallicity in Main-Sequence Star-Forming Galaxies at z ∼ 2.3 ∗ Ryan L. Sanders,1, † Alice E. Shapley,2 Tucker Jones,1 Irene Shivaei,3 Gergo ̈ Popping,4 et al.
+CO(3−2) in 13 main-sequence z = 2.0 − 2.5 star-forming galaxies at log(M∗/M⊙) = 10.2 − 10.6
+ a large mass of metals resides in the circumgalactic medium.
+
+https://arxiv.org/pdf/2204.03041.pdf
+MIGHTEE-Hi: The relation between the Hi gas in galaxies and the cosmic web
+Madalina N. Tudorache,1★ M. J. Jarvis,1,2 I. Heywood et al.
+3D axis of rotation (3D spin) of 77 Hi galaxies
+galaxies with a low Hi-to-stellar mass ratio (log10(𝑀HI/𝑀★) < 0.11) are more aligned with their closest filaments, with ⟨|cos𝜓|⟩ = 0.58 ± 0.04
+the spin axis of Hi-selected galaxies tend to be aligned with associated filaments (𝑑 < 10 Mpc)
+
+https://arxiv.org/pdf/2204.05180.pdf
+Decoding the star forming properties of gas-rich galaxy pairs
+J. Bok,1,2★ M.E. Cluver,3,4 T.H. Jarrett, 2 R.E. Skelton,1 M.G. Jones, 5 and L. Verdes-Montenegro 5
+Hi content of isolated galaxies from the AMIGA sample and selected paired galaxies from ALFALFA
+ local galaxy environment by way of the local number density (𝜂) and tidal strength (Q) parameters
+the gas-rich tail of the pair deficiency distribution with the highest Q values, large profile asymmetries, and low SFEs.
+ a combination of a denser galaxy environment, early-type morphology, and higher stellar mass, is contributing to the broadening of the deficiency distribution towards larger deficiencies.
+
+The physical connection between central stellar surface density and stellar spin in SAMI and MaNGA nearby galaxies
+L. Cortese,1,2★ A. Fraser-McKelvie,1,2 J. Woo,3 B. Catinella,1,2 K. Harborne,1,2 J. van de Sande,2,4
+J. Bland-Hawthorn,2,4 S. Brough,2,5 J. J. Bryant2,4,6 S. Croom,2,4 S. Sweet2,7
+The stellar surface density within the inner 1 kpc (Σ1) and stellar spin parameter within one effective radius (𝜆𝑟𝑒) for 1599 nearby galaxies from SAMI and MaNGA,
+ While forming stars, main sequence galaxies remain rotationally-dominated systems, with their Σ1 increasing but their stellar spin staying either constant or slightly increasing.
+passive galaxies are a more heterogeneous population than star-forming systems
+
+https://arxiv.org/pdf/2204.05344.pdf
+Gas Accretion Can Drive Turbulence in Galaxies
+John C. Forbes   ,1 Razieh Emami   ,2 Rachel S. Somerville,1 Shy Genel,1, 3 Dylan Nelson,4 et al. 
+
+https://arxiv.org/pdf/2204.03152.pdf
+The FAST Ultra-Deep Survey (FUDS): observational strategy, calibration and data reduction
+Hongwei Xi,1,2,3,4 Bo Peng,1 Lister Staveley-Smith,2,4 Bi-Qing For,2,4 and Bin Liu1
+a blind survey that aims for the direct detection of H I in galaxies at redshifts z < 0.42, ∼ 1000 galaxies
+calibration, data reduction and imaging
+128 H I galaxies detected in a preliminary analysis
+
+https://arxiv.org/pdf/2204.05840.pdf
+Extragalactic HI survey with FAST : First look of the pilot survey results
+Jiangang Kang1,2,3∗, Ming Zhu1,2∗, Mei Ai1,2, Haiyang Yu1,2,3, and Chun Sun1,2
+A total of 544 extragalac- tic HI sources up to z = 0.04. 
+16 HI sources that have not been matched with any counter- parts in the existing galaxy catalogs. 
+
+https://arxiv.org/pdf/2204.03986.pdf
+A study of 1000 galaxies with unusually young and massive stars in the SDSS: a search for hidden black holes
+Guinevere Kauffmann1⋆ , Claudia Maraston2, Johan Comparat3, Paul Crowther
+
+https://arxiv.org/pdf/2204.00637.pdf
+The extended H i halo of NGC 4945 as seen by MeerKAT
+Roger Ianjamasimanana1,2,3⋆, B. S. Koribalski,4,5 Gyula I. G. Józsa,6,2,3 et al.
+ neutral atomic hydrogen (H i) in the nuclear starburst galaxy NGC 4945,  a large amount of halo gas, most likely gas blown into the halo by star formation
+warp --  past interactions or ram pressure stripping
+
+https://arxiv.org/pdf/2204.00635.pdf
+Nearby galaxies in LoTSS-DR2: insights into the non-linearity of the
+radio–SFR relation
+V. Heesen1, M. Staffehl1, A. Basu2, R. Beck3 et al.
+ 76 nearby (< 30 Mpc) galaxies, with rich ancillary data in the radio continuum and infrared from the
+CHANG-ES and KINGFISH surveys
+s. The radio–SFR relation at 144 MHz is clearly super-linear with 𝐿144 ∝ 𝑆𝐹𝑅^1.4−1.5.
+
+https://arxiv.org/pdf/2204.02382.pdf
+Down but not out: properties of the molecular gas in the stripped Virgo Cluster early-type galaxy NGC 4526
+Lisa M. Young,1, 2 David S. Meier,1, 2 Alison Crocker,3 Timothy A. Davis,4 and Selc ̧uk Topal5
+ALMA data on the 3mm continuum emission, CO isotopologues (12CO, 13CO, and C18O),
+and high-density molecular tracers (HCN, HCO+, HNC, HNCO, CS, CN, and CH3OH) in NGC 4526
+processing in the cluster environment may have removed much of the galaxy’s relatively diffuse, optically thinner molecular gas along with its atomic gas. Angular momentum transfer to the surrounding intracluster medium may also have caused contraction of the disk
+
+https://arxiv.org/pdf/2204.02925.pdf
+Kinematics of molecular gas in star-forming galaxies with large-scale ionised outflows
+L. M. Hogarth1★, A. Saintonge1†, T. A. Davis2
+the kinematics of the molecular gas in a sample of seven edge-on (i>60◦)
+galaxies identified as hosting large-scale outflows of ionised gas, 1 kpc resolution
+ the bulk of the molecular gas in our galaxies is dynamically cold, tracing the rotation of the stellar disc, but with minor flux asymmetries
+molecular gas and star formation are centrally concentrated,
+enabling the launch of massive ionised gas winds.
+
+https://arxiv.org/pdf/2204.02416.pdf
+Unexplored outflows in nearby low luminosity AGNs:
+the case of NGC 1052
+S. Cazzoli1, L. Hermosa Muñoz1, I. Márquez1, J. Masegosa1, Á. Castillo-Morales2, 3, A. Gil de Paz2, 3,L. Hernández-García4, 5, F. La Franca6, and C. Ramos Almeida7, 8
+analyse the kinematics and ionisation mechanisms of the multi-phase gas of NGC 1052, the prototypical LINER,
+ an ionised gas outflow (secondary component) with mass of 1.6 ± 0.6 × 105 M, and mass rate
+of 0.4 ± 0.2 Myr−1. The outflow is propagating in a cocoon of gas with enhanced turbulence and might be triggering the onset of
+kpc-scale buoyant bubbles (polar emission), both probed by the primary component
+
+
+https://arxiv.org/pdf/2203.16584.pdf
+The GMRT ARChIve Atomic gas survey (GARCIA)-I. Survey definition, methodology and initial results from the pilot sample
+Prerana Biswas1,3 ⋆, Narendra Nath Patra2, Nirupam Roy3, Md. Rashid
+we construct a sample including all galaxies observed by the Giant Meter wave Radio Telescope (GMRT) in HI. This results in a total of 515 galaxies, the largest sample to date.
+we analyze data from 11 galaxies and present the data products in this paper
+extract cold and warm phases using a multi-Gaussian decomposition method
+
+https://arxiv.org/pdf/2203.15822.pdf
+The Fornax3D project: discovery of ancient massive merger events in the Fornax cluster galaxies NGC 1380 and NGC 1427
+Ling Zhu1⋆, Glenn van de Ven2, Ryan Leaman2,3, Annalisa Pillepich3, et al.
+MUSE IFU, By fitting recently-
+developed population-orbital superposition models to the observed surface brightness as well as stellar kinematic, age, and metallicity
+maps, we obtain the stellar orbits, age and metallicity distributions of each galaxy.
+we infer that the last massive merger in NGC 1380 happened ∼ 10 Gyr ago,  in NGC 1427 ended t 􏰁 8 Gyr ago
+
+https://arxiv.org/pdf/2203.16813.pdf
+Automatic detection of low surface brightness galaxies from SDSS images
+Zhenping Yi,1★ Jia Li,1 Wei Du,2† Meng Liu,1 Zengxu Liang,1 Yongguang Xing,1 Jingchang Pan,1
+Yude Bu,1 Xiaoming Kong1 and Hong Wu2
+we detected 1197 LSB galaxy candidates, of which 1081 samples are already known and 116 samples are newly found candidates. 
+Next, this method will be used to develop efficient algorithms to detect LSB galaxies from massive images of the next generation observatories.
+
+https://arxiv.org/pdf/2204.03633.pdf
+RESOLVE and ECO: Finding Low-Metallicity z∼0 Dwarf AGN Candidates Using Optimized Emission-Line Diagnostics
+Mugdha S. Polimera, Sheila J. Kannappan, Chris T. Richardson, Ashley S. Bittner, Carlynn Ferguson, Amanda J. Moffett, Kathleen D. Eckert, Jillian M. Bellovary, Mark A. Norris
+
+
+# 2022.03
+https://arxiv.org/pdf/2203.11971.pdf
+Variations in the ΣSFR−Σmol−Σ⋆ plane across galactic environments in PHANGS galaxies
+I. Pessa1, E. Schinnerer1, A. K. Leroy2, E. W. Koch3, E. Rosolowsky4, T. G. Williams1 et al.
+across different galactic environments at a spatial resolution of 150 pc.
+ logΣSFR = C⋆ logΣ⋆ + Cmol logΣmol + Cnorm.
+Bars show the most negative value of C⋆ (−0.41), which is a sign of longer depletion times, while spiral arms show the highest C⋆ among all environments (0.45).
+ the dynamical state of the gas that prevents it from collapsing and forming stars, or to changes in the molecular gas fraction.
+
+https://arxiv.org/pdf/2203.14283.pdf
+Star-forming S0 Galaxies in SDSS-MaNGA: fading spirals or rejuvenated S0s?
+Himansh Rathore,1★ Kavin Kumar,2† Preetish K. Mishra,3,4‡ Yogesh Wadadekar,3§ and
+Omkar Bait3,5 ¶
+ 120 low redshift (𝑧 < 0.1) star-forming S0 (SF-S0) galaxies from the SDSS-IV MaNGA DR15.
+star-formation in SF-S0s is centrally dominated
+50% of the SF-S0 sample shows signs of recent galaxy interactions such as kinematic misalignment, counter-rotation, and unsettled kinematics
+
+https://arxiv.org/pdf/2203.10105.pdf
+THE TURN-DOWN OF THE BARYONIC TULLY-FISHER RELATION AT LOW GALAXY MASSES
+Kristen. B. W. McQuinn,1 Elizabeth A. K. Adams,2, 3 John M. Cannon,4 J et al.
+25 galaxies with high-quality data and M_bary􏰁<~ 10^8 -->galaxy formation efficiency drops while log M_200<10^10
+But it depends on the model to fit the rotation curve.
+
+https://arxiv.org/pdf/2203.10303.pdf
+Multi-wavelength and Multi-CO View of The Minor Merger Driven Star Formation in the Nearby LIRG NGC 3110
+Yuka Kawana,1, 2 Toshiki Saito   ,3, 4, 5 Sachiko K. Okumura,2 Ryohei Kawabe et al.
+during the early stage of the galaxy-galaxy interaction with large mass ratio that in NGC 3110, fragmentation along the main galaxy’s arms is an important driver of merger-induced star formation and massive gas inflow results in dusty nuclear starbursts.
+on-going interaction with a companion galaxy MCG-01-26-013 is the main driver of the star for- mation at the region “A” as well as the central starburst activities.
+
+https://arxiv.org/pdf/2203.10487.pdf
+The Main Sequence of star forming galaxies across cosmic times
+P. Popesso,1★ A. Concas,1 G. Cresci,2 S. Belli,3 G. Rodighiero,4 H. Inami,5 M. Dickinson,6
+O. Ilbert,7 M. Pannella,8 D. Elbaz,9
+we investigate the evolution of the Main Sequence (MS) of star forming galaxies (SFGs) in the widest range of redshift (0 < 𝑧 < 6) and stellar mass (108.5 − 1011.5 𝑀⊙) ever probed. 
+exhibits a curvature towards the high stellar masses at all redshifts.
+
+https://arxiv.org/pdf/2203.10895.pdf
+COSMOS2020: The cosmic evolution of the stellar-to-halo mass relation for central and satellite galaxies up to z ∼ 5
+M. Shuntov1, H. J. McCracken1, R. Gavazzi1, 2, C. Laigle1, J. R. Weaver3, 4, I. Davidzon3, 4 et al.
+M_star/M_halo vs M_halo
+
+https://arxiv.org/pdf/2203.07818.pdf
+CHANG-ES XXV: HI Imaging of Nearby Edge-on Galaxies – Data Release 4
+Yun Zheng,1 Jing Wang,1 ⋆ Judith Irwin,2 .....
+12 of our remaining sample galaxies now have better Hi spatial resolutions and/or sensitivities of intensity maps than those in existing publications. We characterize the average scale heights of the Hi distributions for a subset of most inclined galaxies (inclination > 80 deg),
+
+https://arxiv.org/pdf/2203.07702.pdf
+Effect of AGN on the morphological properties of their host galaxies in the local Universe
+Tilahun Getachew-Woreta1,2,3⋆, Mirjana Povi ́c1,4, Josefa Masegosa4, Jaime Perea4,
+Zeleke Beyoro-Amado1,2,5, and Isabel Ma ́rquez4
+2000 visually classified non-active galaxies, to quantify how the contribution of a bright nuclear point source of different intensity could affect morphological parameters such as: asymmetry, Abraham concentration index, Gini, M20 moment of light, smoothness, and Concelice-Bershady concentration index.
+
+https://arxiv.org/pdf/2203.06373.pdf
+Machine learning technique for morphological classification of galaxies from SDSS
+II. The image-based morphological catalogues of galaxies at 0.02<z<0.1
+Vavilova I.B.1,2, Khramtsov V.3, Dobrycheva D.V.1, Vasylenko M.Yu.1,4, Elyiv A.A.1, Melnyk O.V.1
+Convolutional Neural Network (CNN) mode， 0.02<z<0.1
+we assigned 34 morphological detailed features (bar, rings, number of spiral arms, mergers, etc.) for more than 160 000 low-redshift galaxies from the SDSS DR9.
+
+https://arxiv.org/pdf/2112.03280.pdf
+EDGE: What shapes the relationship between Hi and stellar observables in faint dwarf galaxies?
+Martin P. Rey,1,2★ Andrew Pontzen,3 Oscar Agertz,2 Matthew D. A. Orkney,4 Justin I. Read,4
+Amélie Saintonge,3 Stacy Y. Kim4 and Payel Das4
+ cosmological, high-resolution zoomed
+simulations, we find that dwarf galaxies of stellar masses 105 ≤ 𝑀 ≤ 106 M are bimodal in their cold gas content, being
+either Hi-rich (due to stellar feedback) or Hi-deficient.
+
+https://arxiv.org/pdf/2105.05270.pdf
+Genesis of morpho-kinematic lopsidedness in minor merger of galaxies
+Soumavo Ghosh1,2★, Kanak Saha2, Chanda J. Jog 3, Francoise Combes4, Paola Di Matteo5
+ the excitation of an 𝑚 = 1 lopsidedness in host galaxies during minor mergers (mass ratio 1:10), and the lopsidedness is due to tidal encounters. lopsidedness fades away in short time-scale (∼ 500 − 850 Myr).
+ The minor merger also triggers a transient off-centred stellar disc-dark matter halo configuration due to the tidal encounter with the satellite.
+
+https://arxiv.org/pdf/2203.03649.pdf
+A depolarizing H i tidal tail in the western lobe of Fornax A
+F. Loi1, P. Serra1, M. Murgia1, F. Govoni1, C. Anderson2, G. Heald3, D. Kleiner1, E. Lenc4, V. Vacca1, F. M.
+Maccagni1, 5, and R. J. Dettmar6.
+Recent MeerKAT neutral hydrogen (H i) observations of Fornax A reveal tidal material intersecting in projection the western lobe of this radio galaxy. We found a spatial coincidence between the northern H i tail and a depolarized structure
+an excess  of the magnetic field in correspondence with the H i tail region
+
+https://arxiv.org/pdf/2203.06149.pdf
+MIGHTEE-H I: the H I Size–Mass relation over the last billion years
+Sambatriniaina H. A. Rajohnson1,★ Bradley S. Frank2,3,1, Anastasia A. Ponomareva4, et al.
+HI size–mass relation of 204 galaxies with 0 < 𝑧 < 0.084, which does not evolve with galaxy type and redshift -->galaxy discs have not undergone significant evolution in their gas distribution and mean surface mass density
+
+https://arxiv.org/pdf/2203.05316.pdf
+TRACING MOLECULAR GAS MASS IN z ≃ 6 GALAXIES WITH [CII]
+D. Vizgan1,2,3,4, T. R. Greve3,4,5, K. P. Olsen6, A. Zanella7, D. Narayanan3,8, R. Dave`9,10, G. E. Magdis3,4,11, G. Popping12, F. Valentino3,11, and K. E. Heintz3,11,13
+11,125 z ≃ 6 star- forming, main sequence galaxies from the simba simulation
+L_[CII] is a promising tracer of the molecular gas at the earliest cosmic epochs.
+
+https://arxiv.org/pdf/2203.04994.pdf
+A Comparative Analysis To Deal With Missing Spectral Information Caused By RFI In Cosmological Hi 21CM Observations
+Arnab Chakraborty   ,1, 2, 3 Abhirup Datta,1 and Aishrila Mazumder1
+a comparative analysis between two algorithms, one-dimensional CLEAN and Least Square Spectral Analysis (LSSA)
+
+https://arxiv.org/pdf/2203.04949.pdf
+Star formation of X-ray AGN in COSMOS: The role of AGN activity and galaxy stellar mass
+G. Mountrichas1, V. A. Masoura1, 2, E.M. Xilouris2, I. Georgantopoulos2, V. Buat3, 4, E.-D. Paspaliaris2, 5
+1, 000 X-ray sources （AGN） in the COSMOS， 
+SED fitting, using the X-CIGALE algorithm
+AGN tend to have lower or, at most, equal star formation rates compared to non-AGN systems with similar stellar mass and redshift. 
+
+https://arxiv.org/pdf/2203.04322.pdf
+COSMOS2020: Ubiquitous AGN Activity of Massive Quiescent Galaxies at 0 < z < 5 Revealed by X-ray and Radio Stacking
+Kei Ito,1, 2 Masayuki Tanaka,2, 1 Takamitsu Miyaji,3 Olivier Ilbert,4 et al.
+stacking analysis of X-ray images
+the stacked X-ray signal is significantly detected up to z ∼ 5 --> low-luminosity active galactic nuclei (AGNs) ubiquitously exist in quiescent galaxies
+
+https://arxiv.org/pdf/2203.00689.pdf
+Kiloparsec view of a typical star-forming galaxy when the Universe was ∼ 1 Gyr old
+II. Regular rotating disk and evidence for baryon dominance on galactic scales
+R. Herrera-Camus1, N. M. Förster Schreiber2, S. H. Price2, H. Übler3, 4, A. D. Bolatto5, R. L. Davies6, 7, D. Fisher6, 7, R. Genzel2, D. Lutz2, T. Naab8, A. Nestor9, T. Shimizu2, A. Sternberg2, 9, 10, L. Tacconi2, and K. Tadaki11
+main-sequence galaxy HZ4 at z = 5.5, ALMA observation shows it has a regular rotating disk, the dark matter fraction at one effective radius is 41%.
+
+https://arxiv.org/pdf/2203.01355.pdf
+The Kiloparsec-scale Neutral Atomic Carbon Outflow in the Nearby Type-2 Seyfert Galaxy NGC 1068: Evidence for Negative AGN Feedback
+Toshiki Saito ,1, 2 Shuro Takano   ,1 Nanase Harada Daizhong Liu ,6 Akio Taniguchi   ,7 Takuma Izumi Eric Herbst   ,9 Kotaro Kohno   ,10, 11 Yuri Nishimura Tomoka Tosaki,2, 3 Taku Nakajima ,4 Eva Schinnerer ,5 ,2, 3 Yumi Watanabe,8 Kazuharu Bamba   ,8,10, 2 Sophia Stuber   ,5 Yoichi Tamura   ,7 and 12
+ALMA neutral atomic Carbon [CI] & CO observation of the central 1 kpc of the nearby type-2 Seyfert galaxy NGC 1068.
+[C I] emission within the central kpc is strongly enhanced by a factor of >5
+biconical ionized gas outflow --> negative AGN feedback
+
+https://arxiv.org/pdf/2203.01358.pdf
+WISDOM Project - X. The morphology of the molecular ISM in galaxy centres and its dependence on galaxy structure
+Timothy A. Davis,1★ Jindra Gensior,2,3 Martin Bureau,4 Michele Cappellari,4 Woorak Choi,5 Jacob S. Elford,1 J. M. Diederik Kruijssen,3 Federico Lelli,6 Fu-Heng Liang,4 Lijie Liu,7,8 Ilaria Ruffa,1 Toshiki Saito,9,10 Marc Sarzi,11 Andreas Schruba12 and Thomas G.
+Williams13
+eighty-six nearby galaxies
+ the morphology of the molecular ISM changes systematically as a function of galaxy morphological type, stellar mass, stellar velocity dispersion, **effective stellar mass surface density**, molecular gas surface density, star formation efficiency and the presence of a bar.
+
+https://arxiv.org/pdf/2203.02532.pdf
+Gas inflows in the polar ring of NGC 4111: the birth of an AGN
+Gabriel R. Hauschild Roier,1★ Thaisa Storchi-Bergmann,1 Richard M. McDermid,2 Jonelle L. Walsh,3 Joanne Tan,3 Jonathan Cohn,3 Davor Krajnović,4 Jenny Greene,5 Monica Valluri,6 Kayhan Gültekin,6 Sabine Thater,7 Glenn van de Ven,7 Karl Gebhardt,8 Nora Lützgendorf,9 Benjamin D. Boizelle,3,10 Chung-Pei Ma11 and Aaron J. Barth12
+HST image, SAURON IFS, 450 pc diameter dusty polar ring, with an estimated gas mass ≥ 107 M ⊙ .--> gas is captured from a dwarf galaxy, is moving inwards and triggering an AGN
+accelerated inflow to the nucleus
+The estimated mass inflow rate is enough not only to feed an Active Galactic Nucleus (AGN) but also to trigger circumnuclear star formation in the near future.
+
+https://arxiv.org/pdf/2203.02565.pdf
+SDSS IV MaNGA: Visual Morphological and Statistical Characterization of the DR15 sample.
+J. A. Vázquez-Mata,1,2★ H. M. Hernández-Toledo,1 V. Avila-Reese,1 M. Herrera-Endoqui,4 A. Rodríguez-Puebla,1 M. Cano-Díaz,3 I. Lacerna,5,6 L. A. Martínez-Vázquez,1 R. Lane7
+ 4614 MaNGA galaxies, bar, tidal features
+
+https://arxiv.org/pdf/2203.00185.pdf
+Deep Extragalactic VIsible Legacy Survey (DEVILS): The emergence of bulges and decline of disk growth since z = 1.
+Abdolhosein Hashemizadeh1⋆, Simon P. Driver1, Luke J. M. Davies1,
+Aaron S. G. Robotham1, Sabine Bellstedt1, Rogier A. Windhorst2, Matt Jarvis3,4, Benne W. Holwerda5, Malgorzata Siudek6,7, Caroline Foster8,9, Steven Phillipps10, Jessica E. Thorne1, Christian Wolf11
+
+https://arxiv.org/pdf/2203.02885.pdf
+Hubble Space Telescope Captures UGC 12591: Bulge/Disk Properties, Star Formation and ‘Missing Baryons’ Census in a Very Massive and Fast Spinning Hybrid Galaxy
+Shankar Ray,1★ Joydeep Bagchi,2† Suraj Dhiwar,1,3,4 Mahadev B. Pandge,1‡ Mohammad Mirakhor,5
+Stephen A. Walker,5 Dipanjan Mukherjee,3 Joe Jacob,7 Biju K. George8
+ the nearby (z= 0.023), very massive, highly rotating (488.4±12.5 km s−1) hybrid (S0-Sa) galaxy UGC 12591
+bulge-to-disc luminosity ratio ∼ 69%, low global star formation rate/efficiency, no strong radiative feedback from a bright AGN,
+a baryonic deficiency of ∼ 80% relative to the cosmological mean
+
+
+
+# 2022.02
+https://arxiv.org/pdf/2202.11734.pdf
+The Smallest Scale of Hierarchy Survey (SSH). II. Extended star formation and bar-like features in the dwarf galaxy NGC 3741: recent merger or ongoing gas accretion?
+F. Annibali,1★ C. Bacchini,2† G. Iorio,2,3,4 M. Bellazzini,1 R. Pascale,1,5 G. Beccari,6
+M. Cignoni7 L. Ciotti,5 C. Nipoti,5 E. Sacchi,1,8 M. Tosi,1 F. Cusano,1 S. Bisogni,9
+A. Gargiulo,9 D. Paris10
+we reveal the presence of two elongated stellar features contiguous to a bar-like stellar structure in the inner regions of the dwarf irregular galaxy NGC 3741.
+young stellar “bar” coincides with an HI high-density region
+a recent merger or ongoing gas accretion from the intergalactic medium, which caused gas inflows towards the galaxy center and triggered star formation a few hundred Myr ago.
+
+https://arxiv.org/pdf/2111.06940.pdf
+MeerKAT view of the diffuse radio sources in Abell 3667 and their interactions with the thermal plasma
+F. de Gasperin1,2, L. Rudnick3, A. Finoguenov4, D. Wittor1,5, H. Akamatsu6, M. Bru ̈ggen1, J. O. Chibueze7,8, T. E. Clarke9, W. Cotton10,11, V. Cuciti1, P. Dom ́ınguez-Ferna ́ndez12,1, K. Knowles13,11, S. P. O’Sullivan14, and L. Sebokolodi13
+unveiled the complexity of the interplay between the thermal and non-thermal components in the most active regions of a merging cluster. 
+ the non-trivial magnetic properties of the ICM.
+
+https://arxiv.org/pdf/2202.10469.pdf
+The SAMI Galaxy Survey: the difference between ionised gas and stellar velocity dispersions
+Sree Oh,1,2★ Matthew Colless,1,2 Francesco D’Eugenio,3,4 Scott M. Croom,2,5
+Luca Cortese,2,6 Brent Groves,2,6 Lisa J. Kewley,1,2 Jesse van de Sande,2,5 Henry Zovaro,1,2 Mathew R. Varidel,7 Stefania Barsanti,1,2 Sarah Brough,2,8 Julia J. Bryant,2,5
+Sarah Casura,9 Jon S. Lawrence,10 Nuria P. F. Lorente,10 Anne M. Medling, 2,11
+Matt S. Owers,2,12,13 Sukyoung K. Yi,14
+ mean locally-measured velocity dispersions of ionised gas (sigma_gas) and stars (sigma_star) for 1090 galaxies from SAMI.
+For star-forming galaxies, sigma_star tends to be larger than sigma_gas, suggesting that stars are in general dynamically hotter than the ionised gas (asymmetric drift). 
+AGN (or old stars) dynamically heat the gas
+
+
+# 2022.01
+https://arxiv.org/pdf/2201.01403.pdf
+The Gas–Star Formation Cycle in Nearby Star-forming Galaxies II. Resolved Distributions of CO and Hα Emission for 49 PHANGS Galaxies
+Hsi-An Pan (潘璽安),1, 2 Eva Schinnerer,1 Annie Hughes,3 Adam Leroy,4....
+
+https://arxiv.org/pdf/2201.01307.pdf
+Significant Molecular Gas Deficiencies in Star-forming Cluster Galaxies at z ∼ 1.4 
+Stacey Alberts,1 Je ́a Adams,2, 3 Benjamin Gregg,4 Alexandra Pope,4 Christina C. Williams,1 and Peter R. M. Eisenhardt5
+
+https://arxiv.org/pdf/2201.01304.pdf
+ALMA measures molecular gas reservoirs comparable to field galaxies in a low-mass galaxy cluster at
+z = 1.3
+Christina C. Williams   ,1 Stacey Alberts   ,1 Justin Spilker   ,2, 3 , ∗ Allison G. Noble   ,4 Mauro Stefanon ,5
+Christopher N. A. Willmer   ,1 Rachel Bezanson   ,6 Desika Narayanan   ,7, 8 and Katherine E. Whitaker 9, 8
+
+
+
+https://arxiv.org/pdf/2201.00853.pdf
+GASP XXXVII: The Most Extreme Jellyfish Galaxies Compared to Other Disk Galaxies in Clusters, an HI Study
+N. Luber,1, 2 A. Mu ̈ller,3 J. H. van Gorkom,4 B. M. Poggianti,5....
+
+https://arxiv.org/pdf/2112.15118.pdf
+A Virgo Environmental Survey Tracing Ionised Gas Emission (VESTIGE). XI. Two dimensional Hα kinematics of the edge-on ram pressure stripped galaxy NGC 4330⋆
+M. M. Sardaneta1, P. Amram1, A. Boselli1, B. Vollmer2,....
+
+https://arxiv.org/pdf/2112.00711.pdf
+Galaxy populations in the Hydra I cluster from the VEGAS survey I. Optical properties of a large sample of dwarf galaxies⋆
+Antonio La Marca1, 2, 3,⋆⋆, Reynier Peletier3, Enrichetta Iodice1, Maurizio Paolillo....
+
+https://arxiv.org/pdf/2201.00842.pdf
+The central dark matter fraction of massive early-type galaxies
+C. Tortora 2 and N. R. Napolitano
+
+# 2021.12
+https://arxiv.org/pdf/2112.12796.pdf
+Central star formation in double-peak gas rich radio galaxies.
+Daniel Maschmann1, Anne-Laure Melchior1, Francoise Combes1, 2, Barbara Mazzilli Ciraulo1, Jonathan Freundlich3 and Alexander Drabent4 
+Double-peak galaxies are a type of galaxies where the emission lines of the central ionized gas have a double peak shape.
+
+https://arxiv.org/pdf/2112.12720.pdf
+Hidden in Plain Sight: UVIT and MUSE discovery of a Large,
+Diffuse Star-Forming Galaxy
+Jyoti Yadav 1,2⋆, Mousumi Das 1, Sudhanshu Barway 1, and Francoise Combes 3
+
+https://arxiv.org/pdf/2112.11470.pdf
+CO(2–1)/CO(1–0) line ratio on ∼100 parsec scale in the nearby barred galaxy NGC 1300
+FUMIYA MAEDA   ,1, 2 FUMI EGUSA   ,1 KOUJI OHTA   ,2 YUSUKE FUJIMOTO   ,3 ASAO HABE,4 AND YOSHIHISA ASADA   2
+
+https://arxiv.org/pdf/2112.11281.pdf
+SDSS-IV MANGA: UNDERSTANDING IONIZED GAS TURBULENCE USING INTEGRAL FIELD SPECTROSCOPY OF 4500 STAR-FORMING DISK GALAXIES
+David R. Law1, Francesco Belfiore2, Matthew A. Bershady3,4,5, Michele Cappellari6, Niv Drory7, Karen L. Masters8, Kyle B. Westfall9, Kevin Bundy9, Renbin Yan10
+
+https://arxiv.org/pdf/2112.11797.pdf
+Tracing the outflow kinematics in Type 2 Active Galactic Nuclei
+J e l e n a K o v a cˇ e v i c ́ - D o j cˇ i n o v i c ́ 1 , I v a n D o j cˇ i n o v i c ́ 2 , M a š a L a k i c ́ e v i c ́ 1 , a n d L u k a Cˇ . P o p o v i c ́ 1 , 3
+
+
+https://ui.adsabs.harvard.edu/abs/2022MNRAS.509..100B/abstract
+Non-circular flows in HIghMass galaxies in a test of the late accretion hypothesis
+Bisaria, Dhruv ;  Spekkens, Kristine ;  Huang, Shan ;  Hallenbeck, Gregory ; Haynes, Martha P.
+
+https://ui.adsabs.harvard.edu/abs/2022MNRAS.509..550J/abstract
+Early-type galaxies with recent star formation have low metallicities - evidence for star formation triggered by external processes?
+Jeong, Hyunjin ;  Oh, Kyuseok ;  Joo, Seok-Joo ;  Yi, Sukyoung K.
+
+https://arxiv.org/pdf/2112.08728.pdf 
+LoTSS Jellyfish Galaxies
+III. The first identification of jellyfish galaxies in the Perseus cluster --> these jellyfish galaxies show enhanced radio luminosities for their observed star formation rates.
+I.D. Roberts1, R.J. van Weeren1, R. Timmerman1, A. Botteon1, M. Gendron-Marsolais2, A. Ignesti3, and H.J.A. Rottgering1
+
+https://arxiv.org/pdf/2112.09026.pdf 
+NOEMA confirmation of an optically dark ALMA–AzTEC submillimetre galaxy at z = 5.24
+A late-stage starburst prior to quenching
+Soh Ikarashi1, 2, 3, R. J. Ivison4, William I. Cowley1, Kotaro Kohno5, 6
+
+https://arxiv.org/pdf/2112.08498.pdf
+The Complete Local Volume Groups Sample - IV. Star formation and gas content in group-dominant galaxies
+Konstantinos Kolokythas,1⋆ Sravani Vaddi,2 Ewan O’Sullivan,3 Ilani Loubser,1 Arif Babul,4,5 Somak Raychaudhury,6,7,8 Patricio Lagos9 and Thomas H. Jarrett10
+
+https://arxiv.org/pdf/2112.08372.pdf
+The LEGA-C of nature and nurture in stellar populations of galaxies at z ∼ 0.6 − 1.0: Dn4000 and Hδ reveal different assembly histories for quiescent galaxies in different environments
+David Sobral,1, 2 Arjen van der Wel,3 Rachel Bezanson,4 Eric Bell,5 Adam Muzzin,6 Francesco D’Eugenio,3 Behnam Darvish,7 Anna Gallazzi,8 Po-Feng Wu,9 Michael Maseda,10 Jorryt Matthee,11 Ana Paulino-Afonso,12
+Caroline Straatman,3 and Pieter G. van Dokkum13
+
+https://arxiv.org/pdf/2112.08380.pdf
+The Black Hole-Galaxy Connection:
+Interplay between Feedback, Obscuration, and Host Galaxy Substructure
+Ste ́phanie Juneau,1, 2 Andy D. Goulding,3 Julie Banfield,4 Stefano Bianchi,5 Pierre-Alain Duc,6, 2 I-Ting Ho,7 Michael A. Dopita,8, ∗ Julia Scharwa ̈chter,9 Franz E. Bauer,10, 11, 12 Brent Groves,13, 8 David M. Alexander,14 Rebecca L. Davies,15, 8 David Elbaz,2 Emily Freeland,16 Elise Hampton,8 Lisa J. Kewley,8 Robert Nikutta,1 Prajval Shastri,17 Xinwen Shu,18, 2 Fre ́de ́ric P. A. Vogt,19, 8 Tao Wang,20, 2 O. Ivy Wong,21, 13 and
+Jong-Hak Woo22
+
+https://arxiv.org/pdf/2112.09374.pdf
+The MUSE-Faint survey III. No large dark-matter cores and no significant tidal stripping in ultra-faint
+dwarf galaxies⋆
+Sebastiaan L. Zoutendijk1, Mariana P. Júlio2, 3, Jarle Brinchmann2, 1, Justin I. Read4, Daniel Vaz2, 3, Leindert A.
+Boogaard5, Nicolas F. Bouché6, Davor Krajnovic ́7, Konrad Kuijken1, Joop Schaye1, and Matthias Steinmetz7
+
+https://arxiv.org/pdf/2112.06564.pdf
+WALLABY Pre-Pilot Survey: The effects of tidal interaction on radial distribution of color in galaxies of the Eridanus supergroup
+Shun Wang   ,1, 2 Jing Wang,1 Bi-Qing For,3 Lee, Bumhyun,1 Reynolds, T.N.,3, 4 Lin, X.,5 Staveley-Smith, L.,3 Li Shao,6 Wong, O.I.,...
