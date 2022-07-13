@@ -1,6 +1,26 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 # 2022.07
+https://arxiv.org/pdf/2207.05263.pdf
+Ram pressure stripping of the multiphase ISM: a detailed view from TIGRESS simulations
+Woorak Choi,1 Chang-Goo Kim,2 and Aeree Chung1
+he compression of the ISM disks due to the ICM ram pressure enhances star formation rates up to 50% compared to the model without ICM. With the ICM ram pressure higher than the disk anchoring pressure, star formation is quenched within ∼100 Myr.
+
+https://arxiv.org/pdf/2207.05689.pdf
+The Rate and Spatial Distribution of Novae in M31 as Determined by a Twenty-Year Survey
+Travis A. Rector   ,1, ∗ Allen W. Shafter   ,2 William A. Burris et al.
+A long-term (1995–2016) survey for novae in the nearby Andromeda galaxy (M31) was conducted
+as part of the Research-based Science Education initiative. A total of 262 novae.
+
+https://arxiv.org/pdf/2207.05492.pdf
+MeerKAT’s View of the Bullet Cluster 1E 0657-55.8
+S.P. Sikhosana,1,2★ K. Knowles,3,4 M. Hilton,1,2 K. Moodley,1,2 and M. Murgia
+We recovered a larger extent of both the radio halo and relic.
+The powerful relic is associated with a shock that has a high radio Mach number of M𝑅= 5.4 ± 0.9.
+
+https://arxiv.org/pdf/2207.05632.pdf
+Characterization of JWST science performance from commissioning
+
 https://arxiv.org/pdf/2207.04322.pdf
 Virial masses of late type galaxies from the SDSS DR16
 A. Nigoche-Netro1⋆, E. de la Fuente2,3∗, R. J. Diaz et al.
