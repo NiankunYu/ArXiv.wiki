@@ -71,8 +71,8 @@ Apashanka Das1⋆, Biswajit Pandey1† and Suman Sarkar2‡
 We analyze the galaxy pairs in a set of volume limited samples from the SDSS to study the effects of minor interactions on the star formation rate (SFR) and colour of galaxies. 
 Control stellar mass, redshift and local density, minor interactions quench galaxies in the present Universe.
 
-### 
-https://arxiv.org/pdf/2207.02906.pdf
+
+★ https://arxiv.org/pdf/2207.02906.pdf
 Dark Matter Halos and Scaling Relations of Extremely Massive Spiral
 Galaxies from Extended HI Rotation Curves
 Enrico M. Di Teodoro1,2★, Lorenzo Posti3 et al.
