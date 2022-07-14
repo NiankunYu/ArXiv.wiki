@@ -1,7 +1,8 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
+★★: quite important and have read clearfully
 # 2022.07
-### 
+★★ 
 https://arxiv.org/pdf/2207.06050.pdf
 The Velocity Map Asymmetry of Ionized Gas in MaNGA I. The Catalog and General Properties
 SHUAI FENG (冯帅)   ,1, 2, 3 SHI-YIN SHEN (沈世银)   ,3, 4 FANG-TING YUAN (袁方婷),3 Y. SOPHIA DAI (戴昱),5 AND KAREN L. MASTERS6
@@ -24,7 +25,7 @@ Ram pressure stripping of the multiphase ISM: a detailed view from TIGRESS simul
 Woorak Choi,1 Chang-Goo Kim,2 and Aeree Chung1
 he compression of the ISM disks due to the ICM ram pressure enhances star formation rates up to 50% compared to the model without ICM. With the ICM ram pressure higher than the disk anchoring pressure, star formation is quenched within ∼100 Myr.
 
-### 
+★★ 
 https://arxiv.org/pdf/2207.05689.pdf
 The Rate and Spatial Distribution of Novae in M31 as Determined by a Twenty-Year Survey
 Travis A. Rector   ,1, ∗ Allen W. Shafter   ,2 William A. Burris et al.
@@ -64,7 +65,7 @@ Investigating the link between inner gravitational potential and star-formation 
 V. Kalinova1, D. Colombo1, S. F. Sánchez2, E. Rosolowsky et al.
 the relation between rotation curve shape and galaxy star formation/quenching.
 
-### 
+★★ 
 https://arxiv.org/pdf/2207.03968.pdf
 Do minor interactions trigger star formation in galaxy pairs?
 Apashanka Das1⋆, Biswajit Pandey1† and Suman Sarkar2‡
@@ -72,7 +73,7 @@ We analyze the galaxy pairs in a set of volume limited samples from the SDSS to 
 Control stellar mass, redshift and local density, minor interactions quench galaxies in the present Universe.
 
 
-★ https://arxiv.org/pdf/2207.02906.pdf
+★★ https://arxiv.org/pdf/2207.02906.pdf
 Dark Matter Halos and Scaling Relations of Extremely Massive Spiral
 Galaxies from Extended HI Rotation Curves
 Enrico M. Di Teodoro1,2★, Lorenzo Posti3 et al.
