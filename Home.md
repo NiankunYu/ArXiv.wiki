@@ -1,11 +1,30 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 # 2022.07
+### 
+https://arxiv.org/pdf/2207.06050.pdf
+The Velocity Map Asymmetry of Ionized Gas in MaNGA I. The Catalog and General Properties
+SHUAI FENG (冯帅)   ,1, 2, 3 SHI-YIN SHEN (沈世银)   ,3, 4 FANG-TING YUAN (袁方婷),3 Y. SOPHIA DAI (戴昱),5 AND KAREN L. MASTERS6
+we present a catalog of kinematic asymmetry measurement of Hα velocity map of a sample of 5353 MaNGA galaxies.
+‘special’ galaxies (e.g. merging galaxies, barred galaxies, and AGN host galaxies) contain more galaxies with highly asymmetric velocity maps.
+
+https://arxiv.org/pdf/2207.05910.pdf
+CO Excitation and its Connection to Star Formation at 200 pc in NGC 1365
+Fumi Egusa   ,1 Yulong Gao   ,2, 1, 3 Kana Morokuma-Matsui   ,1 Guilin Liu   ,3, 4 and Fumiya Maeda
+We report high resolution (2′′ ∼ 200 pc) mappings of the central region of the nearby barred spiral galaxy NGC 1365 in the CO(1–0) and CO(2–1) emission lines. Some CO spectra show two peaks owing to complicated kinematics, and such two components likely trace molecular gas at different con- ditions. 
+
+https://arxiv.org/pdf/2207.06173.pdf
+Deciphering the radio star formation correlation on kpc scales
+II. The integrated infrared - radio continuum and star formation - radio continuum correlations
+B. Vollmer1, M. Soida2 and J. Dallant1
+The galactic gas disks of local spiral galaxies, low-z starburst galaxies, high-z main sequence starforming, and high-z starburst galaxies are treated as turbulent clumpy accretion disks. 
+
 https://arxiv.org/pdf/2207.05263.pdf
 Ram pressure stripping of the multiphase ISM: a detailed view from TIGRESS simulations
 Woorak Choi,1 Chang-Goo Kim,2 and Aeree Chung1
 he compression of the ISM disks due to the ICM ram pressure enhances star formation rates up to 50% compared to the model without ICM. With the ICM ram pressure higher than the disk anchoring pressure, star formation is quenched within ∼100 Myr.
 
+### 
 https://arxiv.org/pdf/2207.05689.pdf
 The Rate and Spatial Distribution of Novae in M31 as Determined by a Twenty-Year Survey
 Travis A. Rector   ,1, ∗ Allen W. Shafter   ,2 William A. Burris et al.
@@ -45,12 +64,14 @@ Investigating the link between inner gravitational potential and star-formation 
 V. Kalinova1, D. Colombo1, S. F. Sánchez2, E. Rosolowsky et al.
 the relation between rotation curve shape and galaxy star formation/quenching.
 
+### 
 https://arxiv.org/pdf/2207.03968.pdf
 Do minor interactions trigger star formation in galaxy pairs?
 Apashanka Das1⋆, Biswajit Pandey1† and Suman Sarkar2‡
 We analyze the galaxy pairs in a set of volume limited samples from the SDSS to study the effects of minor interactions on the star formation rate (SFR) and colour of galaxies. 
 Control stellar mass, redshift and local density, minor interactions quench galaxies in the present Universe.
 
+### 
 https://arxiv.org/pdf/2207.02906.pdf
 Dark Matter Halos and Scaling Relations of Extremely Massive Spiral
 Galaxies from Extended HI Rotation Curves
