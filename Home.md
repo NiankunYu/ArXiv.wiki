@@ -2,6 +2,13 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read clearfully
 # 2022.07
+
+https://arxiv.org/pdf/2207.06698.pdf
+Gas dynamics and star formation in NGC 6822
+Hye-Jin Park∗∗   ,1 Se-Heon Oh   ,1 , ∗ Jing Wang   ,2, 3 Yun Zheng,2, 3 Hong-Xin Zhang   ,4, 5 and
+ W. J. G. de Blok
+We present Hi gas kinematics and star formation activities of NGC 6822, a dwarf galaxy located in the Local Group at a distance of ∼ 490 kpc. We classify the decomposed Hi gas components of NGC 6822 into cool-bulk, warm-bulk, cool-non-bulk and warm- non-bulk motions with respect to their centroid velocities and velocity dispersions. (Gaussian fitting and line width). the cool-bulk component is likely to better follow the linear extension of the K-S law for molecular hydrogen (H2) at low gas surface densities where Hi is not saturated.
+
 ★★ 
 https://arxiv.org/pdf/2207.06050.pdf
 The Velocity Map Asymmetry of Ionized Gas in MaNGA I. The Catalog and General Properties
