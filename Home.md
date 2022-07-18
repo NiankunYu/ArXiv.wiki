@@ -3,6 +3,18 @@ Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read clearfully
 # 2022.07
 
+★★ https://arxiv.org/pdf/2207.07487.pdf
+SDSS-IV MaNGA: Global Properties of Kinematically Misaligned Galaxies
+Yuren Zhou,1,2,3 Yanmei Chen,1,2,3★ Yong Shi,1,2,3 Dmitry Bizyaev,4,5 Hong Guo,6
+Min Bao,1,2,3 Haitong Xu,1,2,3 Xiaoling Yu,1,2,3 and Joel R. Brownstein
+We select 456 gas-star kinematically misaligned galaxies from the internal Product Launch-10 of MaNGA survey, including 74 star-forming (SF), 136 green-valley (GV) and 206 quiescent (QS) galaxies. We compare the global parameters including gas kinematic asymmetry 𝑉asym, H i detection rate and mass fraction of molecular gas, effective radius 𝑅𝑒, Sérsic index 𝑛 as well as spin parameter 𝜆𝑅𝑒 between misaligned galaxies and their control samples.  The SF and GV misaligned galaxies are more asymmetric in gas velocity fields than their controls.
+
+https://arxiv.org/pdf/2207.07129.pdf
+Monochromatic globular clusters as a critical test of formation models for the dark matter deficient galaxies NGC 1052-DF2 and NGC 1052-DF4
+PIETER VAN DOKKUM,1 ZILI SHEN,1 AARON J. ROMANOWSKY et al.
+It was recently proposed that the dark matter-deficient ultra-diffuse galaxies DF2 and DF4 in the NGC 1052
+group could be the products of a “bullet dwarf” collision between two gas-rich progenitor galaxies. the clusters are extremely homogeneous--> the galaxies continued to self-enrich after the formation of the globular clusters.
+
 https://arxiv.org/pdf/2207.06698.pdf
 Gas dynamics and star formation in NGC 6822
 Hye-Jin Park∗∗   ,1 Se-Heon Oh   ,1 , ∗ Jing Wang   ,2, 3 Yun Zheng,2, 3 Hong-Xin Zhang   ,4, 5 and
