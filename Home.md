@@ -2,7 +2,15 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read clearfully
 # 2022.07
+https://arxiv.org/pdf/2207.08834.pdf
+Atomic Gas Dominates the Baryonic Mass of Star-forming Galaxies at z ≈ 1.3 ADITYA CHOWDHURY,1 NISSIM KANEKAR,1 AND JAYARAM N. CHENGALUR1
+We present a comparison between the average atomic gas mass, ⟨MAtom⟩ (including hydrogen and helium), the average molecular gas mass, ⟨MMol⟩, and the average stellar mass, ⟨M⋆⟩, of a sample of star-forming galaxies at z ≈ 0.75 − 1.45, to probe the baryonic composition of galaxies in and during the epoch of peak star- formation activity in the universe. 
+--> atomic gas makes up ≈ 70% of MBaryon in star-forming galaxies at z ≈ 1.3. 
 
+https://arxiv.org/pdf/2207.09428.pdf
+Panic! At the Disks: First Rest-frame Optical Observations of Galaxy Structure at z > 3 with JWST in the SMACS 0723 Field
+Leonardo Ferreira,1 Nathan Adams,2 Christopher J. Conselice, et al.
+ at z > 1.5 disk galaxies dominate the overall fraction of morphologies, with a factor of ∼ 10 relative higher number of disk galaxies than seen by the Hubble Space Telescope at these redshifts.
 ★★ https://arxiv.org/pdf/2207.07487.pdf
 SDSS-IV MaNGA: Global Properties of Kinematically Misaligned Galaxies
 Yuren Zhou,1,2,3 Yanmei Chen,1,2,3★ Yong Shi,1,2,3 Dmitry Bizyaev,4,5 Hong Guo,6
