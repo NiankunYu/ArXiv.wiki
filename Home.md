@@ -2,6 +2,18 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read clearfully
 # 2022.07
+https://arxiv.org/pdf/2207.10260.pdf
+Chemical abundance of LINER galaxies - Metallicity calibrations based on SDSS-IV MaNGA
+C. B. Oliveira Jr.,1★ A.C. Krabbe,1† J. A. Hernandez-Jimenez,1 O. L. Dors Jr.,1
+I. A. Zinchenko,2,3 G. F. Hägele,4,5 M. V. Cardaci,4,5 A. F. Monteiro,1,6
+ the observational emission-line ratios of 43 LINER galaxies (taken from the MaNGA survey) and grids of photoionization models built with the Cloudy code assuming post-Asymptotic Giant Branch (post-AGB) stars with different temperatures. a mean value of 12 + log(O/H) = 8.65.
+
+https://arxiv.org/pdf/2207.10414.pdf
+Theoretical Models of the Atomic Hydrogen Content in Dark Matter Halos
+ZHIXING LI   ,1 HONG GUO   ,2 AND YI MAO   1
+we propose a flexible, empirical model of H I-halo relation. successfully fit to the cosmic H I abundance (ΩHI), average H I-halo mass relation ⟨MHI|Mh⟩, and the H I clustering.
+
+
 https://arxiv.org/pdf/2207.08834.pdf
 Atomic Gas Dominates the Baryonic Mass of Star-forming Galaxies at z ≈ 1.3 ADITYA CHOWDHURY,1 NISSIM KANEKAR,1 AND JAYARAM N. CHENGALUR1
 We present a comparison between the average atomic gas mass, ⟨MAtom⟩ (including hydrogen and helium), the average molecular gas mass, ⟨MMol⟩, and the average stellar mass, ⟨M⋆⟩, of a sample of star-forming galaxies at z ≈ 0.75 − 1.45, to probe the baryonic composition of galaxies in and during the epoch of peak star- formation activity in the universe. 
