@@ -2,6 +2,17 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read clearfully
 # 2022.07
+https://arxiv.org/pdf/2207.12073.pdf
+Star forming and gas rich brightest cluster galaxies at z ∼ 0.4 in the Kilo-Degree Survey
+G. Castignani1, 2,⋆, M. Radovich3, F. Combes4, 5, P. Salomé4, M. Maturi6, 7, L. Moscardini1, 2, 8, S. Bardelli2, C. Giocoli2, 8, G. Lesci1, 2, F. Marulli1, 2, 8, E. Puddu9, and M. Sereno2, 8
+We have observed three Brightest Cluster Galaxies (BCGs, z~0.4) with the IRAM-30m telescope in the first three CO transitions. We remarkably detected all BCGs at high signal-to-noise ratio S/N ≃ (3.8 − 10.2), for a total of 7 detected lines out of 8, corresponding to a
+success rate of 88%. a substantial amount of the molecular gas has been accreted by the KiDS BCGs, but still not efficiently converted into stars. 
+
+https://arxiv.org/pdf/2207.12379.pdf
+MIGHTEE: the nature of the radio-loud AGN population
+I. H. Whittam,1,2★ M. J. Jarvis,1,2 C. L. Hale,3 et al. 
+in the COSMOS field, focusing on the properties of the radio-loud active galactic nuclei (AGN). Using the extensive multi-wavelength data available in the field, we are able to classify 88 per cent of the 5223 radio sources in the field with host galaxy identifications as AGN (35 per cent) or star-forming galaxies (54 per cent).
+
 https://arxiv.org/pdf/2207.10260.pdf
 Chemical abundance of LINER galaxies - Metallicity calibrations based on SDSS-IV MaNGA
 C. B. Oliveira Jr.,1★ A.C. Krabbe,1† J. A. Hernandez-Jimenez,1 O. L. Dors Jr.,1
