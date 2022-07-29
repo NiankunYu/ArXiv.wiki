@@ -2,6 +2,30 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read clearfully
 # 2022.07
+https://arxiv.org/pdf/2207.12491.pdf
+A Gradual Decline of Star Formation since Cluster In-fall:
+New Kinematic Insights into Environmental Quenching at 0.3 < z < 1.1
+Keunho J. Kim,1 Matthew B. Bayliss,1 Allison G. Noble et al.
+environmental quenching effects spanning a large range in cosmic time (∼ 5.2 Gyr, z = 0.26–1.13) and demonstrate the power of using a kinematically-derived in-fall time proxy.
+
+https://arxiv.org/pdf/2207.12428.pdf
+BAT AGN Spectroscopic Survey XXI: The Data Release 2 Overview
+Michael J. Koss,1, 2 Benny Trakhtenbrot,3 Claudio Ricci et al.
+The BAT AGN Spectroscopic Survey (BASS) is designed to provide a highly complete census of the key physical parameters of the supermassive black holes (SMBHs) that power local active galactic nuclei (AGN) (𝑧 􏰁 0.3), including their bolometric luminosity (𝐿bol), black hole mass (𝑀BH), accretion rates (𝐿bol/𝐿Edd), line-of-sight gas obscuration (𝑁H), and the distinctive properties of their host galaxies (e.g., star formation rates, masses, and gas fractions).
+
+https://arxiv.org/pdf/2207.13351.pdf
+Redshift Evolution of the Feedback / Cooling Equilibrium in the Core of 48 SPT Galaxy Clusters: A Joint Chandra – SPT – ATCA analysis
+F. Ruppin,1, 2 M. McDonald,1 J. Hlavacek-Larrondo et al.
+
+https://arxiv.org/pdf/2207.13724.pdf
+Dense Gas and Star Formation in Nearby Infrared Bright Galaxies: APEX survey of HCN and HCO+ J=2→1
+JingZhou,1,2 Zhi-YuZhang,1,2 YuGao,3,4 JunzhiWang,5,6 YongShi,1,2 QiushengGu,1,2 ChentaoYang,7,8 Tao Wang,1, 2 and Qing-Hua Tan4
+Both Galactic and extragalactic studies on star formation suggest that stars form directly from dense molecular gas. To trace such high volume density gas of 17 nearby infrared-bright galaxies with the APEX 12-m telescope. 
+
+https://arxiv.org/pdf/2207.13113.pdf
+Early results from GLASS-JWST. IV: Spatially resolved metallicity in a low-mass z ∼ 3 galaxy with NIRISS∗
+Xin Wang,1 Tucker Jones,2 Benedetta Vulcani,3 Tommaso Treu et al.
+
 https://arxiv.org/pdf/2207.12073.pdf
 Star forming and gas rich brightest cluster galaxies at z ∼ 0.4 in the Kilo-Degree Survey
 G. Castignani1, 2,⋆, M. Radovich3, F. Combes4, 5, P. Salomé4, M. Maturi6, 7, L. Moscardini1, 2, 8, S. Bardelli2, C. Giocoli2, 8, G. Lesci1, 2, F. Marulli1, 2, 8, E. Puddu9, and M. Sereno2, 8
