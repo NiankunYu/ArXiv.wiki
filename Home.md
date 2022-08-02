@@ -2,6 +2,11 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read clearfully
 # 2022.07
+https://arxiv.org/pdf/2207.14320.pdf
+Massive Early-Type Galaxies in the HSC-SSP: Flux Fraction of Tidal Features and Merger Rates
+Qifeng Huang, Lulu Fan
+we measure the flux fraction of tidal features (ftidal) in 2649 ETGs with stellar mass M∗>1011M⊙ and redshift 0.05<z<0.15 using automated techniques. merger rate and time scale.
+
 https://arxiv.org/pdf/2207.12491.pdf
 A Gradual Decline of Star Formation since Cluster In-fall:
 New Kinematic Insights into Environmental Quenching at 0.3 < z < 1.1
