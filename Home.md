@@ -1,6 +1,31 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
-★★: quite important and have read clearfully
+★★: quite important and have read carefully
+# 2022.08
+★★ https://arxiv.org/pdf/2208.01121.pdf
+MIGHTEE-HI: Evolution of HI scaling relations of star-forming galaxies at z < 0.5∗
+Francesco Sinigaglia   ,1, 2, 3, 4 Giulia Rodighiero ,1, 2 Ed Elson et al.
+We perform spectral stacking of 9023 spectra of star-forming galaxies undetected in HI at 0.23 < z < 0.49. We stack galaxies in bins of galaxy properties (M∗, SFR, and sSFR, with sSFR ≡ M∗/SFR), obtaining 􏰀 5σ detections in most cases. low-M∗ galaxies have experienced a strong HI depletion during the last ∼ 4 Gyr, while massive galaxies have undergone a significant HI replenishment through some accretion mechanism, possibly minor mergers.
+
+★★ https://arxiv.org/pdf/2208.03842.pdf
+The cold gas and dust properties of red star-forming galaxies
+Ryan Chown,1,2★ Laura Parker,1 Christine D. Wilson, et al.
+we compare the molecular gas, total cold gas, and dust properties of red misfits against those of their blue counterparts (“blue actives”) taking non-detections into account using a survival analysis technique. red misfits as a population are likely quenching due to a shortage in gas supply.
+
+https://arxiv.org/pdf/2208.01936.pdf
+Beyond galaxy bimodality: the complex interplay between kinematic morphology and star formation in the local Universe
+A. Fraser-McKelvie 1, 2 and L. Cortese
+We measure the integrated stellar line-of-sight velocity to velocity dispersion ratio (V/σ) for 4574 galaxies in the stellar mass range 9.75 < logM⋆[M⊙] < 11.75. We show that at fixed stellar mass, the distribution of V/σ is not bimodal, and that a simple separation between fast and slow rotators is over-simplistic.
+
+https://arxiv.org/pdf/2208.01301.pdf
+The Star-forming Main Sequence of the Host Galaxies of Low-redshift Quasars
+MING-YANG ZHUANG (庄明阳)   1, 2 AND LUIS C. HO
+We investigate the star-forming main sequence of the host galaxies of a large, well-defined sample of 453 redshift ∼ 0.3 quasars with previously available star formation rates by deriving stellar masses from modeling their broad-band (grizy) spectral energy distribution. The vast majority (∼ 90%) of the quasars have star formation rates that place them on or above the galaxy star-forming main sequence, with more rapidly accreting AGNs displaced further above the main sequence.
+
+https://arxiv.org/pdf/2208.01664.pdf
+SDSS-IV MaNGA: The MaNGA Dwarf Galaxy Sample Presentation
+M. Cano-D ́ıaz   ,1 H.M. Herna ́ndez-Toledo et al.
+
 # 2022.07
 https://arxiv.org/pdf/2207.14320.pdf
 Massive Early-Type Galaxies in the HSC-SSP: Flux Fraction of Tidal Features and Merger Rates
