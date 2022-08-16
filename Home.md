@@ -2,6 +2,28 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.08
+
+★★ https://arxiv.org/pdf/2208.05348.pdf
+First release of Apertif imaging survey data
+Elizabeth A. K. Adams1, 2, B. Adebahr3, W. J. G. de Blok et al.
+We release all raw observational data from the first year of survey observations, for a total of 221 observations of 160 independent target fields, covering approximately one thousand square degrees of sky. 
+
+https://arxiv.org/pdf/2208.05534.pdf
+Warped Disk Galaxies. I. Linking U-type Warps in Groups/Clusters to Jellyfish Galaxies
+Woong-Bae G. Zee∗   ,1, 2 Suk-Jin Yoon∗   ,1, 2 Jun-Sung Moon   ,1, 2 Sung-Ho An   ,1, 2 Sanjaya Paudel   ,1, 2 and Kiyun Yun3
+Warped disk galaxies are classified into two morphologies: S- and U-types. we investigate whether both types are governed by the same mechanisms using the most extensive sample of ∼8000 nearby (0.02<z<0.06) massive (M∗/M⊙ >109) edge-on disks from SDSS. S-type -- tidal force. Indeed, U-types are more common in groups/clusters than in fields and they have stellar mass, gas fraction, sSFR enhancement and phase-space distribution closely analogous to RPS- induced jellyfish galaxies in clusters. 
+
+https://arxiv.org/pdf/2208.05995.pdf
+The Effect of Environment on Galaxy Spiral Arms, Bars, Concentration, and Quenching
+Beverly J. Smith,1 Mark L. Giroux,1 and Curtis Struck2
+For a sample of 4378 nearby spiral and S0 galaxies, Yu & Ho (2020) used Fourier analysis of Sloan Digital Sky Survey images to show that the strengths of the spiral arms and the pitch angles of the arms are inversely correlated with central concentration. When concentration is held fixed, both arm strength and pitch angle are correlated with sSFR, but f3 is not. Inconsistent results with Yu & Ho (2020).
+
+https://arxiv.org/pdf/2208.06426.pdf
+The ALMaQUEST Survey X: What powers merger induced star formation?
+Mallory D. Thorp1★, Sara L. Ellison1, Hsi-An Pan2, Lihwai Lin3, David R. Patton4, Asa F. L. Bluck5,6,
+Dan Walters1, Jillian M. Scudder7
+Galaxy mergers are known to trigger both extended and central star formation. This work presents spatially resolved measurements of CO emission collected with the Atacama Large Millimetre Array (ALMA) for 20 merging galaxies (either pairs or post-mergers) selected from the Mapping Nearby Galaxies at Apache Point Observatory (MaNGA) survey. merger-induced star formation can be driven by a variety of mechanisms, both within a galaxy and between different mergers, regardless of interaction stage.
+
 ★★ https://arxiv.org/pdf/2208.01121.pdf
 MIGHTEE-HI: Evolution of HI scaling relations of star-forming galaxies at z < 0.5∗
 Francesco Sinigaglia   ,1, 2, 3, 4 Giulia Rodighiero ,1, 2 Ed Elson et al.
