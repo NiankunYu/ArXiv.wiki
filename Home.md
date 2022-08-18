@@ -2,6 +2,15 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.08
+https://arxiv.org/pdf/2208.08245.pdf
+The technological and scientific development of ASKAP
+Bärbel S. Koribalski
+survey and some preliminary results.
+
+https://arxiv.org/pdf/2208.07608.pdf
+Galaxy And Mass Assembly (GAMA): Bulge-disk decomposition of KiDS data in the nearby universe
+Sarah Casura,1⋆ Jochen Liske,1 Aaron S. G. Robotham et al.
+We derive single S ́ersic fits and bulge-disk decompositions for 13096 galaxies at redshifts z < 0.08 in the GAMA II equatorial survey regions in the Kilo-Degree Survey (KiDS) g, r and i bands. Southern sky.
 
 ★★ https://arxiv.org/pdf/2208.05348.pdf
 First release of Apertif imaging survey data
