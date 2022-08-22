@@ -2,6 +2,11 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.08
+https://arxiv.org/pdf/2208.09008.pdf
+SDSS-IV MaNGA: the chemical co-evolution of gas and stars in spiral galaxies
+Michael J. Greener,1⋆ Alfonso Arag ́on-Salamanca et al.
+1619 spiral galaxies reveals how the metallicity of these systems has changed over the last 10 billion years since cosmic noon.
+
 https://arxiv.org/pdf/2208.08245.pdf
 The technological and scientific development of ASKAP
 Bärbel S. Koribalski
