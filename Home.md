@@ -2,6 +2,11 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.08
+https://arxiv.org/pdf/2208.10084.pdf
+HI content of massive red spiral galaxies observed by FAST
+Lan Wang,1,2★ Zheng Zheng et al.
+we observe HI content of the rest 113 massive red spiral galaxies using FAST. 75 of the 113 galaxies have HI detection with a signal-to-noise ratio (S/N) greater than 4.7. galaxies with HI detection have bluer outer disks than the galaxies without HI detection --> optically selected massive red spirals are not fully quenched, and the HI gas observed in many of the galaxies may exist in their outer blue disks.
+
 https://arxiv.org/pdf/2208.09008.pdf
 SDSS-IV MaNGA: the chemical co-evolution of gas and stars in spiral galaxies
 Michael J. Greener,1⋆ Alfonso Arag ́on-Salamanca et al.
