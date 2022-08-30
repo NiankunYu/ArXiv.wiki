@@ -2,6 +2,49 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.08
+★★: https://arxiv.org/pdf/2208.12495.pdf
+The H i Gas Disk Thickness of the Ultra-diffuse Galaxy AGC 242019
+Xin Li,1 Yong Shi,1,2★ Zhi-Yu Zhang,1,2 Jianhang Chen,3 Xiaoling Yu,1 Junzhi Wang,4 Qiusheng Gu1,2 and Songlin Li5,6
+we measure the radial profile of the Hi scale height (hg) and flaring angle (hg/𝑅) of AGC 242019 through the joint Poisson-Boltzmann
+equation based on its well spatially-resolved HI gas maps. H i disk of AGC 242019 has comparable thickness to dwarfs. This suggests that AGC 242019 is unlikely to experience much stronger stellar feedback than dwarf galaxies, which otherwise leads to a thicker disk for this galaxy.
+
+https://arxiv.org/pdf/2208.11038.pdf
+Still at Odds with Conventional Galaxy Evolution: The Star Formation History of Ultra-Diffuse Galaxy Dragonfly 44
+Kristi A. Webb,1,2★ Alexa Villaume et al.
+
+https://arxiv.org/pdf/2208.13392.pdf
+SDSS IV MaNGA - Star-Formation Driven Biconical Outflows in Face-On Galaxies
+D. Bizyaev1,2⋆, Yan-Mei Chen3,4, Yong Shi3,4, Namrata Roy5, Rogerio Riffel6,8, Rogemar A. Riffel7,8, Jos ́e G. Fern ́andez-Trincado9
+We find 132 face-on and low inclination galaxies with central star formation driven biconical gas outflows (FSFB) in the SDSS MaNGA
+FSFB objects have high central concentration of star formation, and also younger central stellar population with respect to their periphery.
+
+https://arxiv.org/pdf/2208.12950.pdf
+GASP XXXIX: MeerKAT hunts Jellyfish in A2626
+Tirna Deb,1,2⋆ Marc A.W. Verheijen et al.
+We present MeerKAT Hi observations of six jellyfish candidate galaxies (JFCGs) in the galaxy cluster, A2626. Two of the six galaxies JW100 and JW103, that were identified as JFCGs from B-band images, are confirmed as jellyfish galaxies (JFGs). 
+We also observe an anti-correlation between Hi and CO(2-1), which hints at an efficient conversion of Hi to H2 in the southern part of the tail. We find that both RPS and H i-to-H2 conversion are significant depletion channels for atomic gas. H i-to-H2 conversion is more efficient in the disc than in the tail.
+
+https://arxiv.org/pdf/2208.12605.pdf
+The Mass Scale of High-Redshift Galaxies: Virial Mass Estimates Calibrated with Stellar Dynamical Models from LEGA-C
+Arjen van der Wel,1 Josha van Houdt,2 et al.
+Dynamical models for 673 galaxies at z = 0.6−1.0 with spatially resolved (long-slit) stellar kinematic
+data from LEGA-C are used to calibrate virial mass estimates defined as M = Kσ′2 R, compared with ATLAS^3D.
+
+https://arxiv.org/pdf/2208.11955.pdf
+Walk on the Low Side: LOFAR explores the low-frequency radio emission of GASP jellyfish galaxies
+Alessandro Ignesti   ,1 Benedetta Vulcani et al.
+ We present new 144 MHz images provided by the LOFAR Two-metre Sky Survey for a sample of six galaxies from the GASP survey. 
+Radio tails typically have higher radio-to-Hα ratios than the disks, thus we suggest that the radio emission is boosted by the electrons stripped from the disks.
+
+https://arxiv.org/pdf/2208.11454.pdf
+H I HOD – I. The Halo Occupation Distribution of H I Galaxies
+Fei Qin,1, ∗ Cullan Howlett,2 Adam R. H. Stevens,3 and David Parkinson1
+
+https://arxiv.org/pdf/2208.11668.pdf
+SEARCHING FOR SPECTROSCOPIC SIGNATURES OF ONGOING QUENCHING IN SDSS GALAXIES
+Andrea Weibel1,2, Enci Wang1, Simon J. Lilly1
+we estimate the “star formation change parameter”, SFR79, which characterizes the current SFR relative to the average during the last 800 Myr, for ∼ 300’000 galaxies selected from the Sloan Digital Sky Survey (SDSS).
+
 https://arxiv.org/pdf/2208.10084.pdf
 HI content of massive red spiral galaxies observed by FAST
 Lan Wang,1,2★ Zheng Zheng et al.
