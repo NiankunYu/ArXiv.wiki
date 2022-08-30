@@ -2,6 +2,22 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.08
+https://arxiv.org/pdf/2208.12858.pdf
+Molecular Fraction in the Galactic Center: The Central Molecular and HI Zones
+Yoshiaki Sofue⋆
+
+★★: https://arxiv.org/pdf/2208.12943.pdf
+Unveiling the nature of polar-ring galaxies from deep imaging
+Aleksandr V. Mosenkov1,2, Vladimir P. Reshetnikov2,3, Maria N. Skryabina3 and Zacory Shakespear1
+In this paper, we study a sample of polar-ring galaxies (PRGs) based on optical imaging from the Sloan Digital Sky Survey (SDSS) Stripe 82 and other deep surveys. 
+the gravitational interaction and merging of galaxies are the most plausible mechanisms for the formation of polar-ring galaxies.
+但是这个文章里面有一半都不是polar ring galaxies, 因为环状结构真的不明显。所以因为merger导致polar ring 的结论下的还是有点早了。
+
+https://arxiv.org/pdf/2208.13406.pdf
+Metallicity of the intermediate velocity H i clouds derived based on the sub-mm dust emission for the whole sky
+Takahiro Hayakawa,1★ and Yasuo Fukui1
+We have carried out a multiple regression analysis of the 21 cm H i emission combined with the sub-mm dust emission over 80 per cent of the sky at a resolution of 47 arcmin. 这个文章通过比较local 的H I, sub-mm发射（dust）,metallicity (depends on gas-to-dust ratio)的分布，然后说中等速度云团的主要起源还是吸积外部的低金属中性氢云团。
+
 ★★: https://arxiv.org/pdf/2208.12495.pdf
 The H i Gas Disk Thickness of the Ultra-diffuse Galaxy AGC 242019
 Xin Li,1 Yong Shi,1,2★ Zhi-Yu Zhang,1,2 Jianhang Chen,3 Xiaoling Yu,1 Junzhi Wang,4 Qiusheng Gu1,2 and Songlin Li5,6
