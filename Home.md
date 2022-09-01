@@ -2,6 +2,16 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.08
+★★: https://arxiv.org/pdf/2208.13917.pdf
+Star Formation Suppression by Tidal Removal of Cold Molecular Gas from an Intermediate-Redshift Massive Post-starburst Galaxy
+Justin S. Spilker,1 Katherine A. Suess,2, 3  et al.
+We present the discovery of vast molecular tidal features extending up to 64 kpc outside of a massive z = 0.646 post-starburst galaxy that recently concluded its primary star-forming episode. The tidal tails contain (1.2 ± 0.1) × 1010 M⊙ of molecular gas, 47 ± 5% of the total cold gas reservoir of the system. We infer that the cold gas was stripped from the host galaxies during the merger, which is most likely responsible for triggering the initial burst phase and the subsequent suppression of star formation. 
+
+https://arxiv.org/pdf/2208.14112.pdf
+The Carnegie-Irvine Galaxy Survey. X. Bulges in Stellar Mass-based Scaling Relations
+Hua Gao (高桦)   ,1,2,3 Luis C. Ho   ,1,4 and Zhao-Yu Li 
+We measure optical colors for the bulges of 312 disk galaxies from the Carnegie-Irvine Galaxy Sur- vey and convert their previously available R-band structural parameters to stellar mass parameters (Sigma_*, Sigma_1). ultra-dense bulges : probably relics of spheroids assembled in the early Universe.
+
 https://arxiv.org/pdf/2208.12858.pdf
 Molecular Fraction in the Galactic Center: The Central Molecular and HI Zones
 Yoshiaki Sofue⋆
