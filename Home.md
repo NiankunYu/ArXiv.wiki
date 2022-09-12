@@ -17,6 +17,46 @@ our sample into regular galaxies (𝐶-index≥ −0.2) and galaxies with centra
 𝐶-index<−0.2). Our environments cover ungrouped galaxies, low-mass groups (𝑀 ≤ 1012.5𝑀 ), high-mass groups (𝑀 in the range 200 ⊙ 200
 1012.5−14𝑀⊙) and clusters (𝑀200>1014𝑀⊙). while ‘outside-in’ quenching can be effective in groups, the process will not quickly quench the entire galaxy.
 
+★★: https://arxiv.org/pdf/2209.01720.pdf
+xGASS: The connection between angular momentum, mass and atomic gas fraction in nearby galaxies
+Jennifer A. Hardwick,1,2★ Luca Cortese,1,2 Danail Obreschkow1 and Barbara Catinella1,2
+We use a sample of 559 disc galaxies extracted from the eXtended GALEX Arecibo SDSS Survey (xGASS) to study the connection between baryonic angular momentum, mass and atomic gas fraction in the local Universe. Baryonic angular momenta are determined by combining Hi and H2 integrated profiles with two-dimensional stellar mass surface density profiles. We compare our findings with the predictions of the analytical stability model developed by Obreschkow et al. --> not so consistent.
+
+★★: https://arxiv.org/pdf/2209.01583.pdf
+A giant umbrella-like stellar stream around the tidal ring galaxy NGC 922
+David Martínez-Delgado1,⋆, Santi Roca-Fàbrega et al.
+We present new deep images of the NGC 922 tidal ring galaxy and its surroundings from DESI. The deep images reveal that this tidal structure is mainly composed by a fainter giant umbrella-like shape and thus it was formed from the tidal disruption of a different satellite. a total stellar mass for the stream between 6.9 –8.5 ×108 M⊙. the formation of its tidal ring from the infall of a gas rich satellite around 150 Myr ago.
+
+https://arxiv.org/pdf/2209.02872.pdf
+PHANGS: Constraining Star Formation Timescales Using the Spatial Correlations of Star Clusters and Giant Molecular Clouds
+Jordan A. Turner,1 ⋆ Daniel A. Dale,1 James Lilly et al.
+ Here we study the connection between young star clusters and cold gas across a range of extragalactic environments by combining the high resolution (1′′) PHANGS–ALMA catalogue of GMCs with the star cluster catalogues from PHANGS–HST. 
+after 4−6 Myr the star clusters are no longer associated with any gas clouds. 
+
+https://arxiv.org/pdf/2209.03298.pdf
+MaNGA 8313-1901: gas accretion observed in a blue compact dwarf galaxy?
+Mengting Ju (居梦婷)   ,1, 2 Jun Yin (尹君) et al.
+MaNGA data, HAlpha, the galaxy is experiencing an accretion of cold gas, instead of a merger event involving galaxies with significant pre-existing old stars. 
+
+https://arxiv.org/pdf/2209.03376.pdf
+Metal-Enriched Neutral Gas Reservoir around a Strongly-lensed, Low-mass Galaxy at z = 4 Identified by JWST/NIRISS and VLT/MUSE
+Xiaojing Lin   ,1 Zheng Cai   ,1 Siwei Zou et al.
+
+https://arxiv.org/pdf/2209.03380.pdf
+Physics of ULIRGs with MUSE and ALMA: PUMA IV.
+No tight relation between cold molecular outflow rates and AGN luminosities
+I. Lamperti1,⋆ M. Pereira-Santaella1, M. Perna et al.
+
+https://arxiv.org/pdf/2209.03490.pdf
+Evolution of Galaxy Types and HI Gas in Hickson Compact Groups
+Yao Liu1,2,3 and Ming Zhu1,2
+40 galaxy groups with HI data available from literature. the sequential acquisition of neighbors from surrounding larger-scale structures has affected the morphology transition and star formation efficiency in compact groups.
+
+https://arxiv.org/pdf/2209.01389.pdf
+Cloud-scale Radio Surveys of Star Formation and Feedback in Triangulum Galaxy M 33: VLA Observations
+F. S. Tabatabaei,1,2,3,4⋆ W. Cotton
+We present a multi-band radio continuum survey of the local group galaxy M 33 down to ≃30pc linear resolution observed with VLA. Separating the thermal and nonthermal emission components, the correlation between different phases of the interstellar medium and the impact of massive star formation are also investigated.  Massive star formation amplifies the magnetic field and increases the number of high-energy cosmic ray electrons, which can help the onset of winds and outflows.
+
 https://arxiv.org/pdf/2209.00764.pdf
 Environmental cluster effects and galaxy evolution: The Hi properties of the Abell clusters A85/A496/A2670
 M. M. Lo ́pez-Guti ́errez,1⋆ H. Bravo-Alfaro et al.
