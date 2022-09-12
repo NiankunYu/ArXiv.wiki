@@ -3,6 +3,33 @@ Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.09
 
+★★: https://arxiv.org/pdf/2209.00390.pdf
+GLOBAL HI PROPERTIES OF GALAXIES VIA SUPER-PROFILE ANALYSIS
+Minsu Kim 1 and Se-Heon Oh
+We present a new method which constructs an Hi super-profile of a galaxy which is based on profile decomposition analysis. 
+As a practical test, we apply our new method to 64 high-resolution H i data cubes of nearby galaxies in the local Universe which are taken from THINGS and LITTLE THINGS.
+
+★★: https://arxiv.org/pdf/2209.00290.pdf
+The SAMI Galaxy Survey: Using concentrated star-formation and stellar population ages to understand environmental quenching
+Di Wang (王迪),1,2★ Scott M. Croom,1,2 Julia J. Bryant, et al.
+we separate
+our sample into regular galaxies (𝐶-index≥ −0.2) and galaxies with centrally concentrated star-formation (SF-concentrated;
+𝐶-index<−0.2). Our environments cover ungrouped galaxies, low-mass groups (𝑀 ≤ 1012.5𝑀 ), high-mass groups (𝑀 in the range 200 ⊙ 200
+1012.5−14𝑀⊙) and clusters (𝑀200>1014𝑀⊙). while ‘outside-in’ quenching can be effective in groups, the process will not quickly quench the entire galaxy.
+
+https://arxiv.org/pdf/2209.00764.pdf
+Environmental cluster effects and galaxy evolution: The Hi properties of the Abell clusters A85/A496/A2670
+M. M. Lo ́pez-Guti ́errez,1⋆ H. Bravo-Alfaro et al.
+We study the impact of local environment on the transformation of spiral galaxies in three nearby (z < 0.08) Abell clusters: A85/A496/A2670. HI, VLA --> ram-pressure plays an important role in stripping and transforming late-types. Phase-space diagrams and our search for substructures helped to trace the dynamical stage of the three systems. 
+
+https://arxiv.org/pdf/2208.14950.pdf
+The EDGE-CALIFA survey: The role of spiral arms and bars in driving central molecular gas concentrations
+Si-Yue Yu1 ⋆, Veselina Kalinova, et al.
+study the dependence of the concentration of CO luminosity (CCO) and molecular gas (Cmol) and the star formation rate (CSFR ) in the central ∼ 2 kpc on the strength of non-axisymmetric disk structure using a sample of 57 disk galaxies selected from the EDGE-CALIFA survey. the disk structure, either spirals or bars, can transport gas to the central regions, with higher inflow rates corresponding to stronger structure, and consequently boost central star formation. 
+
+https://arxiv.org/pdf/2208.14974.pdf
+Full spectrum fitting with photometry in ppxf: non-parametric star formation history, metallicity and the quenching boundary from 3200 LEGA-C galaxies at redshift z ≈ 0.8
+Michele Cappellari⋆
 
 # 2022.08
 ★★: https://arxiv.org/pdf/2208.13917.pdf
