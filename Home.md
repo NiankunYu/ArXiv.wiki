@@ -2,6 +2,16 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.09
+https://arxiv.org/pdf/2209.03987.pdf
+A Catalog of Quasar Properties from Sloan Digital Sky Survey Data Release 16
+Qiaoya Wu1, 2 and Yue Shen1, 3
+We present a catalog of continuum and emission line properties for 750,414 broad-line quasars from optical spectroscopy. These quasars cover broad ranges in redshift (0.1 􏰀 z 􏰀 6) and luminosity (44 􏰀 log(Lbol/erg s−1) 􏰀 48) .single-epoch virial black hole masses and bolometric luminosities.
+
+★★: https://arxiv.org/pdf/2209.04390.pdf
+SFR estimations from z = 0 to z = 0.9
+A comparison of SFR calibrators for star-forming galaxies
+M. Figueira1, 2, A. Pollo et al.
+ The far and near UV (FUV and NUV, respectively), u-band and 24-μm bands, as well as LTIR, are found to be good SFR tracers up to z ∼ 0.9 with a strong dependence on the attenuation prescription used for the bluest bands (scatter of SFR of 0.26, 0.14, 0.15, 0.23, and 0.24 dex for VIPERS, and 0.25, 0.24, 0.09, 0.12, and 0.12 dex for GSWLC). 
 
 ★★: https://arxiv.org/pdf/2209.00390.pdf
 GLOBAL HI PROPERTIES OF GALAXIES VIA SUPER-PROFILE ANALYSIS
