@@ -2,6 +2,29 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.09
+** https://arxiv.org/pdf/2209.05500.pdf
+Ultra-Diffuse Galaxies as Extreme Star-forming Environments II: Star Formation and Pressure Balance in H I-Rich UDGs
+Erin Kado-Fong   ,1 Chang-Goo Kim   ,1 Jenny E. Greene   ,1 and Lachlan Lancaster
+we compare the spatially resolved star formation activity of 22 H I-selected UDGs and 21 “normal” dwarf galaxies within 120 Mpc to predictions within the pressure-regulated, feedback-modulated (PRFM) theory of star formation. Our results suggest that despite their low star formation efficiencies, the H I-rich UDGs need not be forming stars in an exotic manner. Spatially resolved relation between Sigma_SFR and Sigma_HI.
+
+** https://arxiv.org/pdf/2209.05497.pdf
+The edges of galaxies: tracing the limits of star formation
+Nushkia Chamba,1⋆ Ignacio Trujillo2, 3 and Johan H. Knapen2, 3
+we define the edge of a galaxy as the outermost radial location associated with a significant drop in either past or ongoing in-situ star formation. We explore ∼1000 low-inclination galaxies with a wide range in morphology (dwarfs to ellipticals) and stellar mass (107 M⊙ < M⋆ < 1012 M⊙ ). We find this characteristic feature at the following mean stellar mass density which varies with galaxy morphology: 2.9 ± 0.10 M⊙/pc2 for ellipticals, 1.1 ± 0.04 M⊙/pc2 for spirals and 0.6 ± 0.03 M⊙/pc2 for present-day star forming dwarfs. 
+
+https://arxiv.org/pdf/2209.05525.pdf
+The SAMI – Fornax Dwarfs Survey II: The Stellar Mass Fundamental Plane and the Dark Matter fraction of Dwarf Galaxies
+Kelley M. Hess1, 2, 3⋆, Ralf Kotulla4, Hao Chen et al.
+
+https://arxiv.org/pdf/2209.06009.pdf
+Ultrafaint Dwarf Galaxy Candidates in the M81 Group: Signatures of Group Accretion
+Eric F. Bell et al.
+
+https://arxiv.org/pdf/2209.05886.pdf
+Deepest far ultraviolet view of a central field in the Coma cluster by AstroSat UVIT
+Smriti Mahajan1*, Kulinder Pal Singh et al. 
+galaxies with unusual FUV morphology which are likely to be galaxies experiencing ram-pressure stripping in the cluster. All the distorted sources are likely to have fallen into the cluster recently, and hence have not virialised yet. 
+
 https://arxiv.org/pdf/2209.04466.pdf
 GOALS-JWST: NIRCam and MIRI Imaging of the Circumnuclear Starburst Ring in NGC 7469
 Thomas Bohn,1 Hanae Inami, et al.
