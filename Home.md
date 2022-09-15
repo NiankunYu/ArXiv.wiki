@@ -2,6 +2,21 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.09
+https://arxiv.org/pdf/2209.04466.pdf
+GOALS-JWST: NIRCam and MIRI Imaging of the Circumnuclear Starburst Ring in NGC 7469
+Thomas Bohn,1 Hanae Inami, et al.
+NGC 7469 is a nearby, z = 0.016317, luminous infrared galaxy (LIRG) that hosts both a Seyfert Type-1.5 nucleus and a circumnuclear starburst ring with a radius of ∼0.5 kpc. The addition of these young regions confirm the age bimodality seen in the star-forming regions of the ring. These results illustrate the effectiveness of JWST in identifying and characterizing previously hidden star formation in the densest star-forming environments around AGN.
+
+https://arxiv.org/pdf/2209.06741.pdf
+GOALS-JWST: Tracing AGN Feedback on the Star-Forming ISM in NGC 7469
+Thomas S.-Y. Lai (賴劭愉)   ,1 Lee Armus et al.
+We take advantage of the high spatial/spectral resolution of JWST/MIRI to isolate the star-forming regions surrounding the central active nucleus and study the properties of the dust and warm molecular gas on ∼ 100 pc scales. However, the bulk of the dust and molecular gas in the ring appears unaffected by the ionizing radiation or the outflowing wind from the AGN.
+
+https://arxiv.org/pdf/2209.06219.pdf
+AGN Selection and Demographics in GOODS-S/HUDF from X-ray to Radio
+JIANWEI LYU (吕建伟 ),1 STACEY ALBERTS,1 GEORGE H. RIEKE,1 AND WIPHU RUJOPAKARN2, 
+ a robust analysis of the source optical-to-mid-IR SEDs featuring (semi-)empirical AGN and galaxy dust emission models and Baysian fitting techniques, ultra-deep VLA 3 and 6 GHz observations, and an integrated analysis of various AGN selection techniques, including X-ray properties, UV-to-MIR SED analysis, optical spectral features, mid-IR colors, ra- dio loudness and spectral slope, and AGN variability. In total, we report ∼900 AGNs over the ∼170 arcmin2 3D-HST GOODS-S footprint, which has doubled the AGN number identified in the previous X-ray sample with ∼26% of our sample undetected in the deepest Chandra image. 
+
 https://arxiv.org/pdf/2209.03987.pdf
 A Catalog of Quasar Properties from Sloan Digital Sky Survey Data Release 16
 Qiaoya Wu1, 2 and Yue Shen1, 3
