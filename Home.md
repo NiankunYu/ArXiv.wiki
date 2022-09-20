@@ -3,6 +3,15 @@ Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.09
 
+https://arxiv.org/pdf/2209.07189.pdf
+A GMOS/IFU Study of Jellyfish Galaxies in Massive Clusters
+Jeong Hwan Lee,1 Myung Gyoon Lee,1 Jae Yeon Mun,2 Brian S. Cho,1 and Jisu Kang1
+BPT diagrams show that various mechanisms (star formation, AGN, or mixed effects) are ionizing gas in these galaxies. These high SFR values imply that RPS triggers intense star formation activity in these extreme jellyfish galaxies. The phase-space diagrams demonstrate that the jellyfish galaxies with higher stellar masses and higher host cluster velocity dispersion are likely to have more enhanced star formation activity.
+
+https://arxiv.org/pdf/2209.06875.pdf
+The luminosity function of ringed galaxies
+Daniil V. Smirnov, Vladimir P. Reshetnikov
+
 * https://arxiv.org/pdf/2209.07613.pdf
 Galaxy mergers can rapidly shut down star formation
 Sara L. Ellison1, Scott Wilkinson et al. 
@@ -17,12 +26,12 @@ https://arxiv.org/pdf/2209.07691.pdf
 Conditional Hi mass functions and the Hi-to-halo mass relation in the local Universe 
 Xiao Li   ,1 Cheng Li   ,1 H.J. Mo   ,2 Ting Xiao   ,3 and Jing Wang 
 
-** https://arxiv.org/pdf/2209.05500.pdf
+* https://arxiv.org/pdf/2209.05500.pdf
 Ultra-Diffuse Galaxies as Extreme Star-forming Environments II: Star Formation and Pressure Balance in H I-Rich UDGs
 Erin Kado-Fong   ,1 Chang-Goo Kim   ,1 Jenny E. Greene   ,1 and Lachlan Lancaster
 we compare the spatially resolved star formation activity of 22 H I-selected UDGs and 21 “normal” dwarf galaxies within 120 Mpc to predictions within the pressure-regulated, feedback-modulated (PRFM) theory of star formation. Our results suggest that despite their low star formation efficiencies, the H I-rich UDGs need not be forming stars in an exotic manner. Spatially resolved relation between Sigma_SFR and Sigma_HI.
 
-** https://arxiv.org/pdf/2209.05497.pdf
+* https://arxiv.org/pdf/2209.05497.pdf
 The edges of galaxies: tracing the limits of star formation
 Nushkia Chamba,1⋆ Ignacio Trujillo2, 3 and Johan H. Knapen2, 3
 we define the edge of a galaxy as the outermost radial location associated with a significant drop in either past or ongoing in-situ star formation. We explore ∼1000 low-inclination galaxies with a wide range in morphology (dwarfs to ellipticals) and stellar mass (107 M⊙ < M⋆ < 1012 M⊙ ). We find this characteristic feature at the following mean stellar mass density which varies with galaxy morphology: 2.9 ± 0.10 M⊙/pc2 for ellipticals, 1.1 ± 0.04 M⊙/pc2 for spirals and 0.6 ± 0.03 M⊙/pc2 for present-day star forming dwarfs. 
@@ -60,13 +69,13 @@ A Catalog of Quasar Properties from Sloan Digital Sky Survey Data Release 16
 Qiaoya Wu1, 2 and Yue Shen1, 3
 We present a catalog of continuum and emission line properties for 750,414 broad-line quasars from optical spectroscopy. These quasars cover broad ranges in redshift (0.1 􏰀 z 􏰀 6) and luminosity (44 􏰀 log(Lbol/erg s−1) 􏰀 48) .single-epoch virial black hole masses and bolometric luminosities.
 
-★★: https://arxiv.org/pdf/2209.04390.pdf
+★: https://arxiv.org/pdf/2209.04390.pdf
 SFR estimations from z = 0 to z = 0.9
 A comparison of SFR calibrators for star-forming galaxies
 M. Figueira1, 2, A. Pollo et al.
  The far and near UV (FUV and NUV, respectively), u-band and 24-μm bands, as well as LTIR, are found to be good SFR tracers up to z ∼ 0.9 with a strong dependence on the attenuation prescription used for the bluest bands (scatter of SFR of 0.26, 0.14, 0.15, 0.23, and 0.24 dex for VIPERS, and 0.25, 0.24, 0.09, 0.12, and 0.12 dex for GSWLC). 
 
-★★: https://arxiv.org/pdf/2209.00390.pdf
+★: https://arxiv.org/pdf/2209.00390.pdf
 GLOBAL HI PROPERTIES OF GALAXIES VIA SUPER-PROFILE ANALYSIS
 Minsu Kim 1 and Se-Heon Oh
 We present a new method which constructs an Hi super-profile of a galaxy which is based on profile decomposition analysis. 
@@ -80,12 +89,12 @@ our sample into regular galaxies (𝐶-index≥ −0.2) and galaxies with centra
 𝐶-index<−0.2). Our environments cover ungrouped galaxies, low-mass groups (𝑀 ≤ 1012.5𝑀 ), high-mass groups (𝑀 in the range 200 ⊙ 200
 1012.5−14𝑀⊙) and clusters (𝑀200>1014𝑀⊙). while ‘outside-in’ quenching can be effective in groups, the process will not quickly quench the entire galaxy.
 
-★★: https://arxiv.org/pdf/2209.01720.pdf
+★: https://arxiv.org/pdf/2209.01720.pdf
 xGASS: The connection between angular momentum, mass and atomic gas fraction in nearby galaxies
 Jennifer A. Hardwick,1,2★ Luca Cortese,1,2 Danail Obreschkow1 and Barbara Catinella1,2
 We use a sample of 559 disc galaxies extracted from the eXtended GALEX Arecibo SDSS Survey (xGASS) to study the connection between baryonic angular momentum, mass and atomic gas fraction in the local Universe. Baryonic angular momenta are determined by combining Hi and H2 integrated profiles with two-dimensional stellar mass surface density profiles. We compare our findings with the predictions of the analytical stability model developed by Obreschkow et al. --> not so consistent.
 
-★★: https://arxiv.org/pdf/2209.01583.pdf
+★: https://arxiv.org/pdf/2209.01583.pdf
 A giant umbrella-like stellar stream around the tidal ring galaxy NGC 922
 David Martínez-Delgado1,⋆, Santi Roca-Fàbrega et al.
 We present new deep images of the NGC 922 tidal ring galaxy and its surroundings from DESI. The deep images reveal that this tidal structure is mainly composed by a fainter giant umbrella-like shape and thus it was formed from the tidal disruption of a different satellite. a total stellar mass for the stream between 6.9 –8.5 ×108 M⊙. the formation of its tidal ring from the infall of a gas rich satellite around 150 Myr ago.
