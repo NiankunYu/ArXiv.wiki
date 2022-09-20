@@ -2,6 +2,21 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.09
+
+* https://arxiv.org/pdf/2209.07613.pdf
+Galaxy mergers can rapidly shut down star formation
+Sara L. Ellison1, Scott Wilkinson et al. 
+Use CNN to identify galaxy post mergers (~500), and build samples of close galaxy pairs and non-mergers. frequency of post-merger galaxies that have rapidly shutdown their star formation following a previous starburst is 30-60 times higher than expected from a control sample of non-merging galaxies. No such excess for close galaxy pairs. 
+
+https://arxiv.org/pdf/2209.07539.pdf
+Origin and evolution of ultra-diffuse galaxies in different environments
+Jos ́e A. Benavides1,2 ⋆, Laura V. Sales
+Illustris-TNG. tidal effects, particularly in the lower mass dwarfs, are also a viable formation mechanism for some of these dwarfs, although subdominant in this simulation.
+
+https://arxiv.org/pdf/2209.07691.pdf
+Conditional Hi mass functions and the Hi-to-halo mass relation in the local Universe 
+Xiao Li   ,1 Cheng Li   ,1 H.J. Mo   ,2 Ting Xiao   ,3 and Jing Wang 
+
 ** https://arxiv.org/pdf/2209.05500.pdf
 Ultra-Diffuse Galaxies as Extreme Star-forming Environments II: Star Formation and Pressure Balance in H I-Rich UDGs
 Erin Kado-Fong   ,1 Chang-Goo Kim   ,1 Jenny E. Greene   ,1 and Lachlan Lancaster
