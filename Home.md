@@ -3,6 +3,29 @@ Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.09
 
+https://arxiv.org/pdf/2209.09088.pdf
+The shape of dark matter haloes: results from weak lensing in the Ultraviolet Near-Infrared Optical Northern Survey (UNIONS)
+Bailey Robison1,2★, Michael J. Hudson1 et al.
+masses 𝑀 ∼ 2.5×1013M⊙/h have halo ellipticities 𝑒 = 0.35 ± 0.09. Expressed as a fraction of the galaxy ellipticity, we find 𝑓h = 1.4 ± 0.4.
+
+* https://arxiv.org/pdf/2209.09269.pdf
+ASymba: HI global profile asymmetries in the Simba simulation
+M. Glowacki1,2,3★, N. Deg4†, S.-L. Blyth5, N. Hank6, R. Davé7,3, E. Elson3, K. Spekkens
+𝑀HI has the strongest correlation with all asymmetry measures, with weaker correlations also found with the number of mergers a galaxy has undergone, and gas and galaxy rotation.
+
+* https://arxiv.org/pdf/2209.09264.pdf
+Probing galaxy evolution through H i 21-cm emission and absorption: cur- rent status and prospects with the Square Kilometre Array
+Rajeshwari Dutta1,2*, Sushma Kurapati3, J. N. H. S. Aditya4 et al.
+
+https://arxiv.org/pdf/2209.09713.pdf
+A Tale of a Tail: A Tidally-Disrupting Ultra-Diffuse Galaxy in the M81 Group
+Rokas Žemaitis1⋆, Annette M. N. Ferguson et al.
+
+* https://arxiv.org/pdf/2209.09906.pdf
+The volume density of giant low surface brightness galaxies
+Anna S. Saburova,1,2★ Igor V. Chilingarian et al.
+Giant disky galaxies represent the large-size end of the volume density distribution of normal-sized spirals, suggesting the non-exceptional nature of giant discs. We observe a high active galactic nucleus fraction among the newly found gLSBGs.
+
 https://arxiv.org/pdf/2209.07189.pdf
 A GMOS/IFU Study of Jellyfish Galaxies in Massive Clusters
 Jeong Hwan Lee,1 Myung Gyoon Lee,1 Jae Yeon Mun,2 Brian S. Cho,1 and Jisu Kang1
