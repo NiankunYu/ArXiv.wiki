@@ -8,10 +8,43 @@ Tracing the Giant Outer Halo of the Mysterious Massive Disk Galaxy M104 I. Photo
 Jisu Kang,1 Myung Gyoon Lee,1 In Sung Jang et al.
 M104 (NGC 4594, the Sombrero galaxy) is a mysterious massive early-type galaxy that shows a dominant bulge and a prominent disk. we detect a large number of globular clusters (GCs) found out to R ≈ 35′ (∼ 100 kpc). The color distribution of these GCs shows two subpopulations: a blue (metal-poor) system and a red (metal-rich) system.  Our results imply that the metal-rich inner halo of M104 formed first via major mergers, and the metal-poor outer halo grew via numerous minor mergers.
 
+https://arxiv.org/pdf/2209.14526.pdf
+Appreciating mergers for understanding the non-linear Mbh–M∗,spheroid and Mbh–M∗,galaxy relations, updated herein, and the implications for the (reduced) role of AGN feedback
+Alister W. Graham1⋆, Nandini Sahu1,2  
+We present revised (black hole mass)-(spheroid stellar mass) and (black hole mass)-(galaxy stellar mass, size) scaling relations based on colour-dependent (stellar mass)-to-light ratios, for LTG, ETG, S0s. We use the spheroid (i.e., bulge and elliptical)
+size-mass relation to reveal how disc-galaxy mergers explain this offset and the dramatically
+lower Mbh/M∗,sph ratios in the elliptical galaxies. How mergers, rather than (only) feedback from active galactic nuclei, have shaped the high-mass end of the galaxy mass function.
+
+https://arxiv.org/pdf/2209.14326.pdf
+
+A UFO Seen Edge-On:
+Resolving Ultrafast Outflow Emission on ∼200-pc Scales with Chandra in the Active Nucleus of Mrk 34
+W. Peter Maksym,1 Martin Elvis et al.
+ These features indicate high-velocity (∼> 15, 000 km s−1 ′′
+line-of-sight) material separated spanning ∼ 0.5, within ∼ 200pc of the nucleus.
+
+https://arxiv.org/pdf/2209.14159.pdf
+Spiral Arms are Metal Freeways: Azimuthal Gas-Phase Metallicity Variations in Simulated Cosmological Zoom-in Flocculent Disks
+Matthew E. Orr,1,2★ Blakesley Burkhart et al.
+We examine the azimuthal variations in gas-phase metallicity profiles in simulated Milky Way mass disk galaxies from FIRE2. Local enrichment does not appear to be the dominant source of the azimuthal metallicity variations at 𝑧 ≈ 0, arms act as freeways channeling relatively metal poor gas radially inwards, and relatively enriched gas radially outwards.
+
+https://arxiv.org/pdf/2209.13604.pdf
+The Three Hundred project: Galaxy groups do not survive cluster infall
+Roan Haggar,1,2⋆ Ulrike Kuchner, et al.
+We find that half of group galaxies become gravitationally unbound from the group by the first pericentre, typically just 0.5 − 1 Gyr after cluster entry. 
+
 https://arxiv.org/pdf/2209.09088.pdf
 The shape of dark matter haloes: results from weak lensing in the Ultraviolet Near-Infrared Optical Northern Survey (UNIONS)
 Bailey Robison1,2★, Michael J. Hudson1 et al.
 masses 𝑀 ∼ 2.5×1013M⊙/h have halo ellipticities 𝑒 = 0.35 ± 0.09. Expressed as a fraction of the galaxy ellipticity, we find 𝑓h = 1.4 ± 0.4.
+
+https://arxiv.org/pdf/2209.14166.pdf
+Colour gradients of low-redshift galaxies in the DESI Legacy Imaging Survey
+Li-Wen Liao,1,2★ Andrew P. Cooper
+Our sample comprises ∼ 93, 000 galaxies with
+spectroscopic redshifts and ∼ 574,000 galaxies with photometric redshifts. We focus on
+gradients across a radial range 0.5𝑅eff to 𝑅eff.  the colour gradients of most galaxies in our sample are negative (redder towards the
+centre).
 
 * https://arxiv.org/pdf/2209.09269.pdf
 ASymba: HI global profile asymmetries in the Simba simulation
