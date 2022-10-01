@@ -3,6 +3,11 @@ Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.09
 
+* https://arxiv.org/pdf/2209.14677.pdf
+Tracing the Giant Outer Halo of the Mysterious Massive Disk Galaxy M104 I. Photometry of the Extended Globular Cluster Systems∗
+Jisu Kang,1 Myung Gyoon Lee,1 In Sung Jang et al.
+M104 (NGC 4594, the Sombrero galaxy) is a mysterious massive early-type galaxy that shows a dominant bulge and a prominent disk. we detect a large number of globular clusters (GCs) found out to R ≈ 35′ (∼ 100 kpc). The color distribution of these GCs shows two subpopulations: a blue (metal-poor) system and a red (metal-rich) system.  Our results imply that the metal-rich inner halo of M104 formed first via major mergers, and the metal-poor outer halo grew via numerous minor mergers.
+
 https://arxiv.org/pdf/2209.09088.pdf
 The shape of dark matter haloes: results from weak lensing in the Ultraviolet Near-Infrared Optical Northern Survey (UNIONS)
 Bailey Robison1,2★, Michael J. Hudson1 et al.
