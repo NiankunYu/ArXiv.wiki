@@ -8,6 +8,20 @@ Tracing the Giant Outer Halo of the Mysterious Massive Disk Galaxy M104 I. Photo
 Jisu Kang,1 Myung Gyoon Lee,1 In Sung Jang et al.
 M104 (NGC 4594, the Sombrero galaxy) is a mysterious massive early-type galaxy that shows a dominant bulge and a prominent disk. we detect a large number of globular clusters (GCs) found out to R ≈ 35′ (∼ 100 kpc). The color distribution of these GCs shows two subpopulations: a blue (metal-poor) system and a red (metal-rich) system.  Our results imply that the metal-rich inner halo of M104 formed first via major mergers, and the metal-poor outer halo grew via numerous minor mergers.
 
+* https://arxiv.org/pdf/2209.13437.pdf
+Star-forming early- and quiescent late-type galaxies in the local Universe
+E.-D. Paspaliaris1, 2, E. M. Xilouris et al.
+ We find that about 47% of E/S0 galaxies in our sample show ongoing star-formation activity and 8% of late-type galaxies are quiescent. star-forming galaxies preferably reside in lower-density environments compared to the quiescent ones, which exhibit a higher percentage of sources being members of groups.
+
+https://arxiv.org/pdf/2209.13059.pdf
+Barbell shaped giant radio galaxy with ∼ 100 kpc kink in the jet
+Pratik Dabhade1⋆, Timothy W. Shimwell et al.
+Our observations have firmly established its redshift of 0.09956 and unveiled its exceptional jet structure extending more than ∼ 200 kpc leading to a peculiar ‘kink’ structure of ∼ 100 kpc. 
+
+https://arxiv.org/pdf/2209.13069.pdf
+Signs of environmental effects on star-forming galaxies in the Spiderweb protocluster at z=2.16
+J. M. Pérez-Martínez,1,2,3★ H. Dannerbauer et al.
+
 https://arxiv.org/pdf/2209.14526.pdf
 Appreciating mergers for understanding the non-linear Mbh–M∗,spheroid and Mbh–M∗,galaxy relations, updated herein, and the implications for the (reduced) role of AGN feedback
 Alister W. Graham1⋆, Nandini Sahu1,2  
