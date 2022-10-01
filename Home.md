@@ -13,6 +13,43 @@ Star-forming early- and quiescent late-type galaxies in the local Universe
 E.-D. Paspaliaris1, 2, E. M. Xilouris et al.
  We find that about 47% of E/S0 galaxies in our sample show ongoing star-formation activity and 8% of late-type galaxies are quiescent. star-forming galaxies preferably reside in lower-density environments compared to the quiescent ones, which exhibit a higher percentage of sources being members of groups.
 
+* https://arxiv.org/pdf/2209.12199.pdf
+RC100: Rotation Curves of 100 Massive Star-Forming Galaxies at z=0.6-2.5 Reveal Little Dark Matter on Galactic Scales
+A. Nestor Shachar1, S.H. Price2, N.M. Förster Schreiber2, R. Genzel et al.
+We analyze Hα or CO rotation curves (RCs) extending out to several galaxy effective radii for 100
+massive, large, star-forming disk galaxies (SFGs) across the peak of cosmic galaxy star formation
+(𝑧~0.6 − 2.5)
+
+* https://arxiv.org/pdf/2209.11238.pdf
+Cosmicflows-4
+R. Brent Tully,1 Ehsan Kourkchi et al.
+With Cosmicflows-4, distances are compiled for 55,877 galaxies gathered into 38,065 groups. Eight methodologies are employed, with the largest numbers coming from the correlations between the pho- tometric and kinematic properties of spiral galaxies (TF) and elliptical galaxies (FP). 
+
+* https://arxiv.org/pdf/2209.10994.pdf
+The Arecibo Galaxy Environment Survey XII : Optically dark HI clouds in the Leo I Group
+Rhys Taylor   ,1 Joachim Ko ̈ppen et al.
+we report the discovery of five Hi clouds in the Leo I group without detected optical counterparts.
+Hi masses range from 2.6×106 – 9.0×106M⊙ and velocity widths (W50) from 16 – 42 km s−1. we favour a tidal debris scenario to explain the clouds, we cannot rule out a primordial origin.
+
+https://arxiv.org/pdf/2209.11240.pdf
+Detailed study of galaxies with the stellar counter-rotation phenomenon
+Gasymov Damir𝑎,∗ and Katkov Ivan
+
+https://arxiv.org/pdf/2209.11784.pdf
+Lack of influence of the environment in the earliest stages of massive galaxy formation
+MariannaAnnunziatella,1,2 PabloG.Pe ́rez-Gonza ́lez et al.
+This expedites a sufficiently accurate estimate of the local environment and a robust
+derivation of the star formation histories of a complete sample of 332 massive galaxies (> 1010M⊙) at redshift
+1 ≤ z ≤ 1.5 in the GOODS-N field.  those massive galaxies starting their formation first would merge with neigh- bors and sweep their environment earlier. On the other hand, galaxies formed more recently (zM−w < 2.5) are accreted into large scale structures at later times and we are observing them before sweeping their environment or, alternatively, they are less likely to affect their environment. 
+
+https://arxiv.org/pdf/2209.12422.pdf
+Six More Ultra-Faint Milky Way Companions Discovered in the DECam Local Volume Exploration Survey
+ W. Cerny   ,1, 2, 3 C. E. Mart ́ınez-Va ́zquez et al.
+
+https://arxiv.org/pdf/2209.12850.pdf
+SIT 45: An interacting, compact, and star-forming isolated galaxy triplet.
+D. Grajales-Medina1, 2, M. Argudo-Fernández et al.
+
 https://arxiv.org/pdf/2209.13059.pdf
 Barbell shaped giant radio galaxy with ∼ 100 kpc kink in the jet
 Pratik Dabhade1⋆, Timothy W. Shimwell et al.
