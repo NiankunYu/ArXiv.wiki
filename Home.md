@@ -1,6 +1,40 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
+# 2022.10
+https://arxiv.org/pdf/2209.15587.pdf
+Investigating the Effect of Galaxy Interactions on Star Formation at 0.5 < z < 3.0
+Ekta A. Shah,1, 2, 3 Jeyhan S. Kartaltepe,1 Christina T. Magagnoli, et al.
+we measure the SFR enhancement in a total of 2351 (1327) massive (M∗ > 1010M⊙) major (1 < M1/M2 < 4) spectroscopic galaxy pairs at 0.5 < z < 3.0 with ∆V < 5000 km s−1 (1000 km s−1) and projected separation < 150 kpc selected from the COSMOS and CANDELS fields. The level of SFR enhancement is a factor of ∼ 1.5 higher at 0.5 < z < 1 than at 1 < z < 3 in the closest
+projected separation bin.
+
+* https://arxiv.org/pdf/2209.15417.pdf
+Multiple gas acquisition events in galaxies with dual mis- aligned gas disks
+Xiao Cao1,2,3, Yan-Mei Chen1,2,3, Yong Shi1,2,3, Min Bao et al.
+we report a new configuration in two galaxies where both contain two gas disks misaligned with each other and also with the stellar disk. Such systems are not expected to be stable or long-lasting, challenging the traditional picture of gas accretion of galaxies and their angu- lar momentum build-up.
+
+https://arxiv.org/pdf/2209.15235.pdf
+Ram Pressure Stripping and ISM disc Truncation : Prediction vs. Observation
+Seona Lee1, Yun-Kyeong Sheen2, Hyein Yoon1,3,4, Yara Jaffé5 and Aeree Chung1
+
+https://arxiv.org/pdf/2210.01556.pdf
+Nuclear star cluster formation in star-forming dwarf galaxies⋆ Katja Fahrion⋆⋆,1, Teodora-Elena Bulichi et al.
+we present the first spectroscopic analysis of a sample of nine nucleated late-type dwarf galaxies with the aim of identifying the dominant NSC formation pathway.  The NSCs of the most massive galaxies in our sample show significant contributions from young and enriched populations that indicate additional mass growth through central star formation.
+
+https://arxiv.org/pdf/2210.01140.pdf
+Optimized Photometric Redshifts for the Cosmic Assembly Near-Infrared Deep Extragalactic Legacy Survey (CANDELS)
+Dritan Kodra,1, 2 Brett H. Andrews,1, 2 Jeffrey A. Newman et al.
+We present the first comprehensive release of photometric redshifts (photo-𝑧’s) from the Cosmic Assembly Near-Infrared Deep Extragalactic Legacy Survey (CANDELS) team.
+
+https://arxiv.org/pdf/2210.01982.pdf
+The correlation between WISE 12 𝜇m emission and molecular gas tracers on sub-kpc scales in nearby star-forming galaxies
+Yang Gao,1 Qing-Hua Tan,1 Yu Gao,2, 1 Min Fang,1 Ryan Chown,3 Qian Jiao,4, 1 and Chun-Sheng Luo
+We complement the MALATANG sample of dense gas in nearby galaxies with archival observations of 12CO and its isotopologues to determine scaling relations between WISE 12 𝜇m emission and molecular gas tracers at sub-kiloparsec scales. WISE 12 𝜇m emission can be used to trace total molecular gas instead of dense molecular gas.
+
+https://arxiv.org/pdf/2210.02818.pdf
+Outflows Driven by Direct and Reprocessed Radiation Pressure in Massive Star Clusters
+Shyam H. Menon ,1★ Christoph Federrath ,1,2† Mark R. Krumholz 
+
 # 2022.09
 
 * https://arxiv.org/pdf/2209.14677.pdf
