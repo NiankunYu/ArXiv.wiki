@@ -14,6 +14,9 @@ We divide the full sample of 249 galaxies into 161 spirals, 64 irregulars, 15 me
 and 9 elliptical galaxies to measure their 𝑀HI − 𝑀★ relations. non-linear model is preferred over the linear one for the full H i-selected sample with a measured transition stellar mass of log (𝑀 /𝑀 ) = 9.15+0.8 , beyond which the measured slope flattens.  the lack of H i gas is ultimately responsible for the decreasing star formation rate observed in the massive main sequence galaxies
 
 https://arxiv.org/pdf/2210.03832.pdf
+Molecular Gas Reservoirs in Massive Quiescent Galaxies at z ∼ 0.7 Linked to Late Time Star Formation CHARITY WOODRUM,1 CHRISTINA C. WILLIAMS et al. 
+We explore how the presence of detectable molecular gas depends on the inferred star formation histories (SFHs) in 8 massive, quiescent galaxies at z ∼ 0.7.  the molecular gas content is unrelated to the rate of star formation de- cline prior to the most recent 1 Gyr, suggesting that the gas reservoirs are not leftover from their primary star formation epoch. However, the recent SFHs of CO-detected galaxies demonstrate evidence for secondary bursts of star formation in their last Gyr.
+
 https://arxiv.org/pdf/2209.15587.pdf
 Investigating the Effect of Galaxy Interactions on Star Formation at 0.5 < z < 3.0
 Ekta A. Shah,1, 2, 3 Jeyhan S. Kartaltepe,1 Christina T. Magagnoli, et al.
