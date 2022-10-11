@@ -2,6 +2,18 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.10
+https://arxiv.org/pdf/2210.03509.pdf
+The impact of environment on the lives of disk galaxies as revealed by SDSS-IV MaNGA
+Shuang Zhou1⋆, Michael Merrifield et al.
+The MaNGA survey allows us to define a large mass-matched sample of 574 galaxies with high-quality integrated spectra in each category. Semi-analytic spectral fitting of a full chemical evolution model to these spectra confirms these differences, with low-mass satellites having a shorter period of star formation and chem- ical enrichment typical of a closed box, while central galaxies have more extended histories, with evidence of on-going gas accretion over their lifetimes. 
+
+* https://arxiv.org/pdf/2210.04651.pdf
+MIGHTEE-H i: The 𝑀HI − 𝑀★ relation over the last billion years
+Hengxing Pan1★, Matt J. Jarvis2,1, Mario G. Santos et al.
+We divide the full sample of 249 galaxies into 161 spirals, 64 irregulars, 15 mergers,
+and 9 elliptical galaxies to measure their 𝑀HI − 𝑀★ relations. non-linear model is preferred over the linear one for the full H i-selected sample with a measured transition stellar mass of log (𝑀 /𝑀 ) = 9.15+0.8 , beyond which the measured slope flattens.  the lack of H i gas is ultimately responsible for the decreasing star formation rate observed in the massive main sequence galaxies
+
+https://arxiv.org/pdf/2210.03832.pdf
 https://arxiv.org/pdf/2209.15587.pdf
 Investigating the Effect of Galaxy Interactions on Star Formation at 0.5 < z < 3.0
 Ekta A. Shah,1, 2, 3 Jeyhan S. Kartaltepe,1 Christina T. Magagnoli, et al.
