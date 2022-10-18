@@ -2,6 +2,16 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.10
+* https://arxiv.org/pdf/2210.08699.pdf
+CO(J=1-0) mapping survey of 64 galaxies in the Fornax cluster with the ALMA Morita array
+Kana Morokuma-Matsui,1, 2 , ∗ Kenji Bekki,3 Jing Wang et al.
+We conduct a 12C16O(J=1-0) (hereafter CO) mapping survey of 64 galaxies in the Fornax cluster using the ALMA. Detection rate: 23/64. low gas fraction (mainly atomic gas fraction) —> low star formation rate. The atomic gas is stripped tidally and by ram pressure stripping —> molecular gas depletion —> star formation quenching
+
+* https://arxiv.org/pdf/2210.08043.pdf
+The MASSIVE Survey. XVIII. Deep Wide-Field K-band Photometry and Local Scaling Relations for Massive Early-Type Galaxies
+Matthew E. Quenneville,1,2⋆ John P. Blakeslee,3 Chung-Pei Ma,1,2 Jenny E. Greene,4 Stephen D. J. Gwyn,5 Stephanie Ciccone,6 and Blanka Nyiri7
+We present wide-field, deep K-band photometry of 98 luminous early-type galaxies (ETGs) from the MASSIVE survey based on CFHT.  When the sample is separated into fast and slow rotators, we find the slow rotators to exhibit similar changes in slope with increasing LK, suggesting that low-mass and high-mass slow rotators have different formation histories.
+
 https://arxiv.org/pdf/2210.03509.pdf
 The impact of environment on the lives of disk galaxies as revealed by SDSS-IV MaNGA
 Shuang Zhou1⋆, Michael Merrifield et al.
