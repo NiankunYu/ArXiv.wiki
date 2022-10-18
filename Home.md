@@ -12,6 +12,22 @@ The MASSIVE Survey. XVIII. Deep Wide-Field K-band Photometry and Local Scaling R
 Matthew E. Quenneville,1,2⋆ John P. Blakeslee,3 Chung-Pei Ma,1,2 Jenny E. Greene,4 Stephen D. J. Gwyn,5 Stephanie Ciccone,6 and Blanka Nyiri7
 We present wide-field, deep K-band photometry of 98 luminous early-type galaxies (ETGs) from the MASSIVE survey based on CFHT.  When the sample is separated into fast and slow rotators, we find the slow rotators to exhibit similar changes in slope with increasing LK, suggesting that low-mass and high-mass slow rotators have different formation histories.
 
+Do Post-Starburst Galaxies Host Compact Molecular Gas Reservoirs?
+Fengwu Sun1★ and Eiichi Egami1
+We analysed the high-resolution (up to ∼ 0′.′2) ALMA CO (2–1) and 1.3 mm dust continuum data of eight gas-rich post-starburst
+galaxies (PSBs).  CO-to-stellar size ratio of gas-rich PSBs
+is potentially correlated with the gas depletion time scale. the star formation efficiency of the observed PSBs appear consistent with those of star-forming galaxies on the Kennicutt-Schmidt relation, showing no sign of suppressed star formation from turbulent heating.
+
+https://arxiv.org/pdf/2210.06485.pdf
+Unveiling the Formation of NGC 2915 with MUSE:
+A Counterrotating Stellar Disk Embedded in a Disordered Gaseous Environment⋆
+Yimeng Tang1, 2, 3, Bojun Tao1, 2, Hong-Xin Zhang⋆⋆1, 2, Guangwen Chen1, 2, Yulong Gao4, 5, Zesen Lin1, 2, Yao Yao1, 2, Yong Shi4, 5, and Xu Kong1, 2 
+
+https://arxiv.org/pdf/2210.07786.pdf
+Young Star-Forming Complexes in the Ring of the S0 galaxy NGC 4324
+I.S. Proshina1, A.V. Moiseev2,1, and O.K. Sil’chenko
+we have detected young starforming complexes (clumps) located in the inner ring of the lenticular galaxy NGC 4324.
+
 https://arxiv.org/pdf/2210.03509.pdf
 The impact of environment on the lives of disk galaxies as revealed by SDSS-IV MaNGA
 Shuang Zhou1⋆, Michael Merrifield et al.
