@@ -2,6 +2,39 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.10
+* https://arxiv.org/pdf/2210.09697.pdf
+Deep Investigation of Neutral Gas Origins (DINGO): H I stacking experiments with early science data
+Jonghwan Rhee1,2⋆, Martin Meyer1,2, Attila Popping et al.
+Using ASKAP sub-arrays available during its commissioning phase, DINGO early science data were taken over ∼ 60 deg2 of the Galaxy And Mass Assembly (GAMA). We make direct detections of six known and one new sources at z < 0.01. Using H I spectral stacking, we investigate the H I gas content of galaxies at 0.04 < z < 0.09 for different galaxy colours.
+
+* https://arxiv.org/pdf/2210.09383.pdf
+HALOGAS: Strong Constraints on the Neutral Gas Reservoir and Accretion Rate in Nearby Spiral Galaxies.
+P. Kamphuis1, E. Jütte1, G. H. Heald et al.
+We search the vicinity of 22 nearby galaxies for isolated H i clouds or distinct streams, that are not yet connected to the galaxy’s disk, in a systematic and automated manner.  These observations typically reach column density sensitivities of ∼ 1019 cm−2 over a 20 km s−1width. The average H i mass currently observed in a state suggestive of accretion onto the galaxies amounts to a rate of 0.05 M⊙yr−1 with a stringent upper limit of 0.22 M⊙yr−1, confirming previous estimates. These results show that in nearby galaxies neutral hydrogen is not being accreted at the same rate as stars are currently being formed.
+
+https://arxiv.org/pdf/2210.11428.pdf
+Analysis of Ring Galaxies Detected Using Deep Learning with Real and Simulated Data
+Harish Krishnakumar1 and J. Bryce Kalmbach
+This project investigates the usage of a convolutional neural network (CNN) to identify rings from unclassified samples of galaxies. A catalog of 1151 rings was extracted among 100,000 simulated galaxies, and compared to the Galaxy Zoo 2 catalog of rings. 
+
+https://arxiv.org/pdf/2210.10234.pdf
+Measuring the giant radio galaxy length distribution with the LoTSS DR2
+Martijn S.S.L. Oei1, Reinout J. van Weeren1 et al.
+Many massive galaxies launch jets from the accretion disk of their central black hole, but only ∼103
+instances are known
+in which the associated outflow form giant radio galaxies (GRGs, or giants): luminous structures of megaparsec extent that consist
+of atomic nuclei, relativistic electrons and magnetic field. we also discover 2050 new giants using LOFAR.
+
+https://arxiv.org/pdf/2210.10853.pdf
+Forming Stars in a Dual AGN Host: Molecular and Ionized Gas in the Nearby, Luminous Infrared Merger, Mrk 266
+Damien Beaulieu1,2★, Andreea Petric et al.
+We present star formation rates based on cold and ionized gas measurements of Mrk 266 (NGC 5256), a system composed of two colliding gas-rich galaxies, each hosting an active galactic nucleus. we find a total H2 mass in the central region of 1.1 ± 0.3 × 1010 𝑀⊙ which leads to a possible future star formation rate of 25 ± 10 𝑀⊙ yr−1. 
+
+https://arxiv.org/pdf/2210.11101.pdf
+Cool Interstellar Medium as an Evolutionary Tracer in ALMA-Observed Local Dusty Early-Type Galaxies
+David H.W. Glass,1⋆ Anne. E. Sansom,1 Timothy A. Davis2 and Cristina C. Popescu1
+ALMA observations of 12CO[2-1] line emission were obtained for five dusty ETGs from a complete sample in low-density environments. Four of the ETGs have massive (∼109 M⊙), extended molecular gas reservoirs with effective radii ∼3 – 5 kpc.
+
 * https://arxiv.org/pdf/2210.08699.pdf
 CO(J=1-0) mapping survey of 64 galaxies in the Fornax cluster with the ALMA Morita array
 Kana Morokuma-Matsui,1, 2 , ∗ Kenji Bekki,3 Jing Wang et al.
