@@ -2,6 +2,20 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.10
+https://arxiv.org/pdf/2210.12498.pdf
+WALLABY Pre-Pilot and Pilot Survey: the Tully Fisher Relation in Eridanus, Hydra, Norma and NGC4636 fields
+Hélène M. Courtois1★, Khaled Said2, Jeremy Mould et al.
+The pilot data discussed here consist of 614 galaxy spectra at a rest wavelength of 21cm. Of these spectra, 472 are of high enough quality to be used to potentially derive distances using the Tully-Fisher relation. The resulting Tully-Fisher distances for the Eridanus, Hydra, Norma and NGC 4636 clusters are 21.5, 53.5, 69.4 and 23.0 Mpc respectively, with uncertainties of 5–10%, which are better or equivalent to the ones obtained in studies using data obtained with giant single dish telescopes. 
+
+https://arxiv.org/pdf/2210.12207.pdf
+A New Distance to the Supernova Remnant DA 530 Based on HI Absorption of Polarized Emission Rebecca A. Booth   ,1 Roland Kothes   ,2 Tom Landecker   ,2 Jo-Anne Brown   ,1 Andrew Gray,2
+Tyler Foster   ,3 and Eric Greisen4
+
+* https://arxiv.org/pdf/2210.13527.pdf
+A Molecular Gas Ring Hidden in the Sombrero Galaxy
+Jessica Sutter1 and Dario Fadda
+We present Herschel, ALMA, and MUSE observations of the molecular ring of Messier 104, also known as the Sombrero galaxy. there is very limited active star formation along the ring and that most of the [CII] emission is from ionized and neutral atomic gas rather than molecular gas.
+
 * https://arxiv.org/pdf/2210.09697.pdf
 Deep Investigation of Neutral Gas Origins (DINGO): H I stacking experiments with early science data
 Jonghwan Rhee1,2⋆, Martin Meyer1,2, Attila Popping et al.
