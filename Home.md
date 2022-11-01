@@ -2,6 +2,25 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.10
+* https://arxiv.org/pdf/2210.16013.pdf
+LoTSS Jellyfish Galaxies IV: Enhanced Star Formation on the Leading Half of Cluster Galaxies and Gas Compression in IC3949
+Ian D. Roberts,1 Maojin Lang (郎茂锦) et al.
+With MaNGA integral field spectroscopy, we present a resolved analysis of star formation for 29 jellyfish galaxies in nearby clusters. Simulations predict enhanced star formation on the “leading half” of galaxies undergoing ram pressure stripping, and in this work we report observational evidence for this elevated star formation.
+
+* https://arxiv.org/pdf/2210.14713.pdf
+CEERS Key Paper IV: The Diversity of Galaxy Structure and Morphology at z = 3 − 9 with JWST Jeyhan S. Kartaltepe   ,1 Caitlin Rose et al. 
+Our sample consists of 850 galaxies at z > 3 detected in both CANDELS HST imaging of the EGS field as well as JWST to enable a comparison of HST and JWST morphologies. Galaxies with disks make up a total of 60% of galaxies at z = 3 and this fraction drops to ∼30% at z = 6 − 9, while galaxies with spheroids make up ∼ 30 − 40% across the whole redshift range and pure spheroids with no evidence for disks or irregular features make up ∼ 20%.
+
+https://arxiv.org/pdf/2210.14237.pdf
+ELVES III: Environmental Quenching by Milky Way-Mass Hosts
+Jenny E. Greene,1 Shany Danieli,1 , ∗ Scott Carlsten,1 Rachael Beaton,2, 1 Fangzhou Jiang,3, 4 and Jiaxuan Li1
+ We explore the balance of quiescent and star-forming galaxies (quenched fractions) for a sample of ∼ 400 satellite galaxies around 30 Local Volume hosts from the Exploration of Local VolumE Satellites (ELVES) Survey. We present quenched fractions as a function of satellite stellar mass, projected radius, and host halo mass, to conclude that overall, the quenched fractions are similar to the Milky Way, dropping below 50% at satellite M∗≈ 108 M⊙.
+
+https://arxiv.org/pdf/2210.14994.pdf
+Beyond Ultra-Diffuse Galaxies I: Mass-Size Outliers Among the Satellites of Milky Way Analogs
+Jiaxuan Li (李嘉轩)   ,1 Jenny E. Greene et al.
+As a case study, we surveyed 922 Milky Way analogs in the nearby Universe (0.01 < z < 0.04) and build a large sample of satellite galaxies that are outliers in the mass-size relation. “ultra-puffy” galaxies (UPGs). UDG abundance scales with the host halo mass following a sublinear power law
+
 https://arxiv.org/pdf/2210.12498.pdf
 WALLABY Pre-Pilot and Pilot Survey: the Tully Fisher Relation in Eridanus, Hydra, Norma and NGC4636 fields
 Hélène M. Courtois1★, Khaled Said2, Jeremy Mould et al.
