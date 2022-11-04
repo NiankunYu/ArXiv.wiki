@@ -15,7 +15,25 @@ during the early stages of the merger.
 The HI mass function of star-forming galaxies at z ∼ 0.35 Apurba Bera,1, 2 Nissim Kanekar,2 Jayaram N. Chengalur,2 and Jasjeet S. Bagla3. 
 HI spectral stacking using data of GMRT
 
+* https://arxiv.org/pdf/2211.00651.pdf
+Gas-rich, field ultra-diffuse galaxies host few globular clusters
+Michael G. Jones   ,1 Ananthan Karunakaran
+We present Hubble Space Telescope imaging of 14 gas-rich, low surface brightness and ultra-diffuse galaxies (UDGs) in the field at distances of 25-36 Mpc. gas-rich, field UDGs host very few old globular clusters (GCs). Most of the targets (nine) have zero candidate GCs. The root cause of their diffuse stellar distributions remains unclear, but the formation mechanism appears to only impact the distribution of stars (and potentially dark matter), without strongly impacting the distribution of neutral gas, the overall stellar mass, or the number of GCs.
+
+* https://arxiv.org/pdf/2211.01821.pdf
+A Virgo Environmental Survey Tracing Ionised Gas Emission (VESTIGE).XIV. The main sequence relation in a rich environment down to Mstar ≃ 106 M⊙⋆
+A. Boselli1,∗∗, M. Fossati2 et al.
+Using a compilation of Hα fluxes for 384 star forming galaxies detected during the Virgo Environmental Survey Tracing Ionised Gas Emission (VESTIGE), we study several important scaling relations linking the star formation rate, specific star formation rate, stellar mass, stellar mass surface density, and atomic gas depletion timescale for a complete sample of galaxies in a rich environment.
+
 https://arxiv.org/pdf/2211.00010.pdf
+Satellites of MW/M31-like galaxies with TNG50: quenched fractions, gas content, and star formation histories
+Christoph Engler1,2★, Annalisa Pillepich1, Gandhali D. Joshi3,1, Anna Pasquali2, Dylan Nelson4,
+and Eva K. Grebel2
+
+https://arxiv.org/pdf/2211.00254.pdf
+The X-shaped radio galaxy J0725+5835 is associated with an AGN pair
+Xiaolong Yang ,1, 2, 3 Jialu Ji et al.
+
 https://arxiv.org/pdf/2211.00020.pdf
 The Circumgalactic Medium of Milky Way-like Galaxies in the TNG50 Simulation – I: Halo Gas Properties and the Role of SMBH Feedback
 Rahul Ramesh1⋆, Dylan Nelson1 and Annalisa Pillepich2
