@@ -1,6 +1,30 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
+# 2022.11
+* https://arxiv.org/pdf/2210.16333.pdf
+starburst to quenching: merger-driven evolution of the
+star formation regimes in a shell galaxy
+Jonathan Petersson1,2★ , Florent Renaud1, Oscar Agertz1, Avishai Dekel3, Pierre-Alain Duc
+During the interaction, an excess
+of dense gas appears, triggering a starburst, i.e. an enhanced star formation rate and a reduced depletion time. Star formation
+coincides with regions of high molecular gas fraction, such as the galactic nucleus, spiral arms, and occasionally the tidal debris
+during the early stages of the merger. 
+
+* https://arxiv.org/pdf/2210.17018.pdf
+The HI mass function of star-forming galaxies at z ∼ 0.35 Apurba Bera,1, 2 Nissim Kanekar,2 Jayaram N. Chengalur,2 and Jasjeet S. Bagla3. 
+HI spectral stacking using data of GMRT
+
+https://arxiv.org/pdf/2211.00010.pdf
+https://arxiv.org/pdf/2211.00020.pdf
+The Circumgalactic Medium of Milky Way-like Galaxies in the TNG50 Simulation – I: Halo Gas Properties and the Role of SMBH Feedback
+Rahul Ramesh1⋆, Dylan Nelson1 and Annalisa Pillepich2
+the physical properties of the CGM are tightly connected to the galactic star formation rate, in turn dependent on feedback from supermassive black holes (SMBHs).
+
+https://arxiv.org/pdf/2210.17186.pdf
+Galaxy populations in groups and clusters: evidence for a characteristic stellar mass scale at M∗ ∼ 109.5M⊙
+Jiacheng Meng   ,1 Cheng Li   ,1 H.J. Mo ,2 Yangyao Chen   ,3 Zhen Jiang   ,1 and Lizhi Xie
+
 # 2022.10
 * https://arxiv.org/pdf/2210.16013.pdf
 LoTSS Jellyfish Galaxies IV: Enhanced Star Formation on the Leading Half of Cluster Galaxies and Gas Compression in IC3949
