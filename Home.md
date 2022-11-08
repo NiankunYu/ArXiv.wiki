@@ -2,6 +2,28 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.11
+* https://arxiv.org/pdf/2211.02063.pdf
+DUVET: Spatially Resolved Observations of Star Formation Regulation via Galactic Outflows in a Starbursting Disk Galaxy
+Bronwyn Reichardt Chu   ,1, 2 Deanne B. Fisher et al.
+We compare 500 pc scale, resolved observations of ionised and molecular gas for the z ∼ 0.02
+starbursting disk galaxy IRAS08339+6517. the regions of highest ΣSFR in IRAS08 are removing more gas via the outflow than through the conversion of gas into stars.
+
+https://arxiv.org/pdf/2211.02510.pdf
+GOODS-ALMA 2.0: Last gigayear star formation histories of the so-called starbursts within the main sequence
+L. Ciesla1, C. Go ́mez-Guijarro et al.
+Recently, a population of compact main sequence (MS) galaxies exhibiting starburst-like properties have been identified in the GOODS-ALMA blind survey at 1.1 mm. a complex MS
+
+https://arxiv.org/pdf/2211.02056.pdf
+A spatially resolved analysis of star-formation burstiness by comparing UV and Hα in galaxies at z ∼ 1 with UVCANDELS
+  Vihang Mehta ,1 Harry I. Teplitz et al.
+ the resolved rest-frame UV and Hα emission for a sample of 979 galaxies at 0.7 < z < 1.5 spanning a range in stellar mass of 108−11.5 M⊙. Even for galaxies with stellar mass 􏰀109.5 M⊙, the UV-to-Hα ratio is elevated towards in their outskirts (R/Reff > 1.5), suggesting that bursty star-formation is likely prevalent in the outskirts of even the most massive galaxies but is likely over-shadowed by their brighter cores.
+
+https://arxiv.org/pdf/2211.02422.pdf
+A Herschel study of G214.5-1.8: a young, cold and
+quiescent giant molecular filament on the shell of a HI
+superbubble
+S. D. Clarke1∗, A S´anchez-Monge ´ 2, G. M. Williams3, A. D. P. Howard4, S. Walch2,5 and N. Schneider2
+
 * https://arxiv.org/pdf/2210.16333.pdf
 starburst to quenching: merger-driven evolution of the
 star formation regimes in a shell galaxy
