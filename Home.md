@@ -2,6 +2,52 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.11
+* https://arxiv.org/pdf/2211.05801.pdf
+Searching for converging flows of atomic gas onto a molecular cloud
+Mark Heyer,1 Paul F. Goldsmith,2 Robert Simon,3 Rebeca Aladro,4 and Oliver Ricken4
+These data are analyzed together with archival CO J =1–0 and H i 21 cm emission spectra to investigate the role of converging atomic gas flows in the formation of molecular clouds.
+
+* https://arxiv.org/pdf/2211.07094.pdf
+WALLABY Pilot Survey: Public release of H I data for almost
+600 galaxies from phase 1 of ASKAP pilot observations
+T. Westmeier,1,2 N. Deg,3 K. Spekkens et al.
+Phase 1 of the WALLABY pilot survey targeted three 60 deg2 regions on the sky in the direction of the Hydra and Norma galaxy clusters and the NGC 4636 galaxy group, covering the redshift range of z 􏰁 0.08. The source catalogue, images and spectra of nearly 600 extragalactic H I detections and kinematic models for 109 spatially resolved galaxies are available.
+
+* https://arxiv.org/pdf/2211.07215.pdf
+The Volumetric Extended-Schmidt Law: A Unity Slope
+Kaiyi Du,1,2 Yong Shi,1,2★ Zhi-Yu Zhang,1,2 Qiusheng Gu,1,2 Tao Wang,1,2 Junzhi Wang,3 Xin Li1,2
+and Sai Zhai1,2
+The unity slope of the ES law implies that the star formation efficiency (=𝜌SFR/𝜌gas) is regulated by the quantity that is related to the 𝜌0.5 star.
+
+* https://arxiv.org/pdf/2211.07333.pdf
+WALLABY Pilot Survey: Public release of HI kinematic models for more
+than 100 galaxies from phase 1 of ASKAP pilot observations
+N. Deg,1 K. Spekkens,2 T. Westmeier,3,4 T.N. Reynolds et al.
+we describe how we generate and publicly release flat-disk tilted-ring kinematic models for 109/592 unique HI detections in these fields. 
+
+https://arxiv.org/pdf/2211.04243.pdf
+S-PLUS DR1 galaxy clusters and groups catalogue using PzWav
+S. V. Werner1,2★, E. S. Cypriano2, A. H. Gonzalez et al.
+We present a catalogue of 4499 groups and clusters of galaxies from the first data release of the multi-filter (5 broad, 7 narrow) Southern Photometric Local Universe Survey (S-PLUS).
+
+https://arxiv.org/pdf/2211.04191.pdf
+Stellar winds can affect gas dynamics in debris disks and create observable belt winds
+Quentin Kral1⋆, J. E. Pringle2, Luca Matrà3, and Philippe Thébault1
+We developed an analytical model for A to M stars that can follow the evolution of gas outflows and target when the transition occurs between a disk or a wind to finally compare to current observations.
+
+https://arxiv.org/pdf/2211.04485.pdf
+The Three Hundred project: connection between star formation quenching and dynamical evolution in and around simulated galaxy clusters
+Tomás Hough,1,2⋆ Sofía A. Cora,1,2 Roan Haggar et al.
+The ∼ 65 per cent of quenched galaxies located around clusters are backsplash galaxies, for which the combination of RPS acting during a pre-processing stage and inside the cluster is necessary for the suppression of SF in this population.
+
+https://arxiv.org/pdf/2211.05573.pdf
+The Star Formation Rate of the Milky Way as seen by Herschel
+D. Elia,1 S. Molinari,1 E. Schisano,1 J. D. Soler et al.
+We estimate the distribution of the SFR across the Galactic plane from the star-forming clumps identified in the Hi-GAL survey and calculate the total SFR from the sum of their contributions. 
+
+https://arxiv.org/pdf/2211.05668.pdf
+Mapping the Milky Way Disk with GAIA DR3: 3D extended kinematic maps and rotation curve to ≈ 30 kpc Hai-Feng Wang,1 Zˇofia Chroba ́kova ́,2 Mart ́ın Lo ́pez-Corredoira,3, 4 and Francesco Sylos Labini1, 5
+
 * https://arxiv.org/pdf/2211.02063.pdf
 DUVET: Spatially Resolved Observations of Star Formation Regulation via Galactic Outflows in a Starbursting Disk Galaxy
 Bronwyn Reichardt Chu   ,1, 2 Deanne B. Fisher et al.
