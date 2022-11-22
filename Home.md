@@ -2,6 +2,40 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.11
+* https://arxiv.org/pdf/2211.10449.pdf
+The Molecular-Gas Main Sequence and Schmidt-Kennicutt relation are fundamental, the Star-Forming Main Sequence is a (useful) byproduct
+William M. Baker1,2★, Roberto Maiolino et al.
+for local star-forming galaxies, high-z galaxies, and AGN host galaxies, the Schmidt-Kennicutt relation (SK, between 𝑀𝐻2 and SFR), and the Molecular Gas Main Sequence(MGMS,between𝑀𝐻2 and𝑀∗)areintrinsicprimaryrelations,whiletherelationshipbetween𝑀∗and𝑆𝐹𝑅,i.e.the Star-Forming Main Sequence (SFMS), is an indirect by-product of the former two.
+
+* https://arxiv.org/pdf/2211.09969.pdf
+Effects of Active Galactic Nucleus Feedback on Cold Gas Depletion and Quenching of Central Galaxies
+WENLIN MA   ,1, 2 KEXIN LIU   ,1, 2 HONG GUO et al.
+We investigate the influence of active galactic nucleus (AGN) feedback on the galaxy cold gas content and its connection to galaxy quenching in three hydrodynamical simulations of Illustris, IllustrisTNG and SIMBA. we find that the cumulative energy release during the black hole growth is the dominant reason for the cold gas depletion and thus the galaxy quenching.  the observed decreasing trend of cold gas mass with Σ1 is also a reflection of the black hole growth.
+
+https://arxiv.org/pdf/2211.09755.pdf
+A unified model for the co-evolution of galaxies and their circumgalactic medium: the relative roles of turbulence and atomic cooling physics
+Viraj Pandya,1, 2 , ∗ Drummond B. Fielding et al.
+
+https://arxiv.org/pdf/2211.09697.pdf
+The origin of star-forming rings in S0 galaxies
+J. L. Tous   ,1 H. Dom ́ınguez-Sa ́nchez,2 J. M. Solanes   ,1 and J. D. Perea
+Spatially resolved IFS maps in a sample of 532 S0 galaxies from the MaNGA survey.  the presence of inner rings in the EW(Hα) is a common phenomenon in fully formed S0s, possibly associated with annular disk resonances driven by weakly disruptive mergers preferentially involving a relatively massive primary galaxy and a tiny satellite strongly bound to the former.
+
+https://arxiv.org/pdf/2211.08092.pdf
+The north-south asymmetry of the ALFALFA H i velocity width function
+Richard A. N. Brooks,1,2,3★ Kyle A. Oman,1,2 Carlos. S. Frenk 1,2
+
+https://arxiv.org/pdf/2211.08423.pdf
+The inefficiency of stellar feedback in driving galactic outflows in massive galaxies at high redshift
+Luigi Bassini,1★ Robert Feldmann, et al.
+Here, we analyse the star formation histories (SFH) and galactic outflow properties of galaxies in
+massive haloes (1012 𝑀 < 𝑀 < 5 × 1012 𝑀 ) at 𝑧 􏰁 5.5 in three zoom-in cosmological simulations from the MassiveFIRE ⊙vir ⊙
+suite.
+
+https://arxiv.org/pdf/2211.08355.pdf
+Dominic Smith1 , Lutz Haberzettl1 , L. E. Porter et al.
+ring structures are indeed found more commonly in green valley galaxies compared to their red and blue counterparts. 
+
 * https://arxiv.org/pdf/2211.05801.pdf
 Searching for converging flows of atomic gas onto a molecular cloud
 Mark Heyer,1 Paul F. Goldsmith,2 Robert Simon,3 Rebeca Aladro,4 and Oliver Ricken4
