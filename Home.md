@@ -2,6 +2,60 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.11
+* https://arxiv.org/pdf/2211.15687.pdf
+Disturbed, diffuse, or just missing?
+A global study of the H i content of Hickson Compact Groups
+M. G. Jones1, 2,⋆, L. Verdes-Montenegro1, J. Moldon1, A. Damas Segovia et al.
+Hickson Compact Groups (HCGs) are dense configurations of 4 to 10 galaxies, whose H i morphology appears to follow an evolutionary sequence of three phases, with gas initially confined to galaxies, then significant amounts spread throughout the intra- group medium, and finally with almost no gas remaining in the galaxies themselves. all publicly available VLA H i observations (38 HCGs) 
+
+* https://arxiv.org/pdf/2211.16455.pdf
+Parametrized Asymmetric Neutral hydrogen Disk Integrated Spectrum Characterization (PANDISC) I: Introduction to A Physically Motivated H i Model
+Bo Peng   ,1 Martha P. Haynes   ,2 Catie J. Ball   ,1 and Michael G. Jones
+
+* https://arxiv.org/pdf/2211.12306.pdf
+A new technique to isolate kinematically anomalous gas in HI data cubes To identify kinematically anomalous gas, we use a simple yet effective decomposition method to separate it from regularly-rotating gas in the galactic disk. At fixed atomic gas mass fraction, the anomalous gas fraction increases with the specific star formation rate. 
+
+* https://arxiv.org/pdf/2211.12297.pdf
+The spatially resolved view of star formation in galaxy clusters
+Bianca M. Poggianti1 and the GASP team
+the link among the different scales (i.e. the link between the spa- tially resolved and the global star formation rate-stellar mass relation), the spatially resolved signatures and the quenching histories of jellyfish (progenitors) and post-starburst (descendants) galaxies in clusters.
+
+* https://arxiv.org/pdf/2211.12518.pdf
+MASCOT: Molecular gas depletion times and metallicity gradients - evidence for feedback in quenching active galaxies
+C. Bertemes,1 ★ D. Wylezalek, 1 M. Albán, 1 M. Aravena, 2 W. M. Baker,3,4 S. Cazzoli, 5
+C. Cicone, 6 S. Martín, 7,8 A. Schimek, 6 J. Wagg, 9 W. Wang 1
+We find a strong relation between ∇𝑍 or 𝑡dep and centralised outflow strength traced by the [O iii] velocity broadening. We also find signatures of suppressed star-formation in the outskirts in AGN-like galaxies with long depletion times and an enhancement of metals in the outer regions.
+
+* https://arxiv.org/pdf/2211.15123.pdf
+WALLABY Pilot Survey: Hi gas kinematics of galaxy pairs in cluster environment
+Shin-Jeong Kim1, Se-Heon Oh1,2★, Jing Wang3, Lister Staveley-Smith et al.
+the denser cluster environment (i.e., infalling and central regions) is likely to impact the Hi gas properties of galaxies in a way of decreasing the amplitude of the kinematically
+narrowHigas(𝑀HI /𝑀HI ),andincreasingtheToomreQvaluesoftheinfallingandcentralgalaxies.Thistendencyislikely narrow total
+to be more enhanced for galaxy pairs in the cluster environment.
+
+https://arxiv.org/pdf/2211.15448.pdf
+A Bayesian approach to RFI mitigation
+S.A.K. Leeney,1★ W.J. Handley,1,2 E. de Lera Acedo
+
+https://arxiv.org/pdf/2211.14001.pdf
+Galaxies with Abnormally High Gas Content in the Disk
+A. V. Zasova, b, * and N. A. Zaitseva
+Outer gaseous disks beyond D25, which contain the main amount of HI in most of the galaxies we consider, are gravitationally stable, and, as a rule, they retain an approximately constant value of the stability parameter Qgas over a large range of radial distances. It allows to propose that the outer disks of VHR galaxies are not recently acquired, but are of great age, and their gravitational instability was the main regulator of star forma- tion during their formation. 
+
+https://arxiv.org/pdf/2211.12809.pdf
+A comparative study of source-finding techniques in H i emission line cubes using SoFiA, MTObjects, and supervised deep learning
+J.A. Barkai1, M.A.W. Verheijen1, E. Talavera2, and M.H.F. Wilkinson3,
+the well-established H i source-finding software SoFiA and one of the most recent, best performing optical source-finding pieces of software, MTObjects. A new supervised deep learning approach was also tested, in which a 3D convolutional neural network architecture, known as V-Net, which was originally designed for medical imaging, was used.
+
+https://arxiv.org/pdf/2211.12749.pdf
+Galaxy and Mass Assembly (GAMA): Extended Intra-Group Light in a group at 𝑧 = 0.2 from deep Hyper-Suprime Cam images
+Cristina Martínez-Lombilla,1,2★ Sarah Brough et al.
+We present the most extended IGL measurement to date, reaching down to 𝜇lim = 30.76 mag arcsec−2 (3𝜎; 10 × 10 arcsec2) at a semi-major axis of 275 kpc.  These results are consistent with tidal stripping of the outer parts of Milky Way-like galaxies as the main driver of the IGL build-up.
+
+https://arxiv.org/pdf/2211.13146.pdf
+iMaNGA: mock MaNGA galaxies based on IllustrisTNG and MaStar SSPs. II. the catalogue
+Lorenza Nanni,1★ Daniel Thomas, et al.
+
 * https://arxiv.org/pdf/2211.10449.pdf
 The Molecular-Gas Main Sequence and Schmidt-Kennicutt relation are fundamental, the Star-Forming Main Sequence is a (useful) byproduct
 William M. Baker1,2★, Roberto Maiolino et al.
