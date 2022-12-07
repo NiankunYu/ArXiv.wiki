@@ -1,6 +1,44 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
+# 2022.12
+* https://arxiv.org/pdf/2211.16521.pdf
+VERTICO III: The Kennicutt-Schmidt relation in Virgo cluster galaxies
+M. J. Jiménez-Donaire1, 2,⋆, Toby Brown3, Christine D. Wilson et al.
+ In this VERTICO (Virgo Environment Traced in CO) science paper we aim to study how the star formation process depends on galactic environment and gravitational interactions in the context of galaxy evolution. We explore the scaling relation between the star formation rate surface density (ΣSFR) and the molecular gas surface density (Σmol), also known as the Kennicutt-Schmidt relation, in a subsample of Virgo cluster spiral galaxies. cluster environments play a key role in regulating star formation. The environmental mechanisms affecting the HI galaxy content also have a direct impact in the star formation efficiency of molecular gas in cluster galaxies, leading to longer depletion times in HI-deficient members.
+
+* https://arxiv.org/pdf/2212.02423.pdf
+Ultraviolet imaging observations of three jellyfish galaxies: Star formation suppression in the centre and ongoing star formation in stripped tails
+K. George1,★ B. M. Poggianti2, Neven Tomičić et al.
+Spiral galaxies undergo strong ram-pressure effects when they fall into the galaxy cluster potential. As a consequence, their gas is stripped to form extended tails within which star formation can happen, giving them the typical jellyfish appearance. significant star formation in the stripped tails, suppressed star formation in the central regions and present a possible case of accelerated quenching happening in jellyfish galaxies.
+
+https://arxiv.org/pdf/2211.16527.pdf
+MORPHOLOGY & ENVIRONMENT’S ROLE ON THE STAR FORMATION RATE – STELLAR MASS RELATION IN COSMOS FROM 0 < z < 3.5
+Kevin C. Cooke
+, Jeyhan S. Kartaltepe , Caitlin Rose et al.
+We investigate the relationship between environment, morphology, and the star formation rate – stellar mass relation derived from a sample of star-forming galaxies (commonly referred to as the ‘star formation main sequence’) in the COSMOS field from 0 < z < 3.5. the shape of the main sequence derived from our color-color and sSFR-selected star forming galaxy population, including the turnover at high stellar mass, does not exhibit an environmental dependence at any redshift from 0 < z < 3.5. the turnover is due to the disk component’s specific star formation rate evolving with stellar mass rather than bulge growth.
+
+https://arxiv.org/pdf/2212.00762.pdf
+AGN Feedback in SDSS-IV MaNGA: AGNs Have Suppressed Central Star-Formation Rates
+Caleb Lammers   ,1, 2 Kartheik G. Iye et al.
+
+https://arxiv.org/pdf/2212.00811.pdf
+PHANGS–JWST First Results: A statistical view on bubble evolution in NGC 628 Elizabeth J. Watkins ,1 Ashley T. Barnes   ,2 Kiana Henny et al.
+
+https://arxiv.org/pdf/2212.00812.pdf
+PHANGS-JWST First Results: Multi-wavelength view of feedback-driven bubbles (The Phantom Voids) across NGC 628
+Ashley. T. Barnes   ,1, 2 Elizabeth J. Watkins ,3 Sharon E. Meidt et al.
+
+https://arxiv.org/pdf/2211.16517.pdf
+MUSE-ALMA Haloes VII: Survey Science Goals & Design, Data Processing and Final Catalogues
+C. Péroux1,2★, S. Weng1,3,4,5, A. Karki et al.
+The MUSE-ALMA Haloes survey gathers a large multi-wavelength observational sample of ab- sorption and emission data with the goal to significantly advance our understanding of the physical properties of such CGM gas.  targets comprise 19 VLT/MUSE IFS quasar fields, including 32 𝑧abs <0.85 strong absorbers with measured 𝑁 (H i) ≥ 1018 cm−2 from UV-spectroscopy. Here, we present the overall survey science goals, target selection, observational strategy, data processing and source identification of the full sample.
+
+https://arxiv.org/pdf/2211.16577.pdf
+Lopsided Galaxies in a cosmological context: a new galaxy-halo connection
+Silvio Varela-Lavin1,2★, Facundo A. Gómez et al.
+ In this work, we study the origin of lopsided perturbations in simulated disc galaxies extracted from the TNG50 simulation. As a result, such lopsided galaxies are less self-gravitationally cohesive, and their outer disc region is more susceptible to different types of external perturbations. However, we do not find strong evidence that tidal interactions with satellite galaxies are the main driving agent of lopsided modes. Lopsided galaxies tend to live in asymmetric dark matter halos with high spin, indicating strong galaxy-halo connections in late-type lopsided galaxies.
+
 # 2022.11
 * https://arxiv.org/pdf/2211.15687.pdf
 Disturbed, diffuse, or just missing?
