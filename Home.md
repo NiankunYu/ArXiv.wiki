@@ -2,6 +2,42 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.12
+* https://arxiv.org/pdf/2212.04728.pdf
+SAMI-Hi: The Hi view of the H𝛼 Tully-Fisher relation and data release
+Barbara Catinella,1,2★ Luca Cortese,1,2 Alfred L. Tiley et al.
+We present SAMI-Hi, a survey of the atomic hydrogen content of 296 galaxies with integral field spectroscopy available from the SAMI Galaxy Survey. The sample spans nearly 4 dex in stellar mass (𝑀★ = 107.4 − 1011.1 M⊙), redshift 𝑧 < 0.06. highly disturbed systems for which H𝛼 widths do not provide a reliable estimate of the rotational velocity. 
+
+https://arxiv.org/pdf/2212.04729.pdf
+SAMI-H i: the connection between global asymmetry in the ionised and neutral atomic hydrogen gas in galaxies
+Adam B. Watts,1,2★ Luca Cortese,1,2 Barbara Catinella, et al.
+we study the connection between asymmetry in galaxies’ ionised and neutral gas reservoirs to test if and how they can help us better understand the origin of global H i asymmetry. no evidence for a relationship between the global H𝛼 and H i asymmetry. 
+
+https://arxiv.org/pdf/2212.02529.pdf
+The origin of double-peak emission-line galaxies: rotating discs, bars or galaxy mergers?
+Daniel Maschmann1, 2, Anaëlle Halle1, Anne-Laure Melchior1, Francoise Combes1, 3, Igor V. Chilingarian
+Emission lines with a double-peak (DP) shape, detected in the centre of galaxies, have been extensively used in the past to identify peculiar kinematics such as dual active galactic nuclei (AGN), outflows or mergers. how a DP signature is connected to the central part of the rotation curve of galaxies, which is mostly shaped by the stellar bulge, major merger, bar, and etc.
+
+https://arxiv.org/pdf/2212.03216.pdf
+The softness diagram for MaNGA star-forming regions: diffuse ionized gas contamination or local HOLMES predominance?
+E. Pérez-Montero1, I. A. Zinchenko2, 3, J. M. Vílchez1, A. Zurita4, 5, E. Florido4, 5, and B. Pérez-Díaz
+softness diagram —whose main function is to provide the hardness of the ionizing radiation in star-forming regions in order to check whether hot and old low-mass evolved stars (HOLMES) are significant contributors to the ionization within star-forming regions, as suggested by previous MaNGA data analyses.
+
+https://arxiv.org/pdf/2212.03891.pdf
+Tracing the kinematics of the whole ram pressure stripped tails in ESO 137-001
+Rongxin Luo1★, Ming Sun1†, Pavel Jáchym2, Will Waldron et al.
+The warm, ionized gas is detected to at least 87 kpc from the galaxy and splits into three tails. e also compare the kinematic properties of the ionized gas and molecular gas from ALMA, which shows they are co-moving and kinematically mixed through the tails. 
+
+* https://arxiv.org/pdf/2212.03478.pdf
+Peekaboo: the extremely metal poor dwarf galaxy HIPASS J1131–31
+I. D. Karachentsev,1★ L.N. Makarova,1 B.S. Koribalski,2,3 G.S. Anand,4
+R.B. Tully,5 and A.Y. Kniazev
+The dwarf irregular galaxy HIPASS J1131–31 was discovered as a source of HI emission at low redshift in such close proximity of a bright star that we call it Peekaboo.  one of the most extremely metal-poor galaxies known with the gas-phase oxygen abundance 12+log(O/H) = 6.99±0.16 dex via the direct [OIII] 4363 line method and 6.87±0.07 dex from the two strong line empirical methods. 
+
+* https://arxiv.org/pdf/2212.02677.pdf
+SDSS-IV MaNGA: How Galaxy Interactions Influence Active Galactic Nuclei
+Joshua L. Steffen,1 Hai Fu,1 Joel R. Brownstein et al.
+We build a sample of 391 kinematic galaxy pairs within the footprint of the survey and select AGN using the survey’s spectra. At rp ∼ 10 kpc, we find that tidal interactions induce ∼30% more AGN than stochastic fueling and cause ∼12% of the offset AGN to become dual AGN because of correlations.
+
 * https://arxiv.org/pdf/2211.16521.pdf
 VERTICO III: The Kennicutt-Schmidt relation in Virgo cluster galaxies
 M. J. Jiménez-Donaire1, 2,⋆, Toby Brown3, Christine D. Wilson et al.
