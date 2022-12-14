@@ -7,7 +7,7 @@ SAMI-Hi: The Hi view of the H𝛼 Tully-Fisher relation and data release
 Barbara Catinella,1,2★ Luca Cortese,1,2 Alfred L. Tiley et al.
 We present SAMI-Hi, a survey of the atomic hydrogen content of 296 galaxies with integral field spectroscopy available from the SAMI Galaxy Survey. The sample spans nearly 4 dex in stellar mass (𝑀★ = 107.4 − 1011.1 M⊙), redshift 𝑧 < 0.06. highly disturbed systems for which H𝛼 widths do not provide a reliable estimate of the rotational velocity. 
 
-https://arxiv.org/pdf/2212.04729.pdf
+* https://arxiv.org/pdf/2212.04729.pdf
 SAMI-H i: the connection between global asymmetry in the ionised and neutral atomic hydrogen gas in galaxies
 Adam B. Watts,1,2★ Luca Cortese,1,2 Barbara Catinella, et al.
 we study the connection between asymmetry in galaxies’ ionised and neutral gas reservoirs to test if and how they can help us better understand the origin of global H i asymmetry. no evidence for a relationship between the global H𝛼 and H i asymmetry. 
