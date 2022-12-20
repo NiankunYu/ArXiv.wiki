@@ -2,6 +2,60 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.12
+* https://arxiv.org/pdf/2212.08951.pdf
+Star formation in outer rings of S0 galaxies. V. UGC 4599 – an S0 with gas probably accreted from a filament. 
+O. Sil’chenko1, A. Moiseev2, 1, D. Oparin2, J. E. Beckman3, 4, and J. Font
+The gas metallicity in the ring is certainly subsolar, [O/H]= −0.4 ± 0.1 dex, that is different from the majority of the outer starforming rings in S0s studied by us which have typically nearly solar metallicity. The total stellar component of the galaxy which is old in the center is less massive than its extended gaseous disk. We conclude that probably the ring and the outer disk of UGC 4599 are a result of gas accretion from a cosmological filament.
+
+* https://arxiv.org/pdf/2212.07803.pdf
+Exploring extreme conditions for star formation: a deep search for molecular gas in the Leo ring
+Edvige Corbelli1, David Thilker2, Filippo Mannucci1, and Giovanni Cresci
+ The low signal-to-noise ratio, the small line widths and the extremely low number densities inferred by virialized cloud models suggest that a more standard population of molecular clouds, still undetected, might be in place.
+
+* https://arxiv.org/pdf/2212.06176.pdf
+Atomic Gas Scaling Relations of Star-forming Galaxies at z ≈ 1 ADITYA CHOWDHURY,1 NISSIM KANEKAR,1 AND JAYARAM N. CHENGALUR
+We use the Giant Metrewave Radio Telescope (GMRT) Cold-HI AT z ≈ 1 (CATz1) survey, a 510 hr HI 21cm emission survey of galaxies at z = 0.74 − 1.45, to report the first measurements of atomic hydrogen (HI) scaling relations at z ≈ 1.  the MHI − M∗ relation has shifted downwards from z ≈ 1 to z ≈ 0, by a factor of 3.54 ± 0.48.
+
+* https://arxiv.org/pdf/2212.08728.pdf
+A Generalist, Automated ALFALFA Baryonic Tully-Fisher Relation
+Catie J. Ball,1 Martha P. Haynes,1 Michael G. Jones,2 Bo Peng,1 Adriana Durbala,3 Rebecca A. Koopmann,4 Joseph Ribaudo,5 and Aileen A. O’Donoghue
+We use the 31,000+ galaxy ALFALFA sample – which provides redshifts, velocity widths, and Hi content for a large number of gas-bearing galaxies in the local universe – to fit and test an extensive local universe BTFR. They have used the curve of growth method.
+
+https://arxiv.org/pdf/2212.09168.pdf
+PHANGS-JWST First Results: Rapid Evolution of Star Formation in the Central Molecular Gas Ring of NGC 1365
+  Eva Schinnerer   , Eric Emsellem   , Jonathan D. Henshaw et al.
+We pair ∼0.3′′(30pc) resolution new JWST/MIRI imaging with archival ALMA CO(2-1) mapping of the central ∼5kpc of the nearby barred spiral galaxy NGC1365, to investigate the physical mechanisms responsible for this extreme star formation.  From our study of NGC1365, we conclude that it is predominantly the high gas inflow triggered by the bar that is setting the star formation in its CMZ.
+
+https://arxiv.org/pdf/2212.09344.pdf
+Gas metallicity distributions in SDSS-IV MaNGA galaxies: what drives gradients and local trends?
+N. Boardman1⋆, V. Wild1, T. Heckman2, S. F. Sanchez3, R. Riffel4,5, R. A. Riffel5,6, G. Zasowski
+we employ data from SDSS-IV MaNGA to explore how gas metallicity depends on local stellar mass density and on galactocentric radius within individual galaxies. 
+
+https://arxiv.org/pdf/2212.06203.pdf
+Searches for Extremely Metal Poor Galaxies using ALFALFA-selected Dwarf Galaxies∗
+John H. Miller Jr,1, 2 John J. Salzer,1 Steven Janowiecki,3 Martha P. Haynes,4 and Alec S. Hirschauer
+None were found to be extremely metal poor.
+
+* https://arxiv.org/pdf/2212.06877.pdf
+The gas and stellar content of a metal-poor galaxy at z = 8.496 revealed by JWST and ALMA
+ K. E. Heintz   ,1, 2 C. Gime ́nez-Arteaga   ,1, 2 S. Fujimoto et al.
+[Cii]-158μm emission line detected by ALMA, an exceptionally high gas fraction, fgas = Mgas/(Mgas + M⋆) 􏰀 90%.
+
+https://arxiv.org/pdf/2212.06843.pdf
+Central Concentration of Asymmetric Features in Post-starburst Galaxies at 𝑧 ∼ 0.8
+Kazuharu G. Himoto,1and Masaru Kajisawa
+We present morphological analyses of Post-starburst galaxies (PSBs) at 0.7 < 𝑧 < 0.9 in the COSMOS field.  those galaxies experienced a nuclear starburst in the recent past, and processes that cause such starbursts could lead to the quenching of star formation through rapid gas consumption, supernova/AGN feedback, and so on.
+
+https://arxiv.org/pdf/2212.05295.pdf
+Enhanced Star Formation Efficiency in the Central Regions of Nearby Quasars Hosts
+Juan Molina,1 Luis C. Ho,1, 2 Ran Wang,1, 2 Jinyi Shangguan,3 Franz E. Bauer,4, 5, 6 and Ezequiel Treister
+We combine ALMA and MUSE observation to trace the molecular gas, millimeter continuum, and ionized gas emission in six low- redshift (z 􏰁 0.06) Palomar-Green quasar host galaxies to investigate their ongoing star formation at ∼ kpc-scale resolution.  The rise of the star formation rate surface density (ΣSFR) toward the nucleus is steeper than that observed for the cold molecular gas surface density, reaching values up to ΣSFR ≈ 0.15 − 0.80 M⊙ yr−1 kpc−2. The gas in the nuclear regions is converted into stars at a shortened depletion time (tdep ≈ 0.2 − 2.0 Gyr), suggesting that those zones can be deemed as starbursts.
+
+https://arxiv.org/pdf/2212.06399.pdf
+NOEMA Detection of Circumnuclear Molecular Gas in X-ray Weak Dual Active Galactic Nuclei: No Evidence for Heavy Obscuration
+Meicun Hou,1 Zhiyuan Li,2, 3 Xin Liu,4, 5 Zongnan Li,6 Ruancun Li,1, 7 Ran Wang,1, 7 Jing Wang,1 and Luis C. Ho
+ Circumnuclear molecular gas traced by the CO(2-1) emission is significantly detected in 6 of the 7 pairs and 10 of the 14 nuclei, with an estimated mass ranging between (0.2−21)×109 M⊙.  favors a feedback scenario in which AGN activity triggered by a recent pericentric passage of the galaxy pair can expel circumnuclear gas and suppress further SMBH accretion.
+
 * https://arxiv.org/pdf/2212.04728.pdf
 SAMI-Hi: The Hi view of the H𝛼 Tully-Fisher relation and data release
 Barbara Catinella,1,2★ Luca Cortese,1,2 Alfred L. Tiley et al.
