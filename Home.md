@@ -2,6 +2,36 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2022.12
+https://arxiv.org/pdf/2212.10232.pdf
+The halo concentration and mass relation traced by satellite galaxies
+Qing Gu1,2, Qi Guo1,2, Tianchi Zhang et al.
+We study the relation between halo concentration and mass (c−M relation) using the SDSS DR7 and DR8 galaxy catalogue. We confirm the anti-correlation between the halo mass and concentration as predicted in cosmological simulations. 
+
+https://arxiv.org/pdf/2212.09766.pdf
+Comparing the Locations of Supernovae to CO (2-1) Emission in their Host Galaxies
+Ness Mayker Chen,1, 2 Adam K. Leroy et al.
+We measure the molecular gas environment near recent (< 100 yr old) supernovae (SNe) using ∼ 1′′ or ≤ 150 pc resolution CO (2-1) maps from the PHANGS-ALMA survey of nearby star-forming galaxies. we detect CO (2-1) emission at the sites of ∼ 85% of our 9 stripped-envelope SNe (SESNe), ∼ 40% of our 34 Type II SNe, and ∼ 35% of our 13 Type Ia SNe, indicating that SESNe are most closely associated with the brightest CO (2-1) emitting regions in our sample.
+
+https://arxiv.org/pdf/2212.11313.pdf
+Radio jet-ISM interaction and positive radio-mechanical feedback in Abell 1795
+Prathamesh D. Tamhane,1,2★ Brian R. McNamara et al.
+We present XSHOOTER observations with previous ALMA, MUSE and 𝐻𝑆𝑇 observations to study the nature of radio-jet triggered star formation and the interaction of radio jets with the interstellar medium in the brightest cluster galaxy (BCG) in the Abell 1795 cluster. The ionized gas VSF suggests that the radio jets are driving supersonic turbulence in the gas. Thus radio jets can not only heat the atmosphere on large scales and may quench star formation on longer timescales while triggering star formation in positive feedback on short timescales of a few million years.
+
+* https://arxiv.org/pdf/2212.10585.pdf
+Spatially-resolved chemodynamics of the starburst dwarf galaxy CGCG 007-025: Evidence for recent accretion of metal-poor gas
+Macarena G. del Valle-Espinosa,1★ Rubén Sánchez-Janssen et al.
+Here we present the first results from a chemodynamical study of the nearby, gas-rich starburst dwarf CGCG 007-025. The spatially-resolved BPTs indicates the gas is being ionised purely by SF processes. Finally, the anti-correlation between the SFR and the gas metallicity points out to accretion of metal-poor gas as the origin of the recent off-centre starburst, in which the infalling material decreases the metallicity of the gas and ignites the SF episode.
+
+* https://arxiv.org/pdf/2212.09780.pdf
+Reconstructing Orbits of Galaxies in Extreme Regions (ROGER) III: galaxy evolution patterns in projected phase space around massive X-ray clusters
+Héctor J. Martínez,1,2⋆ Valeria Coenda,1,2 Hernán Muriel,1,2 Martín de los Rios,3,4 and Andrés N. Ruiz1,2
+We use the ROGER code by de los Rios et al. to classify galaxies around a sample of X-ray clusters into five classes according to their positions in the projected phase space diagram: cluster galaxies, backsplash galaxies, recent infallers, infalling galaxies, and interlopers.  Our results provide evidence that, after a single passage, the cluster environment can diminish a galaxy’s star formation, modify its morphology, and can also reduce in size blue galaxies. We find evidence that quenching occurs faster than morphological transformation from spirals to ellipticals for all classes.
+
+* https://arxiv.org/pdf/2212.10517.pdf
+The HI Content of Red Geyser Galaxies
+Emily Frank,1★ David V. Stark,2,9, Karen Masters et al.
+Red geysers are a specific type of quiescent galaxy, denoted by twin jets emerging from their galactic centers. These bisymmetric jets possibly inject energy and heat into the surrounding material, effectively suppressing star formation by stabilizing cool gas. we find no statistically significant evidence that the HI content of red geysers is different from the general quiescent population.
+
 * https://arxiv.org/pdf/2212.08951.pdf
 Star formation in outer rings of S0 galaxies. V. UGC 4599 – an S0 with gas probably accreted from a filament. 
 O. Sil’chenko1, A. Moiseev2, 1, D. Oparin2, J. E. Beckman3, 4, and J. Font
