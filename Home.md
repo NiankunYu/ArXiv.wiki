@@ -1,6 +1,42 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
+# 2023.01
+https://arxiv.org/pdf/2301.02928.pdf
+Multi-phase gas interactions on subarcsec scales in the shocked IGM of Stephan’s Quintet with JWST and ALMA
+P. N. Appleton,1 P. Guillard et al.
+We combine JWST and HST imaging with ALMA CO(2-1) spectroscopy to study the highly tur- bulent multi-phase intergalactic medium (IGM) in Stephan’s Quintet on 25-150 pc scales. We suggest that the primary mechanism for exciting strong mid-IR H2 lines throughout Stephan’s Quintet is through a fog of warm gas created by the shattering of denser cold molecular clouds and mixing/recycling in the post-shocked gas. 
+
+https://arxiv.org/pdf/2301.03090.pdf
+3D modeling of the molecular gas kinematics in optically-selected jellyfish galaxies
+Cecilia Bacchini   ,1 Matilde Mingozzi  et al.
+We show that our galaxy sample follows the molecular gas mass-size relation, confirming that it is essentially independent of environment even for the most extreme cases of stripping. Our findings are consistent with the molecular gas being affected by ram pressure on different timescales and less severely than the atomic and ionized gas phases, likely because the molecular gas is denser and more gravitationally bound to the galaxy.
+
+https://arxiv.org/pdf/2301.01995.pdf
+Exploring the Intrinsic Scatter of the Star-Forming Galaxy Main Sequence at redshift 0.5 to 3.0
+Rongjun Huang (黄钅容钧) ID 1,2★, Andrew J. Battisti et al.
+ We use MAGPHYS+photo-z to fit the UV to radio spectral energy distributions of 12,380 galaxies in the COSMOS field at 0.5 < 𝑧 < 3.0 and self-consistently include photometric redshift uncertainties on the derived SFR and 𝑀∗.  At fixed redshift and 𝑀∗, we find that the intrinsic MS scatter for our sample of galaxies is 1.4 to 2.6 times larger than the measurement uncertainty. The SMHM is thought to be a consequence of feedback effects and this similarity may suggest a link between galaxy feedback and the intrinsic MS scatter. These results favor a slight evolution in the intrinsic MS scatter with both redshift and mass.
+
+https://arxiv.org/pdf/2301.01784.pdf
+Local positive feedback in the overall negative: the impact of quasar winds on star formation in the FIRE cosmological simulations
+Jonathan Mercedes-Feliz,1⋆ Daniel Anglés-Alcázar et al.
+ The suppression of star formation is primarily driven by reducing the amount of gas that can become star-forming, compared to directly evacuating the pre-existing star-forming gas reservoir (preventive feedback dominates over ejective feedback). Stars forming under the presence of quasar winds tend to do so at larger radial distances. Our results suggest that positive and negative AGN feedback can coexist in galaxies, but local positive triggering of star formation plays a minor role in global galaxy growth.
+
+https://arxiv.org/pdf/2301.01548.pdf
+Three new spiral galaxies with active nuclei producing double radio lobes
+X. Y. Gao1,2,3, Z. S. Yuan1,2, J. L. Han1,2,3, Z. L. Wen1,2,3 and S. S. Shan1
+By cross-matching ∼ 9 × 105 spiral galaxies selected from the SDSS DR8 data with the full 1.4 GHz radio source catalogs of NVSS and FIRST, we identify three new spiral galaxies: J0326−0623, J1110+0321 and J1134+3046 that produce double radio lobes, in addition to five double-lobed spirals previously known. most of these spiral galaxies are located in a galaxy group or a poor cluster, in which the environment is denser than in the field, and about half of them are the central brightest galaxies in their parent system. We therefore suggest that the environment is one of the key factors for a spiral to produce double radio lobes.
+
+* https://arxiv.org/pdf/2301.00937.pdf
+FEASTS: IGM cooling triggered by tidal interactions through the diffuse HI phase around NGC 4631
+Jing Wang (王菁),1 Dong Yang (杨冬),1 S-H. Oh et al.
+We use the single-dish radio telescope FAST to map the Hi in the tidally interacting NGC 4631 group with a resolution of 3.24′ (7 kpc), reaching a 5-σ column density limit of 1017.9 cm−2 assuming a line width of 20 km s−1. This diffuse Hi extends for more than 120 kpc across, and accounts for more than one fourth of the total Hi detected by FAST in and around the galaxy NGC 4631. we find that the majority of the diffuse Hi in the tail region is likely to induce cooling out of the hot IGM instead of evaporating or being radiatively ionized. Active tidal interactions on-going and in the past may have produced the wide-spreading Hi distribution, and triggered the gas accretion to NGC 4631 through the phase of the diffuse Hi.
+
+https://arxiv.org/pdf/2301.00027.pdf
+CEERS Key Paper IV: Galaxies at 4 < z < 9 are Bluer than They Appear — Characterizing Galaxy Stellar Populations from Rest-Frame ∼1 micron Imaging
+CASEY PAPOVICH,1, 2 JUSTIN W. COLE,1, 2 GUANG YANG et al.
+By modeling the galaxies’ SEDs the MIRI data show that the galaxies have, on average, rest-frame UV (1600 Å) – I-band colors 0.4 mag bluer than derived when using photometry that lacks MIRI. Therefore, observations of rest-frame >∼1 μm are paramount for constraining the stellar–mass build-up in galaxies at very high-redshifts.
+
 # 2022.12
 https://arxiv.org/pdf/2212.10232.pdf
 The halo concentration and mass relation traced by satellite galaxies
