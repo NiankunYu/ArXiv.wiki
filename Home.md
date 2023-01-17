@@ -2,6 +2,17 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2023.01
+https://arxiv.org/pdf/2301.04149.pdf
+[CII] 158 𝜇m emission as an indicator of galaxy star formation rate
+Lichen Liang1,2★ , Robert Feldmann et al.
+we study the 𝐿[CII]-SFR relation of galaxies using a sample of 𝑧 = 0−8 galaxies with 𝑀∗ ≈ 107 − 5 × 1011 𝑀⊙ extracted from cosmological volume and zoom-in simulations from the FIRE project. The observed [CII] deficit of IR-luminous galaxies and early EoR galaxies, corresponding to the two different regimes, is due to short gas depletion time and low gas metallicity, respectively. 
+
+https://arxiv.org/pdf/2301.03614.pdf
+Fountain-driven gas accretion feeding star formation over the disc of NGC 2403
+Anqi Li1★, Filippo Fraternali et al.
+We have modelled the EPG as a combination of material ejected from the disc by stellar feedback (i.e. galactic fountain) and gas
+accreting from the inner circumgalactic medium (CGM). Our results indicate that fountain-driven corona condensation is a likely mechanism to sustain star formation as well as the disc inside-out growth in local disc galaxies.
+
 https://arxiv.org/pdf/2301.02928.pdf
 Multi-phase gas interactions on subarcsec scales in the shocked IGM of Stephan’s Quintet with JWST and ALMA
 P. N. Appleton,1 P. Guillard et al.
