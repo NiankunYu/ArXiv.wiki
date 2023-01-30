@@ -12,6 +12,25 @@ We show that gas supply, cooling/thermodynamics, star for- mation model, Toomre 
 The Fornax3D Survey -- A Magnitude-Limited Study of Galaxies in the Fornax Cluster with MUSE
 Marc Sarzi, Enrichetta Iodice, the Fornax3D collaboration
 
+* https://arxiv.org/pdf/2301.07402.pdf
+Real-time RFI Filtering for uGMRT: Overview of the Released System and Relevance to the SKA
+Kaushal D. Buch1,*, Ruta Kale1, Mekhala Muley1, Sanjay Kudale1, Ajithkumar B.
+A real-time RFI filtering scheme has been developed and implemented to mitigate the effect on astronomical observations. The scheme works in real-time on pre-correlation data from each antenna and allows the detection of RFI based on median absolute deviation statistics.
+
+https://arxiv.org/pdf/2301.06186.pdf
+A Multi-Wavelength Study of AGN in Post-Merger Remnants
+Wenhao Li,1 Preethi Nair,1 Jimmy Irwin et al.
+Thus post-mergers exhibit a high overall AGN fraction with an excess between 2 - 4 depending on the AGN diagnostics used.  --> mergers trigger AGN
+
+https://arxiv.org/pdf/2301.07180.pdf
+Arp 220: A Post-starburst Galaxy With Little Current Star Formation Outside of its Nuclear Disks
+Rupali Chandar,1 Miranda Caputo et al.
+∼ 90% of the Hα emission arises from a shock-ionized bubble emanating from the AGN in the western nucleus, while the nuclear disks dominate the Pβ emission.
+
+https://arxiv.org/pdf/2301.07688.pdf
+The Eighteenth Data Release of the Sloan Digital Sky Surveys: Targeting and First Spectra from SDSS-V
+Andrés Almeida, Scott F. Anderson et al.
+
 https://arxiv.org/pdf/2301.08279.pdf
 UV and Hα HST observations of 6 GASP jellyfish galaxies
 Marco Gullieuszik,1 Eric Giunchi et al.
