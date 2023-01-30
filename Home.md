@@ -2,6 +2,11 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2023.01
+* https://arxiv.org/pdf/2301.05987.pdf
+Detection of Hi 21 cm emission from a strongly lensed galaxy at 𝑧 ∼ 1.3
+Arnab Chakraborty 1★ and Nirupam Roy 
+We report the first 5𝜎 detection of Hi 21 cm emission from a star-forming galaxy at redshift 𝑧 ∼ 1.3 (nearly 9 billion years ago) using uGMRT. The measured Hi mass of the galaxy is MHI = (0.90 ± 0.14 ± 0.05) × 1010M⊙, which is almost twice the inferred stellar mass of the galaxy, indicating an extended structure of the Hi gas inside the galaxy. 
+
 * https://arxiv.org/pdf/2301.08263.pdf
 What Causes The Formation of Disks and End of Bursty Star
 Formation?
