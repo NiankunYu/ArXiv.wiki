@@ -2,6 +2,17 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2023.01
+https://arxiv.org/pdf/2301.10253.pdf
+Key Physical Processes in the Circumgalactic Medium
+Claude-Andr ́e Faucher-Gigu`ere1 S. Peng Oh2
+We review key physical processes in the CGM. The properties of the CGM depend on a competition between gravity-driven infall and gas cooling. In multiphase gas, the hot and cold phases continuously ex- change mass, energy and momentum. Magnetic fields, thermal conduction and cosmic rays can sub- stantially modify how the cold and hot phases interact, al- though microphysical uncertainties are presently large.
+
+https://arxiv.org/pdf/2301.10744.pdf
+Disc-halo gas outflows driven by stellar clusters as seen in multiwavelength tracers
+Evgenii O. Vasiliev,1★ Sergey A. Drozdov et al.
+the discrete energy injection by isolated SNe are
+more efficient in blowing superbubbles: asymptotically they reach heights of up to 3 to 16 kpc for 𝑀𝑐𝑙 = 105 − 1.6 × 105 𝑀⊙,
+
 https://arxiv.org/pdf/2301.04149.pdf
 [CII] 158 𝜇m emission as an indicator of galaxy star formation rate
 Lichen Liang1,2★ , Robert Feldmann et al.
