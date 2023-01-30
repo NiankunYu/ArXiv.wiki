@@ -2,6 +2,36 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2023.01
+* https://arxiv.org/pdf/2301.08263.pdf
+What Causes The Formation of Disks and End of Bursty Star
+Formation?
+Philip F. Hopkins1, Alexander B. Gurvich et al.
+We show that gas supply, cooling/thermodynamics, star for- mation model, Toomre scale, galaxy dynamical times, and feedback properties do not have a direct causal effect on these transitions. Rather, both the formation of disks and cessation of bursty star formation are driven by the gravitational poten- tial, but in different ways.
+
+* https://arxiv.org/pdf/2301.08165.pdf
+The Fornax3D Survey -- A Magnitude-Limited Study of Galaxies in the Fornax Cluster with MUSE
+Marc Sarzi, Enrichetta Iodice, the Fornax3D collaboration
+
+https://arxiv.org/pdf/2301.08279.pdf
+UV and Hα HST observations of 6 GASP jellyfish galaxies
+Marco Gullieuszik,1 Eric Giunchi et al.
+The star-forming regions in the stripped tails are extremely bright and compact while we did not detect a significant number of star-forming clumps outside those detected by MUSE.
+
+https://arxiv.org/pdf/2301.09582.pdf
+Dissecting the Mid-Infrared Heart of M83 with JWST
+Svea Hernandez ,1 Logan Jones,2 Linda J. Smith et al.
+∼75% of the total molecular gas mass in the core of M83 is contained in the warm H2 component. We also identify [OIV]25.89 μm and [FeII]25.99 μm emission (indicative of shocks) in all four nuclear regions with the strongest emission originating from the north-west section.  -->  the combined effects of both the collective supernova explosions (or supernova remnants) and the starbursts themselves (i.e., from stellar winds).
+
+https://arxiv.org/pdf/2301.09653.pdf
+The star formation history and the nature of the mass-metallicity relation of passive galaxies at 1.0<z<1.4 from VANDELS.
+P. Saracco,1⋆, F. La Barbera et al.
+A comparison with homogeneous measurements at similar and lower redshift does not show any metallicity evolution over the redshift range 0.0<z<1.4. The rela- tions between galaxy mass, age and metallicities are therefore largely set up ab initio as part of the galaxy formation process. Different scenario in low mass and high mass range (10^10.6).
+
+https://arxiv.org/pdf/2301.09652.pdf
+How Ram Pressure Drives Radial Gas Motions in the Surviving Disk
+Nina Akerman   ,1, 2 Stephanie Tonnesen et al.
+Here, we inves- tigate this topic using a suite of wind-tunnel hydrodynamical simulations of an individual massive Mstar = 1011M⊙ disk galaxy with 39 pc resolution and including star formation and stellar feedback. We find that RPS increases the inflow of gas to the galaxy centre regardless of the wind impact angle.
+
 https://arxiv.org/pdf/2301.10253.pdf
 Key Physical Processes in the Circumgalactic Medium
 Claude-Andr ́e Faucher-Gigu`ere1 S. Peng Oh2
