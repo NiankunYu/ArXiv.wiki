@@ -1,6 +1,55 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
+# 2023.02
+* https://arxiv.org/pdf/2301.13526.pdf
+Extended neutral hydrogen filamentary network in NGC 2403
+Simone Veronese1, 2, W. J. G. de Blok1, 2, 3, and F. Walter
+We present new neutral hydrogen (H i) observations of the nearby galaxy NGC 2403 to determine the nature of a low-column density cloud.  this cloud is the tip of a complex of filaments of extraplanar gas that is coincident with the thin disk. The total H i mass of the complex is 2 × 107 M⊙ or 0.6% of the total H i mass of the galaxy. The main structure, previously referred to as the 8-kpc filament, is now seen to be even more extended, along a 20 kpc stream. a ∼ 50 kpc long stellar stream has been recently detected connecting NGC 2403 with the nearby dwarf satellite DDO 44. Intriguingly, the southern tip of this stream overlaps with that of 20 kpc H i filament.
+
+* https://arxiv.org/pdf/2302.00030.pdf
+Cold gas disks in main-sequence galaxies at cosmic noon: Low turbulence, flat rotation curves, and disk-halo degeneracy
+Federico Lelli1, Zhi-Yu Zhang2, 3, Thomas G. Bisbas et al.
+Nevertheless, the properties of these two high-z galaxies (high Vrot/σV ratios, inner rotation curve shapes, bulge-to-total mass ratios) are remarkably similar to those of massive spirals at z ≃ 0, suggesting weak dynamical evolution over more than 10 Gyr of the Universe’s lifetime.
+
+*https://arxiv.org/pdf/2302.00943.pdf
+Does a radio jet drive the massive multi-phase outflow in the ultra-luminous infrared galaxy IRAS 10565+2448?
+Renzhi Su1,2,3★, Elizabeth K. Mahony et al.
+We present new upgraded Giant Metrewave Radio Telescope (uGMRT) H i 21-cm observations of the ultra-luminous infrared galaxy IRAS 10565+2448, previously reported to show blueshifted, broad, and shallow H i absorption indicating an outflow. Our higher spatial resolution observations have localised this blueshifted outflow, which is ∼ 1.36 kpc southwest of the radio centre and has a blueshifted velocity of ∼ 148 km s−1 and a full width at half maximum (FWHM) of ∼ 581 km s−1.
+
+https://arxiv.org/pdf/2302.01848.pdf
+Dashing through the cluster: An X-ray to radio view of UGC 10420 undergoing ram-pressure stripping
+Smriti Mahajan1*, Kulinder Pal Singh1, Juhi Tiwari1, Somak Raychaudhury
+ the interaction of a galaxy with the hot intra-cluster medium of the cluster, perturbs the gas in the galaxy causing starburst in the leading edge of the disk. 
+
+https://arxiv.org/pdf/2301.13214.pdf
+The extended "stellar halo" of the Ursa Minor dwarf galaxy
+Federico Sestito1⋆, Daria Zaremba et al.
+This "stellar halo" around UMi could be a secondary feature resulting from tidal stripping after multiple orbits around the Galaxy, or maybe a primary UMi feature due to early hierarchical accretion activity or to strong gravitational fluctuations prompted by feedback in the early star forma- tion phase. 
+
+https://arxiv.org/pdf/2301.13322.pdf
+A Catalog of 71 Coronal Line Galaxies in MaNGA: [NeV] is an Effective AGN Tracer
+James Negus, Julia M. Comerford et al.
+we find that the CL galaxies with the least dust extinction yield the most iron CL detections. We posit that the bulk of the iron CLs are destroyed by dust grains in the galaxies with the highest [OIII] luminosities in our sample, and that AGN in the galaxies with low [OIII] luminosities are possibly too weak to be detected using traditional techniques. 
+
+https://arxiv.org/pdf/2301.10779.pdf
+MusE GAs FLOw and Wind (MEGAFLOW) IX. The impact of gas flows on the relations between the mass, star formation rate and metallicity of galaxies
+Ivanna Langan1,2,★ Johannes Zabl et al.
+we derive
+the MS, MZR and FMR scaling relations for 385 SFGs with 𝑀 = 108 − 1011.5 M at ★⊙
+redshifts 0.35 < 𝑧 < 0.85. Compared to a control sample of galaxies without gas flows (i.e., without MgII absorption within 70 kpc of the quasar), SFGs with inflow events (i.e., MgII absorption along the major axis) are preferentially located above the MS, while SFGs with ouflow events (i.e., Mg ii absorption along the minor axis) are preferentially more metal rich.
+
+https://arxiv.org/pdf/2301.11498.pdf
+CLASSY VI: The Density, Structure and Size of Absorption-Line Outflows in Starburst Galaxies∗
+XINFENG XU,1 TIMOTHY HECKMAN et al.
+we present a method to directly measure the gas electron density in outflows (ne), which in turn yields estimates of outflow cloud properties; 22 local star-forming galaxies;  the derived ne correlates well with the galaxy’s star-formation rate per unit area. nearly all of the outflows have cloud sizes large enough for the clouds to survive their interaction with the hot wind fluid.
+
+https://arxiv.org/pdf/2301.12233.pdf
+A Comprehensive Investigation of Metals in the Circumgalactic Medium of Nearby Dwarf Galaxies
+Yong Zheng (郑永),1 Yakov Faerman et al.
+we investigate the metal content in the CGM of 49 isolated dwarf galaxies with M∗ = 106.5−9.5 M⊙ (M200m = 1010.0−11.5 M⊙) using HST/COS spectroscopy. 
+For a typical galaxy with M200m = 1010.9 M⊙ (median of the sample), our model predicts a cool gas mass of MCGM,cool ∼ 108.4 M⊙, corresponding to ∼ 2% of the galaxy’s baryonic budget. Assuming a metallicity of 0.3Z⊙, we estimate that the dwarf galaxy’s cool CGM only harbors ∼ 10% of the metals ever produced
+
 # 2023.01
 * https://arxiv.org/pdf/2301.05987.pdf
 Detection of Hi 21 cm emission from a strongly lensed galaxy at 𝑧 ∼ 1.3
