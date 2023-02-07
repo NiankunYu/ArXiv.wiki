@@ -12,7 +12,7 @@ Cold gas disks in main-sequence galaxies at cosmic noon: Low turbulence, flat ro
 Federico Lelli1, Zhi-Yu Zhang2, 3, Thomas G. Bisbas et al.
 Nevertheless, the properties of these two high-z galaxies (high Vrot/σV ratios, inner rotation curve shapes, bulge-to-total mass ratios) are remarkably similar to those of massive spirals at z ≃ 0, suggesting weak dynamical evolution over more than 10 Gyr of the Universe’s lifetime.
 
-*https://arxiv.org/pdf/2302.00943.pdf
+* https://arxiv.org/pdf/2302.00943.pdf
 Does a radio jet drive the massive multi-phase outflow in the ultra-luminous infrared galaxy IRAS 10565+2448?
 Renzhi Su1,2,3★, Elizabeth K. Mahony et al.
 We present new upgraded Giant Metrewave Radio Telescope (uGMRT) H i 21-cm observations of the ultra-luminous infrared galaxy IRAS 10565+2448, previously reported to show blueshifted, broad, and shallow H i absorption indicating an outflow. Our higher spatial resolution observations have localised this blueshifted outflow, which is ∼ 1.36 kpc southwest of the radio centre and has a blueshifted velocity of ∼ 148 km s−1 and a full width at half maximum (FWHM) of ∼ 581 km s−1.
