@@ -2,6 +2,40 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2023.02
+https://arxiv.org/pdf/2302.04471.pdf
+Remnants of recent mergers in nearby early-type galaxies and their classification
+Gourab Giri1,2★, Sudhanshu Barway3†, Somak Raychaudhury
+We search for signatures of recent galaxy close interactions and mergers in a sample of 202 early-type galaxies in the local universefromthepublicSDSSStripe82deepimages(𝜇𝑟 ∼28.5magarcsec−2). estimate the fraction of early-type galaxies in the local universe with evidence of recent major (27%) and minor (57%) mergers. most (if not all) early-type galaxies in the local Universe are continually evolving as a result of (minor) merger activities.
+
+https://arxiv.org/pdf/2302.04579.pdf
+The 3D kinematics of stellar substructures in the periphery of the Large Magellanic Cloud
+Camila Navarrete1,2★†, David S. Aguado et al.
+
+https://arxiv.org/pdf/2302.04622.pdf
+The Event Horizon Telescope Image of the Quasar NRAO 530
+Svetlana Jorstad   , Maciek Wielgus   , Rocco Lico et al.
+At z = 0.902 this is the most distant object imaged by the EHT so far. We reconstruct the first images of the source at 230 GHz, at an unprecedented angular resolution of ∼ 20 μas, both in total intensity and in linear polarization.
+
+* https://arxiv.org/pdf/2302.04282.pdf
+Unveiling hidden active nuclei in MaNGA star-forming galaxies with He ii𝜆4686 line emission
+Giulia Tozzi1,2★, Roberto Maiolino et al.
+Nebular He ii𝜆4686Å line emission is useful to unveil active galactic nuclei (AGN) residing in actively star-forming (SF) galaxies, typically missed by the standard BPT classification. By combining results from He ii and BPT diagnostics, we overall select 459 AGN host candidates (∼10% in MaNGA DR15), out of which 27 are identified as AGN by the He ii diagram only. A substantial number of AGN in SF galaxies points to significant, coeval star formation and black hole accretion, consistently with results from hydrodynamical simulations and with important implications on quenching scenarios.
+
+* https://arxiv.org/pdf/2302.03699.pdf
+Quantifying the energetics of molecular superbubbles in PHANGS galaxies
+E. J. Watkins1, K. Kreckel et al.
+We identify superbubbles by requiring spatial correspondence between shells in CO with stellar populations identified in PHANGS–HST, and combine the properties of the stellar populations with CO to constrain feedback models and quantify their energetics. We visually identify 325 cavities across 18 PHANGS–ALMA galaxies, 88 of which have clear superbubble signatures (unbroken shells, central clusters, kinematic signatures of expansion). We find consistency between the predicted and derived stellar ages and masses of the stellar populations if we use a supernova (SN) model that injects energy with a coupling efficiency of 5–12%, whereas wind models fail to explain stellar ages we measure. 
+
+https://arxiv.org/pdf/2302.04003.pdf
+Dynamics of Molecular Gas in the Central Region of the Quasar I Zwicky 1
+Qinyue Fei,1, 2 Ran Wang et al.
+We present a study of the molecular gas distribution and kinematics in the cicumnuclear region (radii 􏰁 2kpc) of the z ≈ 0.061 quasar IZwicky1 using ALMA. the central region of disk is dynamically hot; CO-to-H2 conversion factor, αCO is 1.55, the central gas velocity dispersion is driven by the ISM turbulent pressure.
+
+https://arxiv.org/pdf/2302.03713.pdf
+VLA Legacy Survey of Molecular Gas in Massive Star-forming Galaxies at High Redshift
+MARTA FRIAS CASTILLO,1 JACQUELINE HODGE et al.
+We present initial results of an ongoing survey with VLA CO(1-0) survey in a sample of 30 submillimeter-selected, dusty star-forming galaxies at z = 2–5 with ex- isting mid–J CO detections from ALMA and NOEMA, of which 17 have been fully observed. We find median CO excita- tion ratios of r31 = 0.75±0.39 and r41 = 0.63±0.44, with a significant scatter. We find no significant correlation between the excitation ratio and a number of key parameters such as redshift, CO(1–0) line width or ΣSFR.
+
 * https://arxiv.org/pdf/2301.13526.pdf
 Extended neutral hydrogen filamentary network in NGC 2403
 Simone Veronese1, 2, W. J. G. de Blok1, 2, 3, and F. Walter
