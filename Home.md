@@ -2,6 +2,55 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2023.02
+https://arxiv.org/pdf/2302.07881.pdf
+Surface brightness discontinuities in radio halos Insights from the MeerKAT Galaxy Cluster Legacy Survey
+Andrea Botteon1, Maxim Markevitch et al.
+We inspected the images of the Bullet Cluster and the other 25 radio halos reported in the MeerKAT Galaxy Cluster Legacy Survey.
+ radio halos are shaped by dynamical motions in the ICM and that they often display surface brightness discontinuities apparently co-located with edges in the thermal gas emission.
+
+https://arxiv.org/pdf/2302.07890.pdf
+MORPHOFIT: an automated galaxy structural parameters fitting package
+Luca Tortorelli 1,∗ and Amata Mercurio
+
+* https://arxiv.org/pdf/2302.07963.pdf
+WALLABY Pilot Survey: Hydra Cluster Galaxies UV and H i morphometrics
+Benne W. Holwerda1★, Frank Bigiel et al.
+We apply galaxy morphometrics: Concentration, Asymmetry, Gini, 𝑀20 and Multimode-Intensity-Deviation statistics to the first moment-0 maps of the WALLABY survey of galaxies in the Hydra cluster center. Taking advantage of this new H i survey, we apply the same morphometrics over the full H i extent on archival GALEX FUV and NUV data to explore how well H i truncated, extended ultraviolet disk (XUV) and other morphological phenomena can be captured using pipeline WALLABY data products.
+
+https://arxiv.org/pdf/2302.07378.pdf
+The Quest for the Missing Dust: II – Two Orders of Magnitude of Evolution in the Dust-to-Gas Ratio Resolved Within Local Group Galaxies
+Christopher J. R. Clark   ,1 Julia C. Roman-Duval  et al.
+We explore evolution in the dust-to-gas ratio with density within four well-resolved Local Group galaxies – the LMC, SMC, M31, and M33.
+
+https://arxiv.org/pdf/2302.06712.pdf
+The SAMI Survey: Evidence for dynamical coupling of ionised gas and young stellar populations
+Caroline Foster,1,2,3★, Sam Vaughan, et al.
+ The intrinsic scatter around the velocity and dispersion relations increases with increasing stellar age and mass, suggesting that subsequent mechanisms such as internal processes, divergent star formation and assembly histories also play a role in setting and altering the dynamics of galaxies.
+
+https://arxiv.org/pdf/2302.03044.pdf
+Wide-field CO isotopologue emission and the CO-to-H2 factor across the nearby spiral galaxy M101
+Jakob S. den Brok1, 2,⋆ , Frank Bigiel et al.
+we present new, wide-field (10 × 10arcmin2) IRAM 30-m telescope 1mm and 3mm line observations of 12CO, 13CO, and C18O across the nearby, grand-design, spiral galaxy M101. From the CO isotopologue line ratio analysis alone, we find that selective nucleosynthesis and changes in the opacity are the main drivers of the variation in the line emission across the galaxy.
+
+https://arxiv.org/pdf/2302.05037.pdf
+The redshift evolution of the S0 fraction for 𝑧 < 1 in COSMOS
+Mitchell K. Cavanagh,1★ Kenji Bekki and 1 Brent A. Groves
+Lenticular (S0) galaxies are galaxies that exhibit a bulge and disk component, yet lack any clear spiral features.  we study the redshift evolution of the S0 fraction out to 𝑧 ∼ 1 using deep learning to classify F814W (𝑖-band) HST-ACS images of 85,378 galaxies in the Cosmological Evolution Survey (COSMOS). We classify galaxies into four morphological categories: elliptical (E), S0, spiral (Sp), and irregular/miscellaneous (IrrM). We find a bimodality in the mass distribution of our classified S0s, from which we find two separate S0s populations: high-mass S0s, which are mostly red and quiescent; and low-mass S0s, which are generally bluer and include both passive and star-forming S0s, the latter of which cannot solely be explained via the faded spiral formation pathway. 
+
+* https://arxiv.org/pdf/2302.03270.pdf
+High sensitivity H i image of diffuse gas and new tidal features in M51 observed by FAST
+Haiyang Yu,1,2,4★ Ming Zhu et al.
+obtain high sensitivity H i image with column density down to 3.8 × 10^18 cm−2.
+
+* Hi filaments as potential compass needles? Comparing the magnetic field structure of the Small Magellanic Cloud to the orientation of GASKAP-Hi filaments
+1,2★ N. M. McClure-Griffiths, et al.
+Hi filaments in the northeastern end of the SMC main body (“Bar” region) and the transition area between the main body and the tidal feature (“Wing” region) appear preferentially aligned with the magnetic field traced by starlight polarisation.
+
+* https://arxiv.org/pdf/2302.02646.pdf
+Discovery of an isolated dark dwarf galaxy in the nearby universe
+JIN-LONG XU,1, 2, 3 MING ZHU et al.
+Based on a new H I survey using the Five-hundred-meter Aperture Spherical radio Tele- scope (FAST), combined with the Pan-STARRS1 images, we identified an isolated H I cloud without any optical counterpart, named FAST J0139+4328. Furthermore, we obtained that the H I mass of this galaxy is (8.3±1.7)×107M⊙, and the dy- namical mass to total baryonic mass ratio is 47±27, implying that dark matter dominates over baryons in FAST J0139+4328.
+
 https://arxiv.org/pdf/2302.04471.pdf
 Remnants of recent mergers in nearby early-type galaxies and their classification
 Gourab Giri1,2★, Sudhanshu Barway3†, Somak Raychaudhury
