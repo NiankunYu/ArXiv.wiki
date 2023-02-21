@@ -2,6 +2,34 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2023.02
+https://arxiv.org/pdf/2302.08833.pdf
+Near-Infrared Polarimetry and H2 emission toward Massive Young Stars: Discovery of a Bipolar Outflow associated to S235 e2s3
+R. Devaraj,1 A. Caratti o Garatti et al.
+The images reveal a bipolar outflow
+with a total length of about 0.5 pc. The outflow nebulosity presents a high degree of linear polarization
+(∼80%) and reveals a centrosymmetric pattern with the polarization position angles. The polarization
+characteristics suggest their origin to be single scattering associated with dust in the outflow.
+
+https://arxiv.org/pdf/2302.08853.pdf
+Redshift evolution of the dark matter haloes shapes
+P. Cataldi1★, S. E. Pedrosa et al.
+ haloes tend to be more triaxial at earlier times as a consequence of stronger accretion in the direction of the filaments. As the haloes evolve towards a dominant isotropic accretion mode and relaxation, their shape at 20 percent of the virial mass becomes more spherical.
+
+https://arxiv.org/pdf/2302.08960.pdf
+A z=1.85 galaxy group in CEERS: evolved, dustless, massive Intra-Halo Light and a Brightest Group Galaxy in the making
+Rosemary T. Coogan1⋆, Emanuele Daddi et al.
+The group contains 􏰀16 members (including 6 spectroscopic confirmations) down to log10(M⋆/M⊙)=8.5, including the Brightest Group Galaxy (BGG) in the process of actively assembling at this redshift. There is no evidence of ongoing star-formation in the IHL. The IHL in this group at z=1.85 contributes ∼10% of the total stellar mass, comparable with what is observed in local clusters. which will evolve into Virgo-like structures in the local Universe.
+
+https://arxiv.org/pdf/2302.08521.pdf
+Boosting galactic outflows with enhanced resolution
+Martin P. Rey, Harley B. Katz et al.
+ We perform radiative-hydrodynamical galaxy formation simulations (18pc spatial resolution in the interstellar medium; ISM) of an isolated dwarf galaxy (𝑀★ = 108 M⊙) with the ramses-rtz code. With increasing resolution in the diffuse gas, the cold (𝑇 < 8 × 103 K) phase of the outflow gets incrementally larger, colder and faster-moving, while the hot phase (𝑇 > 8 × 104 K) is hotter and more energetic.
+
+* https://arxiv.org/pdf/2302.08519.pdf
+Classifying the full SDSS-IV MaNGA Survey using optical diagnostic diagrams: presentation of AGN catalogs in flexible apertures
+M. Albán1 and D. Wylezalek
+We use Baldwin-Philips-Terlevich line flux ratio diagnostics combined with an Hα equivalent threshold in 60 apertures of varying size for the classification and provide the corresponding catalogs.  We find that the number of ‘fake’AGNincreasessignificantlybeyondselectionaperturesof>1.0Reff duetoincreasedcontaminationfromdiffuseionizedgas (DIG). 
+
 https://arxiv.org/pdf/2302.07881.pdf
 Surface brightness discontinuities in radio halos Insights from the MeerKAT Galaxy Cluster Legacy Survey
 Andrea Botteon1, Maxim Markevitch et al.
