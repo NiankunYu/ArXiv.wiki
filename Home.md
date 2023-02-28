@@ -2,6 +2,37 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2023.02
+* https://arxiv.org/pdf/2302.11895.pdf
+The MeerKAT Fornax Survey - I. Survey description and first evidence of ram pressure in the Fornax galaxy cluster
+P. Serra1,⋆, F. M. Maccagni2, 1, D. Kleiner et al.
+With the exception of NGC 1427A (Lee-Waddell et al. 2018), none of these six galaxies was previ- ously known to host an H i tail. H i in the tails was pulled out of the stellar body by tidal forces and then being further displaced by ram pressure.
+
+
+* https://arxiv.org/pdf/2302.10696.pdf
+The MeerKAT Absorption Line Survey: Homogeneous continuum catalogues towards a measurement of the cosmic radio dipole
+J. D. Wagenveld1, H.-R. Klöckner1, N. Gupta et al.
+ Here we assess these systematics with data from the MeerKAT Absorption Line Survey (MALS), a blind search for absorption lines with pointings centred on bright radio sources. We describe the calibration and creation of full band continuum images and catalogues, producing a combined catalogue containing 16,313 sources and covering 37.5 square degrees of sky down to a sensitivity of 10 μJy/beam. 
+
+https://arxiv.org/pdf/2302.10534.pdf
+Star formation concentration as a tracer of environmental quenching in action: a study of the Eagle and C-Eagle simulations
+Di Wang (王迪),1,2★ Claudia D. P. Lagos et al.
+ A star-formation concentration index [𝐶-index = log10 (𝑟50,SFR/𝑟50,rband)] is defined, which measures how concentrated star formation is relative to the stellar distribution. Low 𝐶-index galaxies are found below the SFR-𝑀★ main sequence (MS), and display a declining specific star formation rate (sSFR) with increasing radii, consistent with “outside-in” environmental quenching. 
+
+https://arxiv.org/pdf/2302.10213.pdf
+THE IMPACT OF STAR-FORMATION-RATE SURFACE DENSITY ON THE ELECTRON DENSITY AND IONIZATION PARAMETER OF HIGH-REDSHIFT GALAXIES*
+NAVEEN A. REDDY1 , RYAN L. SANDERS et al.
+We use the large spectroscopic dataset of the MOSFIRE Deep Evolution Field (MOSDEF) survey to investi- gate some of the key factors responsible for the elevated ionization parameters (U) inferred for high-redshift galaxies, focusing in particular on the role of star-formation-rate surface density (ΣSFR). . Our anal- ysis suggests a significant (≃ 3σ) correlation between ne and ΣSFR. We further find significant correlations between U and ΣSFR for composite spectra of a subsample of 113 galaxies, and for a smaller sample of 25 individual galaxies with inferences of U
+
+https://arxiv.org/pdf/2302.09380.pdf
+Multiphase condensation in cluster halos: interplay of cooling, buoyancy and mixing
+Rajsekhar Mohapatra 1,2★, Prateek Sharma et al.
+larger values of 𝑡ti/𝑡ff or 𝑡ti/𝑡mix generally imply stability against multiphase gas condensation, whereas larger density fluctuations (e.g., due to compressible turbulence) promote multiphase gas condensation. 
+
+https://arxiv.org/pdf/2302.09993.pdf
+Galaxy and Mass Assembly (GAMA): Low-redshift Quasars and Inactive Galaxies Have Similar Neighbors
+Maria B. Stone   , Clare F. Wethers et al.
+We explore the properties of galaxies in the proximity (within a ∼2 Mpc radius sphere) of Type I quasars at 0.1<z<0.35. Our observations reveal no significant difference in properties such as the number of neighbors, morphologies, stellar mass, star formation rates, and star formation history between the neighbors of quasars and those of the comparison sample. 
+
 https://arxiv.org/pdf/2302.08833.pdf
 Near-Infrared Polarimetry and H2 emission toward Massive Young Stars: Discovery of a Bipolar Outflow associated to S235 e2s3
 R. Devaraj,1 A. Caratti o Garatti et al.
