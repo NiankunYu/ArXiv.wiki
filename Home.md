@@ -7,6 +7,10 @@ The MeerKAT Fornax Survey - I. Survey description and first evidence of ram pres
 P. Serra1,⋆, F. M. Maccagni2, 1, D. Kleiner et al.
 With the exception of NGC 1427A (Lee-Waddell et al. 2018), none of these six galaxies was previ- ously known to host an H i tail. H i in the tails was pulled out of the stellar body by tidal forces and then being further displaced by ram pressure.
 
+* https://arxiv.org/pdf/2302.12197.pdf
+BUDHIES IV: Deep 21-cm neutral Hydrogen, optical and UV imaging data of Abell 963 and Abell 2192 at z ≃ 0.2
+A.R. Gogate1∗, M.A.W. Verheijen et al.
+Blind Ultra-Deep Hi Environmental Survey (BUDHiES ), which is a blind 21-cm H i spectral line imaging survey undertaken with the Westerbork Synthesis Radio Telescope (WSRT). a redshift range of 0.164 < z < 0.224. Finally, we present H i and optical catalogues of the detected sources as well as atlases of their global Hi properties, which include integrated column density maps, position-velocity diagrams, global Hiprofiles, and optical and UV images of the H i sources.
 
 * https://arxiv.org/pdf/2302.10696.pdf
 The MeerKAT Absorption Line Survey: Homogeneous continuum catalogues towards a measurement of the cosmic radio dipole
