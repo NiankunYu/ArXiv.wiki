@@ -1,6 +1,54 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
+# 2023.03
+* https://arxiv.org/pdf/2302.13884.pdf
+Jet-induced molecular gas excitation and turbulence in the Teacup
+A. Audibert1, 2, C. Ramos Almeida et al.
+ALMA CO(2-1) and CO(3-2) observations of the Teacup galaxy, a nearby (DL=388 Mpc) radio-quiet type-2 quasar (QSO2) with a compact radio jet (Pjet ≈1043 ergs−1) that subtends a small angle from the molecular gas disc. the radio jet is compressing and accelerating the molecular gas, and driving a lateral outflow that shows enhanced velocity dispersion and higher gas excitation. 
+
+* https://arxiv.org/pdf/2302.14155.pdf
+Discovery of a quiescent galaxy at z=7.3
+Tobias J. Looser1,2*, Francesco D’Eugenio et al.
+we report the discovery of a quiescent galaxy at z=7.3, when the Universe was only 700 Myr old - about 5% of its current age. We infer that this galaxy experienced a short and intense burst of star forma- tion followed by rapid quenching, about 10–20 Myr before the epoch of observation.
+
+* https://arxiv.org/pdf/2302.14095.pdf
+Young Radio Sources Expanding in Gas-Rich ISM: Using Cold Molecular Gas to Trace Their Impact
+Raffaella Morganti 1,2,*, Suma Murthy et al.
+This suggests the presence of an interaction between radio plasma and cold molecular gas. In particular, we found that newly born and young radio jets, even those with low power i.e., Pjet < 1045 erg s−1), are able to drive massive outflows of cold, molecular gas. The outflows are, however, limited to the sub-kpc regions and likely short lived.
+
+* https://arxiv.org/pdf/2303.00626.pdf
+WALLABY Pre-Pilot Survey: Radio Continuum Properties of the Eridanus Supergroup
+J. A. Grundy,1,2 O. I. Wong et al.
+We detect 9461 sources at 1.37 GHz down to a flux density limit of ∼ 0.1 mJy at 6.1′′ × 7.9′′ resolution with a mean root-mean-square (RMS) of 0.05 mJy/beam.  infrared-radio correlation (IRRC), We find the resolved IRRC to be useful for: 1) discriminating between AGN and star-forming galaxies (SFGs); 2) identifying background radio sources; and 3) tracing the effects of group environment pre-processing in NGC 1385.
+
+* https://arxiv.org/pdf/2303.00384.pdf
+Misaligned gas accretion as a formation pathway of S0 galaxies
+Yuren Zhou,1,2,3 Yanmei Chen et al.
+We select 753 S0 galaxies from the internal Product Lauch-10 of MaNGA survey (MPL-10) and find that ∼11% of S0 galaxies show gas-star kinematic misalignments, which is higher than the misaligned fraction in spiral (∼1%) and elliptical galaxies (∼6%) in MPL-10. Based on the 𝑁𝑈𝑉 − 𝑟 versus 𝑀∗ diagram, we split galaxies into three populations: blue cloud (BC), green valley (GV) and red sequence, finding that BC and GV misaligned S0s have positive D𝑛4000 radial gradients which indicates younger stellar population in the central region than the outskirts. 
+
+https://arxiv.org/pdf/2303.00366.pdf
+Harnessing the Hubble Space Telescope Archives: A Catalogue of 21,926 Interacting Galaxies
+David O’Ryan,1, 2 Bruno Mer ́ın, et al.
+We employ a com- bination of automated visual representation and visual analysis to identify a clean sample of 21,926 interacting galaxy systems, mostly with z < 1. 65% of these systems have no previous references in either the NASA Extragalactic Database or Simbad.
+
+
+https://arxiv.org/pdf/2302.12913.pdf
+SPIRAL GALAXIES
+F. Combes
+
+https://arxiv.org/pdf/2302.12917.pdf
+Galactic bulge-black hole co-evolution, feeding and feedback of AGNs
+
+https://arxiv.org/pdf/2302.13733.pdf
+A possible signature of the influence of tidal perturbations in dwarf galaxy scaling relations
+A. E. Watkins,1⋆ H. Salo et al.
+Dwarf galaxies are excellent cosmological probes, because their shallow potential wells make them very sensitive to the key processes that drive galaxy evolution, including baryonic feedback, tidal interactions, and ram pressure stripping. centrally located (among dwarfs) 3.63M⊙ pc−2 isodensity radius. We propose that these faint, extended outliers likely formed through tidal disturbances, which make the dwarfs more diffuse, but with little mass loss.
+
+https://arxiv.org/pdf/2302.14108.pdf
+Beyond Ultra-Diffuse Galaxies II: Environmental Quenching of Mass-Size Outliers Among the Satellites of Milky Way Analogs
+Jiaxuan Li (李嘉轩)   ,1 Jenny E. Greene et al.
+
 # 2023.02
 * https://arxiv.org/pdf/2302.11895.pdf
 The MeerKAT Fornax Survey - I. Survey description and first evidence of ram pressure in the Fornax galaxy cluster
