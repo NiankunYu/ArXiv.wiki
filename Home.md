@@ -2,6 +2,12 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2023.03
+https://arxiv.org/pdf/2303.01528.pdf
+THE PANDAS VIEW OF THE ANDROMEDA SATELLITE SYSTEM. IV GLOBAL PROPERTIES
+Amandine Doliva-Dolinsky1, Nicolas F. Martin et al.
+M31 hosts 92+19 dwarf galaxies with −26
+MV < −5.5 and a sky-projected distance from M31 between 30 and 300 kpc. We conclude that many faint or distant dwarf galaxies remain to be discovered around Andromeda, especially outside the PAndAS footprint. M 31
+
 * https://arxiv.org/pdf/2302.13884.pdf
 Jet-induced molecular gas excitation and turbulence in the Teacup
 A. Audibert1, 2, C. Ramos Almeida et al.
