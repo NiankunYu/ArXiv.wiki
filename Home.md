@@ -2,6 +2,15 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2023.03
+* The Physical Thickness of Stellar Disks to z ∼ 2 Kathleen A. Hamilton-Campos   ,1, 2 Raymond C. Simons
+Using legacy HST imaging from the CANDELS and GOODS surveys, we measure the rest-optical scale heights of 491 edge-on disk galaxies spanning 0.4 ≤ z ≤ 2.5. We measure a median intrinsic scale height for the full sample of 0.74 ± 0.03 kpc, with little redshift evolution of both the population median and scatter. The median is consistent with the thick disk of the Milky Way today (0.6 − 1.1 kpc), but is smaller than the median scale height of local disks (∼1.5 kpc) which are matched to our high-redshift sample by descendant mass. These findings indicate that (1) while disks as thick as the Milky Way’s thick disk were in place at early times, (2) to explain the full disk galaxy population today, the stellar disks in galaxies need to on average physically thicken after formation.
+
+* https://arxiv.org/pdf/2303.04726.pdf
+PEARLS: Low Stellar Density Galaxies in the El Gordo Cluster Observed with JWST
+Timothy Carleton,1 Seth H. Cohen et al.
+Here, we present a sample of low stellar surface density galaxies (LDGs) at moderate redshift, likely the progenitors of local UDGs, identified in deep near-IR JWST observations of the El Gordo cluster at z = 0.87. Our analysis identifies significant differences between this population and UDGs observed locally, including differences in their color and size distributions, which suggest that the UDG progenitors at high-z are bluer and more extended than UDGs at z = 0. implying that tidal destruction of LDGs is significant between z = 0.87 and z = 0.
+
+
 https://arxiv.org/pdf/2303.01528.pdf
 THE PANDAS VIEW OF THE ANDROMEDA SATELLITE SYSTEM. IV GLOBAL PROPERTIES
 Amandine Doliva-Dolinsky1, Nicolas F. Martin et al.
