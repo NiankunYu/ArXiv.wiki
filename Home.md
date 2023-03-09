@@ -2,7 +2,22 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2023.03
-* The Physical Thickness of Stellar Disks to z ∼ 2 Kathleen A. Hamilton-Campos   ,1, 2 Raymond C. Simons
+https://arxiv.org/pdf/2303.03412.pdf
+From Carbon to Cobalt: Chemical compositions and ages of z ∼ 0.7 quiescent galaxies Aliza G. Beverage,1 Mariska Kriek et al.
+We present elemental abundance patterns (C, N, Mg, Si, Ca, Ti, V, Cr, Fe, Co, and Ni) for a pop- ulation of 135 massive quiescent galaxies at z ∼ 0.7 with ultra-deep rest-frame optical spectroscopy drawn from the LEGA-C survey. The majority of elements, as well as the total metallicity and stellar age, show a positive correlation with σv. Thus, the highest dispersion galaxies formed the earliest and are the most metal-rich.
+
+https://arxiv.org/pdf/2303.03834.pdf
+Active galactic nuclei feedback in an elliptical galaxy (III): the impacts and fate of cosmological inflow
+Bocheng Zhu1,2, Feng Yuan1,2⋆, Suoqing Ji et al.
+IllustrisTNG. We find that, the inflow gas hardly enters but is blocked beyond ∼ 20 kpc from the central galaxy and becomes part of the circumgalactic medium (CGM). The SFR and BHAR are almost not affected by the normal inflow. However, if the rate of cosmological inflow were increased by a factor of 3, a small fraction of the inflow would enter the galaxy and contribute about 10% of the gas in the galaxy. the SFR and BHAR would increase by a factor of ∼ 5 and ∼ 1000 respectively. Finally, AGN feedback can perturb the motion of the inflow and heat the CGM through its intermittent outbursts.
+
+* https://arxiv.org/pdf/2303.03718.pdf
+New dwarf galaxy candidates in the sphere of influence of the Local Volume spiral galaxy NGC2683
+Ethan Crosby1★, Helmut Jerjen et al.
+At the distance of NGC2683, we image the complete volume out to projected radii of 380 𝑘 𝑝𝑐 using a hexagonal arrangement of 7 pointings. Direct inspection of the images is complete down to 𝑀𝑔 ∼ −11 and has revealed 4 new satellite galaxy candidates, 2 of which have been independently discovered by other researchers. the possible presence of a satellite plane, which will need to be investigated with follow-up observations.
+
+* https://arxiv.org/pdf/2303.04171.pdf
+The Physical Thickness of Stellar Disks to z ∼ 2 Kathleen A. Hamilton-Campos   ,1, 2 Raymond C. Simons
 Using legacy HST imaging from the CANDELS and GOODS surveys, we measure the rest-optical scale heights of 491 edge-on disk galaxies spanning 0.4 ≤ z ≤ 2.5. We measure a median intrinsic scale height for the full sample of 0.74 ± 0.03 kpc, with little redshift evolution of both the population median and scatter. The median is consistent with the thick disk of the Milky Way today (0.6 − 1.1 kpc), but is smaller than the median scale height of local disks (∼1.5 kpc) which are matched to our high-redshift sample by descendant mass. These findings indicate that (1) while disks as thick as the Milky Way’s thick disk were in place at early times, (2) to explain the full disk galaxy population today, the stellar disks in galaxies need to on average physically thicken after formation.
 
 * https://arxiv.org/pdf/2303.04726.pdf
@@ -10,6 +25,16 @@ PEARLS: Low Stellar Density Galaxies in the El Gordo Cluster Observed with JWST
 Timothy Carleton,1 Seth H. Cohen et al.
 Here, we present a sample of low stellar surface density galaxies (LDGs) at moderate redshift, likely the progenitors of local UDGs, identified in deep near-IR JWST observations of the El Gordo cluster at z = 0.87. Our analysis identifies significant differences between this population and UDGs observed locally, including differences in their color and size distributions, which suggest that the UDG progenitors at high-z are bluer and more extended than UDGs at z = 0. implying that tidal destruction of LDGs is significant between z = 0.87 and z = 0.
 
+* https://arxiv.org/pdf/2303.03556.pdf
+Paper 1: The JWST PEARLS View of the El Gordo Galaxy Cluster and of the Structure It Magnifies
+Brenda L. Frye,1 Massimo Pascale,2 Nicholas Foo et al.
+. We confirm 54 known image multiplicities and find two new ones and construct a lens model based on the light-traces-mass method. The mass within 500 kpc estimated from the lens model is ≈7.0 × 1014 M⊙. We identify a candidate member of a known 4-member z = 4.32 galaxy overdensity by its model-predicted and photometric redshifts. These five members span a physical extent of ∼60 kpc and exhibit multiple components consistent with satellite associations. 
+
+
+https://arxiv.org/pdf/2303.04157.pdf
+Different higher-order kinematics between star-forming and quiescent galaxies based on the SAMI, MAGPI and LEGA-C surveys
+Francesco D’Eugenio1,2,3⋆, Arjen van der Wel et al.
+We use deep, rest-frame optical spectroscopy of massive galaxies (stellar mass M⋆ > 1010.5 M⊙) at redshifts z = 0.05, 0.3 and 0.8 from the SAMI, MAGPI and LEGA-C surveys, to measure the excess kurtosis h4 of the stellar velocity distribution, the latter parametrised as a Gauss-Hermite series. h4 anti-correlates with the ratio between rotation and dispersion, a correlation between h4 and M⋆, potentially connected to the assembly history of galaxies.  In contrast, after controlling for mass, we find no evidence of independent correlation between h4 and aperture velocity dispersion or galaxy size.
 
 https://arxiv.org/pdf/2303.01528.pdf
 THE PANDAS VIEW OF THE ANDROMEDA SATELLITE SYSTEM. IV GLOBAL PROPERTIES
