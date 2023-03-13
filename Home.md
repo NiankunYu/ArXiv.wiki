@@ -2,6 +2,28 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2023.03
+* https://arxiv.org/pdf/2303.05104.pdf
+ESTIMATING THE OBLATENESS OF DARK MATTER HALOS USING NEUTRAL HYDROGEN VELOCITY DISPERSION
+Mousumi Das   ,1 Roger Ianjamasimanana   ,2 Stacy S. McGaugh   ,3 James Schombert   ,4 and K. S. Dwarakanath5
+ We have used the Hi velocity dispersion, derived from the stacked Hi emission lines and the disk surface density to determine the disk potential and the halo shape at the R25 and 1.5R25 radii. We have applied our model to 20 nearby galaxies,  a positive correlation between the stellar mass and the halo oblateness q, which indicates that galaxies with massive stellar disks have a higher probability of having halos that are spherical or slightly prolate, whereas low mass galaxies have oblate halos (q < 0.55).
+
+https://arxiv.org/pdf/2303.04830.pdf
+Bright Extragalactic ALMA Redshift Survey (BEARS) III: Detailed study of emission lines from 71 Herschel targets
+M. Hagimoto1★, T. J. L. C. Bakx1,2, S. Serjeant et al.
+We analyse the molecular and atomic emission lines of 71 bright Herschel-selected galaxies between redshifts 1.4 to 4.6 detected by the Atacama Large Millimetre/submillimetre Array. These lines include a total of 156 CO, [Ci], and H2O emission lines.
+
+https://arxiv.org/pdf/2303.05054.pdf
+Are JWST/NIRCam color gradients in the lensed z = 2.3 dusty star-forming galaxy El Anzuelo due to central dust attenuation or inside-out galaxy growth?
+Patrick S. Kamieneski,1 Brenda L. Frye et al.
+We present an initial analysis of an extraordinary lensed dusty star-forming galaxy (DSFG) at z = 2.3
+behind the El Gordo cluster (z = 0.87), named El Anzuelo (“The Fishhook”) after its partial Einstein-
+ring morphology.  A spatial decomposition of the SED reveals modestly suppressed star formation in the inner kiloparsec, which suggests that we are witnessing the early stages of inside-out quenching.
+
+https://arxiv.org/pdf/2303.04827.pdf
+Efficient Formation of Massive Galaxies at Cosmic Dawn by Feedback-Free Starbursts
+Avishai Dekel1,2★, Kartick C. Sarkar1,3, Yuval Birnboim1, Nir Mandelker1, Zhaozhou Li
+ We show that the high densities and low metallicities at this epoch （z~10） guarantee a high star-formation efficiency in the most massive dark-matter haloes. Feedback-free starbursts (FFBs) occur when the free-fall time is shorter than ∼ 1 Myr, below the time for low-metallicity massive stars to develop winds and supernovae. 
+
 https://arxiv.org/pdf/2303.03412.pdf
 From Carbon to Cobalt: Chemical compositions and ages of z ∼ 0.7 quiescent galaxies Aliza G. Beverage,1 Mariska Kriek et al.
 We present elemental abundance patterns (C, N, Mg, Si, Ca, Ti, V, Cr, Fe, Co, and Ni) for a pop- ulation of 135 massive quiescent galaxies at z ∼ 0.7 with ultra-deep rest-frame optical spectroscopy drawn from the LEGA-C survey. The majority of elements, as well as the total metallicity and stellar age, show a positive correlation with σv. Thus, the highest dispersion galaxies formed the earliest and are the most metal-rich.
