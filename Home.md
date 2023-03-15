@@ -2,6 +2,39 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2023.03
+https://arxiv.org/pdf/2303.08088.pdf
+HOW COSMIC WEB ENVIRONMENT AFFECTS GALAXY QUENCHING ACROSS COSMIC TIME FARHANUL HASAN   ,1 JOSEPH N. BURCHETT et al.
+We investigate how cosmic web structures affect galaxy quenching in the IllustrisTNG (TNG-100) cosmologi- cal simulations by reconstructing the cosmic web in each snapshot using the DISPERSE framework. Our results suggest that in the past ∼10 Gyr, low-mass satellites are quenched by rapid gas stripping in dense environments near nodes and gradual gas starvation in intermediate- density environments near filaments, while at earlier times cosmic web structures efficiently channeled cold gas into most galaxies.
+
+* https://arxiv.org/pdf/2303.07549.pdf
+VERTICO V: The environmentally driven evolution of the inner cold
+gas discs of Virgo cluster galaxies
+Adam B. Watts,1,2 Luca Cortese,1,2 Barbara Catinella,1,2 Toby Brown et al.
+ in addition to removing the H I at large radii, the cluster processes also lower the average ΣH I of the remaining gas even in the central 1.2 kpc. The impact on molecular gas is comparatively weaker than on the H I, and we show that the lower Σmol gas is removed first. direct stripping of the molecular gas is required
+
+* https://arxiv.org/pdf/2303.07943.pdf
+SKA Science Data Challenge 2: analysis and results
+P. Hartley1★, A. Bonaldi1,2, R. Braun et al.
+We present the results from Science Data Challenge 2 (SDC2), which invited participants to find and characterise 233245 neutral hydrogen (Hi) sources in a simulated data product representing a 2000 h SKA MID spectral line observation from redshifts 0.25 to 0.5.
+
+https://arxiv.org/pdf/2303.07448.pdf
+Kinematics, Structure, and Mass Outflow Rates of Extreme Starburst Galactic Outflows
+Serena Perrotta,1 Alison L. Coil,1 David S. N. Rupke et al.
+starburst galaxies are capable of ejecting very large amounts of cool gas that will substantially impact their future evolution.
+
+https://arxiv.org/pdf/2303.07513.pdf
+The Extended [C ii] under Construction? Observation of the brightest high-z lensed star-forming galaxy at z = 6.2
+YoshinobuFudamoto,1,2 AkioK.Inoue,1,3 DanCoe
+The broader [C ii] component is blueshifted (−80 ± 20 km/s) with respect to the narrow [C ii] component, and has a morphology which extends beyond the UV-bright clump. We find that while the narrow [C ii] emission is most likely associated with zD1.1, the broader component is possibly associated with outflowing gas.
+
+https://arxiv.org/pdf/2303.08024.pdf
+Starbursts in low-mass haloes at Cosmic Dawn. I. The critical halo mass for star formation
+Olof Nebrin1★, Sambit K. Giri2, Garrelt Mellema
+ in regions of typical baryon streaming velocities, star formation is possible in haloes of mass 􏰁 1 − 2 × 106 M⊙ for
+𝑧 􏰁 20. By 𝑧 ∼ 8, the expected Lyman-Werner background suppresses star formation in all minihaloes below the atomic-cooling
+threshold (𝑇 = 104 K). The halo mass cooling threshold increases by another factor of ∼4 following reionization, although this vir
+effect is slightly delayed (𝑧 ∼ 4 − 5) because of effective self-shielding.
+
 * https://arxiv.org/pdf/2303.05104.pdf
 ESTIMATING THE OBLATENESS OF DARK MATTER HALOS USING NEUTRAL HYDROGEN VELOCITY DISPERSION
 Mousumi Das   ,1 Roger Ianjamasimanana   ,2 Stacy S. McGaugh   ,3 James Schombert   ,4 and K. S. Dwarakanath5
