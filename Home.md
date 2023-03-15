@@ -6,6 +6,20 @@ https://arxiv.org/pdf/2303.08088.pdf
 HOW COSMIC WEB ENVIRONMENT AFFECTS GALAXY QUENCHING ACROSS COSMIC TIME FARHANUL HASAN   ,1 JOSEPH N. BURCHETT et al.
 We investigate how cosmic web structures affect galaxy quenching in the IllustrisTNG (TNG-100) cosmologi- cal simulations by reconstructing the cosmic web in each snapshot using the DISPERSE framework. Our results suggest that in the past ∼10 Gyr, low-mass satellites are quenched by rapid gas stripping in dense environments near nodes and gradual gas starvation in intermediate- density environments near filaments, while at earlier times cosmic web structures efficiently channeled cold gas into most galaxies.
 
+https://arxiv.org/pdf/2303.07237.pdf
+The atomic-to-molecular hydrogen transition in the TNG50 simulation: Using realistic UV fields to create spatially resolved H i maps
+Andrea Gebek,1★ Maarten Baes,1 Benedikt Diemer et al.
+
+* https://arxiv.org/pdf/2303.06618.pdf
+BUDHiES V: The baryonic Tully-Fisher relation at z=0.2 based on direct Hi detections
+A.R. Gogate1∗, M.A.W. Verheijen1†, J.M. van der Hulst1, Y.L. Jaffé
+ (1) The BUDHiES galaxies show more asymmetric Hi profiles with shallower wings compared to the UMa galaxies, which is likely due to the environment in which they reside, (2) The luminosity-based z=0.2 TFRs are brighter and bluer than the z=0 TFRs, even when cluster galaxies are excluded from the BUDHiES sample, (3) The BTFR shows no evolution in its zero point over the past 2.5 billion years and does not significantly change on the inclusion of cluster galaxies, and (4) proper sample selection and consistent corrections are crucial for an unbiased analysis of the evolution of the TFR.
+
+* https://arxiv.org/pdf/2303.07098.pdf
+Spatially resolved observations of outflows in the radio loud AGN of UGC 8782
+Rogemar A. Riffel,1⋆ Rogério Riffel,2 Marina Bianchin et al.
+The emission-line profiles present two kinematic components: a narrow (σ 􏰁 200 km s−1 ) component associated with the gas in the disc of the galaxy and a broad (σ 􏰀 200 kms−1) component produced by gas outflows. Emission-line ratio diagrams indicate that the gas in the disc is excited by the AGN radiation field, while the emission of the outflow includes additional contribution of shock excitation due to the interaction of the radio jet with the environment gas. 
+
 * https://arxiv.org/pdf/2303.07549.pdf
 VERTICO V: The environmentally driven evolution of the inner cold
 gas discs of Virgo cluster galaxies
