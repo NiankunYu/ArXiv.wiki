@@ -13,6 +13,20 @@ MIGHTEE-H i: Possible interactions with the galaxy NGC 895
 B. Namumba1,2,3★, J. Román2,4,5, J. Falcón-Barroso et al.
 the spiral galaxy NGC 895 is thought to be isolated, but high-sensitivity H i observations from the MeerKAT large survey project MIGHTEE reveal possible interaction features, such as extended spiral arms, and the two newly discovered H i companions, that drive us to change the narrative that it is an isolated galaxy.
 
+https://arxiv.org/pdf/2303.08388.pdf
+A Chandra X-ray Survey of Optically Selected Close Galaxy Pairs: Unexpectedly Low Occupation of Active Galactic Nuclei
+Lin He   ,1, 2 Meicun Hou   ,3 Zhiyuan Li   ,1, 2 Shuai Feng   ,4, 5 and Xin Liu 
+ We present an
+analysis of nuclear X-ray emission in an optically selected sample of 92 close galaxy pairs
+(with projected separations 􏰁 20 kpc and line-of-sight velocity offsets < 500 km s−1) at
+low redshift (z ̄ ∼ 0.07), based on archival Chandra observations. When potential contamination from star formation is avoided (i.e.,
+L2−10 keV > 1041 erg s−1), the detection rate becomes 18%+3% (32/184), which shows −3%
+no excess compared to the X-ray detection rate of a comparison sample of optically classified single AGNs.
+
+https://arxiv.org/pdf/2303.08145.pdf
+Stellar mass, not dynamical mass nor gravitational potential, drives the mass-metallicity relationship
+William M. Baker1,2★, Roberto Maiolino
+
 https://arxiv.org/pdf/2303.09473.pdf
 Molecular gas in super spiral galaxies ⋆
 Ute Lisenfeld1, 2, Patrick M. Ogle3, Philip N. Appleton4, Thomas H. Jarrett5, and Blanca M. Moncada-Cuadri
