@@ -2,6 +2,17 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2023.03
+* https://arxiv.org/pdf/2303.10141.pdf
+An H i story of galaxies in Abell 2626 and beyond T. Deb,1, 2⋆ M.A.W. Verheijen,1 J.M. van der Hulst1
+use MeerKAT to map an area of 2*2 deg^2 centered on A2626 with an angular resolution of 15’’ (~ 15 kpc).
+Method: three different environment; three ways to quantify the  HI asymmetry. We have explored the relationship between H i deficiency, H i morphology, and star formation deficiency for the galaxies in and around the A2626 galaxy cluster to investigate the environmental effects on those properties. no clear relation between H i deficiency, H i asymmetry or H i offset with star formation deficiency for the galaxies in all the three environments.
+Below the SFMS —> gas removal mechanisms in the cluster environment as well as pre-processing in the substructures and the Swarm are causing slightly lower SFRs
+
+https://arxiv.org/pdf/2303.09726.pdf
+The Emergence of Brightest Cluster Galaxy in the Most Massive Protocluster Core
+Dong Dong Shi 1, Xin Wang 2,3, Xian Zhong Zheng 1,4, Zheng Cai 5, Xiaohui Fan 6, Fuyan Bian 7, Harry I. Teplitz 8
+BCG formation have taken place before the virialization of the cluster core,  the quenching of star formation in BCGs and their progenitors is likely governed by environment-related processes before the virialization.
+
 https://arxiv.org/pdf/2303.08088.pdf
 HOW COSMIC WEB ENVIRONMENT AFFECTS GALAXY QUENCHING ACROSS COSMIC TIME FARHANUL HASAN   ,1 JOSEPH N. BURCHETT et al.
 We investigate how cosmic web structures affect galaxy quenching in the IllustrisTNG (TNG-100) cosmologi- cal simulations by reconstructing the cosmic web in each snapshot using the DISPERSE framework. Our results suggest that in the past ∼10 Gyr, low-mass satellites are quenched by rapid gas stripping in dense environments near nodes and gradual gas starvation in intermediate- density environments near filaments, while at earlier times cosmic web structures efficiently channeled cold gas into most galaxies.
