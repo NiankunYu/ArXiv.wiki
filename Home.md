@@ -8,10 +8,24 @@ use MeerKAT to map an area of 2*2 deg^2 centered on A2626 with an angular resolu
 Method: three different environment; three ways to quantify the  HI asymmetry. We have explored the relationship between H i deficiency, H i morphology, and star formation deficiency for the galaxies in and around the A2626 galaxy cluster to investigate the environmental effects on those properties. no clear relation between H i deficiency, H i asymmetry or H i offset with star formation deficiency for the galaxies in all the three environments.
 Below the SFMS —> gas removal mechanisms in the cluster environment as well as pre-processing in the substructures and the Swarm are causing slightly lower SFRs
 
+* https://arxiv.org/pdf/2303.09371.pdf
+MIGHTEE-H i: Possible interactions with the galaxy NGC 895
+B. Namumba1,2,3★, J. Román2,4,5, J. Falcón-Barroso et al.
+the spiral galaxy NGC 895 is thought to be isolated, but high-sensitivity H i observations from the MeerKAT large survey project MIGHTEE reveal possible interaction features, such as extended spiral arms, and the two newly discovered H i companions, that drive us to change the narrative that it is an isolated galaxy.
+
+https://arxiv.org/pdf/2303.09473.pdf
+Molecular gas in super spiral galaxies ⋆
+Ute Lisenfeld1, 2, Patrick M. Ogle3, Philip N. Appleton4, Thomas H. Jarrett5, and Blanca M. Moncada-Cuadri
+We present new CO(1-0) data for a sample of 46 super spirals and for 18 slightly lower-mass (log(M∗) > 11.0 M⊙) galaxies with broad HI lines – HI fast-rotators (HI-FRs). We analyze their molecular gas mass, derived from CO(1-0), in relation to their star formation rate (SFR) and stellar mass. HI-FR galaxies have an atomic-to-molecular gas mass ratio that is in agreement with that of lower-mass galaxies, indicating that the conversion from the atomic to molecular gas proceeds in a similar way. We conclude that the availability of molecular gas is a crucial factor to enable star formation to continue and that, if gas is present, quenching is not a necessary destiny for high-mass galaxies.
+
 https://arxiv.org/pdf/2303.09726.pdf
 The Emergence of Brightest Cluster Galaxy in the Most Massive Protocluster Core
 Dong Dong Shi 1, Xin Wang 2,3, Xian Zhong Zheng 1,4, Zheng Cai 5, Xiaohui Fan 6, Fuyan Bian 7, Harry I. Teplitz 8
 BCG formation have taken place before the virialization of the cluster core,  the quenching of star formation in BCGs and their progenitors is likely governed by environment-related processes before the virialization.
+
+https://arxiv.org/pdf/2303.09425.pdf
+Velocity measurement in the extensive [OIII] emission region 1.2◦ south-east of M31⋆
+P. Amram1, C. Adami1, B. Epinat1, 2, and L. Chemin3
 
 https://arxiv.org/pdf/2303.08088.pdf
 HOW COSMIC WEB ENVIRONMENT AFFECTS GALAXY QUENCHING ACROSS COSMIC TIME FARHANUL HASAN   ,1 JOSEPH N. BURCHETT et al.
