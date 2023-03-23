@@ -2,6 +2,11 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2023.03
+https://arxiv.org/pdf/2303.10982.pdf
+In search for infalling clumps in molecular clouds A catalogue of CO blue-profiles
+Zhibo Jiang1,2,3, Shaobo Zhang et al.
+these candidates are a good sample to start a search for infall motions, and to study the condition of very early phase of star formation.
+
 * https://arxiv.org/pdf/2303.10141.pdf
 An H i story of galaxies in Abell 2626 and beyond T. Deb,1, 2⋆ M.A.W. Verheijen,1 J.M. van der Hulst1
 use MeerKAT to map an area of 2*2 deg^2 centered on A2626 with an angular resolution of 15’’ (~ 15 kpc).
