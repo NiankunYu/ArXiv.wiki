@@ -2,6 +2,45 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2023.03
+https://arxiv.org/pdf/2303.13676.pdf
+Resolved stellar population properties of PHANGS-MUSE galaxies
+I. Pessa1, 2, E. Schinnerer2, P. Sanchez-Blazquez3, F. Belfiore et al.
+Here we present a detailed analysis of the spatially resolved star formation histories (SFHs) of 19 PHANGS-MUSE galaxies, at a spatial resolution of ∼ 100 pc. We show that our sample of local galaxies exhibits predominantly negative radial gradients of stellar age and metallicity, consistent with previous findings, and a radial structure that is primarily consistent with local star formation, and indicative of inside-out formation.
+
+https://arxiv.org/pdf/2303.13858.pdf
+Unveiling the gravitationally unstable disc of a massive star-forming galaxy using NOEMA and MUSE★
+Johannes Puschnig,1,2† Matthew Hayes et al.
+Using new high-resolution data of CO (2–1), Hα and Hβ obtained with the Northern Extended Millimeter Array (NOEMA) and the Multi-Unit Spectroscopic Explorer (MUSE) at the Very Large Telescope, we have performed a Toomre 𝑄 disc stability analysis and studied star formation, gas depletion times and other environmental parameters on sub-kpc scales within the 𝑧 ∼ 0 galaxy SDSS J125013.84+073444.5 (LARS 8). an extremely gravitationally unstable gas disc, with large scale instabilities found across the whole extent of the rotating disc, with only the innermost 500 pc being stabilized by its bulgelike structure. “in-situ” massive clump formation
+
+https://arxiv.org/pdf/2303.13586.pdf
+Extragalactic magnetism with SOFIA (SALSA Legacy Program) - V: First results on the magnetic field orientation of galaxies∗
+ALEJANDRO S. BORLAFF,1, 2 ENRIQUE LOPEZ-RODRIGUEZ et al.
+We present the analysis of the magnetic field (B-field) structure of galaxies measured with far-infrared (FIR) and radio (3 and 6 cm) polarimetric observations. We use the first data release of the Survey on extragALactic magnetiSm with SOFIA (SALSA) of 14 nearby (< 20 Mpc) galaxies with resolved (5′′ − 18′′; 90 pc–1 kpc) imaging polarimetric observations using HAWC+/SOFIA from 53 to 214 μm. Our results suggest that the B-fields associated with dense, dusty, turbulent star-forming regions, those traced at FIR, are less ordered than warmer, less-dense regions, those traced at radio, of the interstellar medium.
+
+https://arxiv.org/pdf/2303.12830.pdf
+A Quick Look at the 3GHz Radio Sky. II. Hunting for DRAGNs in the VLA Sky Survey
+  Yjan A. Gordon,  Lawrence Rudnick et al.
+we define an algorithm, DRAGN- hunter, for identifying Double Radio Sources associated with Active Galactic Nuclei (DRAGNs) from component catalog data in the first epoch images of the high resolution (≈ 3′′ beam size) Very Large Array Sky Survey (VLASS). 
+
+* https://arxiv.org/pdf/2303.12110.pdf
+The gas mass reservoir of quiescent galaxies at cosmic noon
+David Blánquez-Sesé1, 2, C. Gómez-Guijarro3, G. E. Magdis et al.
+We present a 1.1mm stacking analysis of moderately massive (log(M∗/M⊙) = 10.7±0.2) quiescent galaxies (QGs) at ⟨z⟩ ∼ 1.5, search- ing for cold dust continuum emission, an excellent tracer of dust and gas mass. we report the tentative detection of dust continuum equivalent of dust mass log(Mdust/M⊙) = 7.47 ± 0.13 and gas mass log(Mgas/M⊙) = 9.42 ± 0.14. high−z QGs have an order of magnitude larger fgas compared to their local counterparts and have experienced quenching with a non negligible gas reservoir in their interstellar medium - i.e. with gas retention. 
+
+https://arxiv.org/pdf/2303.12598.pdf
+A LOFAR sample of luminous compact sources coincident with nearby dwarf galaxies
+D. Vohl1, 2,⋆, H. K. Vedantham2, 3, J. W. T. Hessels et al.
+The vast majority of extragalactic, compact continuum radio sources are associated with star formation or jets from (super)massive
+black holes and, as such, are more likely to be found in association with starburst galaxies or early type galaxies. Recently, two new
+populations of radio sources have been identified: (a) compact and persistent sources (PRS) associated with fast radio bursts (FRB)
+in dwarf galaxies and (b) compact sources in dwarf galaxies that could belong to the long-sought population of intermediate-mass
+black holes. We search the LOFAR Two-meter Sky Survey (LoTSS)—the most sensitive low-frequency (144 MHz central frequency) large-area survey for optically thin synchrotron emission to date. We identify 29 overluminous compact radio sources, evaluate the probability of chance alignment within the sample, investigate the potential nature of these sources, and evaluate their volumetric density. BPT diagram --> Star-formation origin.
+
+https://arxiv.org/pdf/2303.12467.pdf
+EMPRESS. XII. Statistics on the Dynamics and Gas Mass Fraction of Extremely-Metal Poor Galaxies
+Yi Xu,1, 2 Masami Ouchi,3, 1, 4 Yuki Isobe et al.
+We present demography of the dynamics and gas-mass fraction of 33 extremely metal-poor galaxies (EMPGs) with metallicities of 0.015 − 0.195 Z⊙ and low stellar masses of 104 − 108 M⊙ in the local universe. new observation from 8m-Subaru FOCAS IFU, We obtain an average maximum rotation velocity (vrot) of 15 ± 3 km s−1 and an average intrinsic velocity dispersion (σ0) of 27 ± 10 km s−1 for 15 spatially resolved EMPGs out of the 33 EMPGs. EMPGs are gas-rich dispersion-dominated sys- tems, whose dynamical properties likely depend on the current stellar mass and previous star formation history.
+
 https://arxiv.org/pdf/2303.10982.pdf
 In search for infalling clumps in molecular clouds A catalogue of CO blue-profiles
 Zhibo Jiang1,2,3, Shaobo Zhang et al.
