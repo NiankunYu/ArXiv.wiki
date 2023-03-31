@@ -2,6 +2,49 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2023.03
+* https://arxiv.org/pdf/2303.16232.pdf
+Global dynamic scaling relations of Hi-rich ultra-diffuse galaxies
+Hui-Jie Hu   ,1, 2 Qi Guo   ,1, 2, 3 Zheng Zheng,1, 4 Hang Yang et al.
+investigate the BTFR of 88 Hi-rich UDGs (HUDGs), which is the largest UDG sample with dynamical information.  the significance of the deviation of HUDGs from the BTFR and TFR are different, i.e., they either deviate from the BTFR or from the TFR. Our result indicates that a high-gas fraction may play an important role in explaining the deviation of HUDGs from BTFR.
+
+* https://arxiv.org/pdf/2303.16227.pdf
+The ALMA-ALPAKA survey I
+High-resolution CO and [CI] kinematics of star-forming galaxies at z = 0.5 - 3.5
+F. Rizzo1, 2, F. Roman-Oliveira3, F. Fraternali et al.
+ With ≈ 147 hours of total integration time, ALPAKA assembles ∼ 0.25′′ observations for 28 star- forming galaxies, the largest sample with spatially-resolved cold gas kinematics as traced by either CO or [CI] at z 􏰀 0.5, spanning 7 Gyr of cosmic history. have high ratios of ordered-to-random motion (V/σ) with a median value of 9+7. -- rotation-dominated.
+
+https://arxiv.org/pdf/2303.16234.pdf
+Probing the Star Formation Main Sequence down to 108 M⊙ at 1.0 < z < 3.0
+ Rosa M. Me ́rida   ,1, 2 Pablo G. Pe ́rez-Gonza ́lez et al.
+We investigate the star formation main sequence (MS) (SFR-M⋆) down to 108−9M⊙ using a sample of 34,061 newly-discovered ultra-faint (27 􏰀 i 􏰀 30 mag) galaxies at 1< z <3 detected in the GOODS- N field.
+
+https://arxiv.org/pdf/2303.15506.pdf
+Galaxy interactions are the dominant trigger for local type 2 quasars
+J. C. S. Pierce,1★ C. Tadhunter,2 C. Ramos Almeida et al.
+The triggering mechanism for the most luminous, quasar-like active galactic nuclei (AGN) remains a source of debate, with
+some studies favouring triggering via galaxy mergers, but others finding little evidence to support this mechanism. a complete sample of 48 optically-selected type 2 quasars. . The type 2 quasar hosts are a factor 3.0+0.5 more likely to be morphologically disturbed than their matched non-AGN counterparts, galaxy interactions are the dominant triggering mechanism for quasar activity in the local universe.
+
+https://arxiv.org/pdf/2303.15514.pdf
+Abell 1201: Detection of an Ultramassive Black Hole in a Strong Gravitational Lens
+James. W. Nightingale1 ⋆, Russell J. Smith et al.
+We present models of the z = 0.169 galaxy-scale strong lens Abell 1201. A cD galaxy in a galaxy cluster, it has sufficient ‘external shear’ that a magnified image of a z = 0.451 background galaxy is projected just ∼ 1 kpc from the galaxy centre. Using the lens modeling software PyAutoLens we reconstruct the distribution of mass along this line of sight. Bayesian model comparison favours a point mass with MBH = 3.27 ± 2.12 × 1010 M⊙.
+
+https://arxiv.org/pdf/2303.16020.pdf
+The SAMI - Fornax Dwarfs Survey III: Evolution of [𝛼/Fe] in dwarfs, from Galaxy Clusters to the Local Group.
+J. Romero-Gómez,1,2★, Reynier F. Peletier et al.
+Using very deep, high spectral resolution data from the SAMI Integral Field Spectrograph we study the stellar population properties of a sample of dwarf galaxies in the Fornax Cluster, down to a stellar mass of 107 M⊙, which has never been done outside the Local Group.
+ the [𝛼/Fe]-stellar mass relation of the full sample shows a U-shape, with a minimum in [𝛼/Fe] for masses between 109 − 1010𝑀⊙. When the faintest galaxies enter the cluster environment, a rapid burst of star formation is induced, after which the gas content is blown away by various quenching mechanisms. More massive galaxies will manage to keep their gas longer and form several bursts of star formation, with lower [𝛼/Fe] as a result.
+
+https://arxiv.org/pdf/2303.14886.pdf
+An Extensive Catalog of Early-type Dwarf Galaxies in the Local Universe: Morphology and Environment
+Sanjaya Paudel,1 Suk-Jin Yoon,1 Jaewon Yoo et al.
+We present an extensive catalog of 5405 early-type dwarf (dE) galaxies located in the various envi- ronments, i.e., clusters, groups and fields, of the local universe (z < 0.01). Using a standard definition commonly used in literature, we identify 100 ultra-diffuse galaxies (UDGs), which take ∼ 2 % of the dE population. The association between dEs and their nearest bright neighbor galaxies suggests that dEs are more likely created where their neighbors are non-star-forming ones.
+
+https://arxiv.org/pdf/2303.14394.pdf
+MaNGA integral-field stellar kinematics of LoTSS radio galaxies: Luminous radio galaxies tend to be slow rotators
+Xuechen Zheng1, Huub Röttgering1, Arjen van der Wel2, 3, and Michele Cappellari
+ galaxies with stronger random stellar motions with respect to the ordered motions might be better breeding grounds for powerful radio AGNs. This would also imply that the merger events of galaxies are important in the triggering of powerful radio jets in our sample.
+
 https://arxiv.org/pdf/2303.13676.pdf
 Resolved stellar population properties of PHANGS-MUSE galaxies
 I. Pessa1, 2, E. Schinnerer2, P. Sanchez-Blazquez3, F. Belfiore et al.
