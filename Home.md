@@ -1,6 +1,29 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
+# 2023.04
+https://arxiv.org/pdf/2303.17638.pdf
+Investigating physical states of molecular gas in the overlapping region of interacting galaxies NGC 4567/4568 using ALMA
+Hiroyuki KANEKO,1,2,* Shoya TOKITA,3 and Nario KUNO
+We present ALMA observations of a diffuse gas tracer, CO(J = 1–0), and a warmer and denser gas tracer, CO(J = 3–2), in the overlapping region of interacting galaxies NGC4567/4568, which are in the early stage of interaction.  NGC 4567/4568 is in a very early stage of interaction; otherwise, the molecular clouds in the filament would not yet fulfil the conditions necessary to trigger star formation.
+
+https://arxiv.org/pdf/2303.18053.pdf
+The Local Cluster Survey II: Disk-Dominated Cluster Galaxies with Suppressed Star Formation
+Rose A. Finn1 ★, Benedetta Vulcani2 , Gregory Rudnick3, Michael L. Balogh4,5, Vandana Desai6,
+Pascale Jablonka7,8 and Dennis Zaritsky
+We investigate the role of dense environments in suppressing star formation by studying log10(M★/M⊙) > 9.7 star-forming galaxies in nine clusters from the Local Cluster Survey (0.0137 < 𝑧 < 0.0433) and a large comparison field sample drawn from SDSS. 
+After carefully controlling for mass, we find that in all environments, the degree of SFR suppression increases with increasing bulge-to-total (𝐵/𝑇) ratio. In addition, the SFRs of cluster and infall galaxies at a fixed mass are more suppressed than their field counterparts at all values of 𝐵/𝑇. These results suggest a quenching mechanism that is linked to bulge growth that operates in all environments and an additional mechanism that further reduces the SFRs of galaxies in dense environments. 
+
+https://arxiv.org/pdf/2303.16927.pdf
+The correlation between the average density of circumnuclear molecular gas and AGN activity for massive elliptical galaxies
+Yutaka FUJITA1, Takuma IZUMI2, Nozomu KAWAKATU3, Hiroshi NAGAI2,4, Ryo HIRASAWA,1 and Yu IKEDA
+we analyze archival ALMA data of 9 massive elliptical galaxies, focusing on CO line emissions, to explore the circumnuclear gas. We show that the mass (and accretion rate) of the molecular gas within a fixed radius (500 pc) from the AGNs (Mmol ∼ 107–108 M⊙) is correlated with the jet power estimated from X-ray cavities (Pcav ∼ 1042–1045 erg s−1).
+
+* https://arxiv.org/pdf/2303.17484.pdf
+A cosmic stream of atomic carbon gas connected to a massive radio galaxy at redshift 3.8
+Bjorn H. C. Emonts1,*, Matthew D. Lehnert2,3, Ilsang Yoon et al.
+We report a filamentary stream of gas that extends for 100 kiloparsecs and connects to the massive radio galaxy 4C 41.17. The stream is detected using sub-millimeter observations of the [C I] line of atomic carbon, a tracer of neutral atomic or molecular hydrogen gas. The galaxy contains a central gas reservoir that is fueling a vigorous starburst. Our results show that the raw material for star formation can be present in cosmic streams outside galaxies.
+
 # 2023.03
 * https://arxiv.org/pdf/2303.16232.pdf
 Global dynamic scaling relations of Hi-rich ultra-diffuse galaxies
