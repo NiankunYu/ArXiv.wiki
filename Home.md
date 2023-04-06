@@ -7,6 +7,16 @@ Kinematic analysis of the super-extended HI disk of the nearby spiral galaxy M 8
 Cosima Eibensteiner1,⋆⋆, Frank Bigiel1, Adam K. Leroy et al.
 The high-quality data even show the connection with the small companion UGCA 365, which is quite amazing. The results of weak or no relation between SFR (traced by FUV) and high H I velocity dispersion may suggest stellar feedback will not induce high turbulence in H I, thus they suggest radial transport is the dominant driver. However, the results of inflow and outflow are not quite convincing, because it is very sensitive to the model fitting (adopt the same simplified model with that of Di Teodoro & Peek 2021, but derive conflict results in the ring region).
 
+https://arxiv.org/pdf/2304.01260.pdf
+The most luminous, merger-free AGN show only marginal correlation with bar presence
+Izzy L. Garland,1★ Matthew J. Fahey,1 Brooke D. Simmons et al.
+The role of large-scale bars in the fuelling of active galactic nuclei (AGN) is still debated, even as evidence mounts that black hole
+growth in the absence of galaxy mergers cumulatively dominates and may substantially influence disc (i.e., merger-free) galaxy
+evolution. We investigate whether large-scale galactic bars are a good candidate for merger-free AGN fuelling. a sample of luminous, Type-1 AGN with 0.02 < 𝑧 < 0.24. After carefully
+correcting for AGN signal, we find no clear difference in SFR between AGN hosts and a stellar mass-matched sample of galaxies
+lacking an AGN (0.013 < 𝑧 < 0.19). AGN are marginally (∼ 1.7σ)
+more likely to host a bar than inactive galaxies.  While bars could potentially trigger AGN activity, they appear to have no further, unique effect on a galaxy’s stellar mass or SFR.
+
 https://arxiv.org/pdf/2303.17638.pdf
 Investigating physical states of molecular gas in the overlapping region of interacting galaxies NGC 4567/4568 using ALMA
 Hiroyuki KANEKO,1,2,* Shoya TOKITA,3 and Nario KUNO
