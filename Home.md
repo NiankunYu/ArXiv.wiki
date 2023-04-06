@@ -2,6 +2,11 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focus on the interest of myself.
 ★★: quite important and have read carefully
 # 2023.04
+* https://arxiv.org/pdf/2304.02037.pdf 
+Kinematic analysis of the super-extended HI disk of the nearby spiral galaxy M 83⋆
+Cosima Eibensteiner1,⋆⋆, Frank Bigiel1, Adam K. Leroy et al.
+The high-quality data even show the connection with the small companion UGCA 365, which is quite amazing. The results of weak or no relation between SFR (traced by FUV) and high H I velocity dispersion may suggest stellar feedback will not induce high turbulence in H I, thus they suggest radial transport is the dominant driver. However, the results of inflow and outflow are not quite convincing, because it is very sensitive to the model fitting (adopt the same simplified model with that of Di Teodoro & Peek 2021, but derive conflict results in the ring region).
+
 https://arxiv.org/pdf/2303.17638.pdf
 Investigating physical states of molecular gas in the overlapping region of interacting galaxies NGC 4567/4568 using ALMA
 Hiroyuki KANEKO,1,2,* Shoya TOKITA,3 and Nario KUNO
