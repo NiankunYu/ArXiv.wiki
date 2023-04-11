@@ -7,6 +7,26 @@ Kinematic analysis of the super-extended HI disk of the nearby spiral galaxy M 8
 Cosima Eibensteiner1,⋆⋆, Frank Bigiel1, Adam K. Leroy et al.
 The high-quality data even show the connection with the small companion UGCA 365, which is quite amazing. The results of weak or no relation between SFR (traced by FUV) and high H I velocity dispersion may suggest stellar feedback will not induce high turbulence in H I, thus they suggest radial transport is the dominant driver. However, the results of inflow and outflow are not quite convincing, because it is very sensitive to the model fitting (adopt the same simplified model with that of Di Teodoro & Peek 2021, but derive conflict results in the ring region).
 
+https://arxiv.org/pdf/2304.02041.pdf
+The SUPERCOLD-CGM survey:
+I. Probing the extended CO(4–3) Emission of the Circumglactic medium in a sample of 10 Enormous Lyα Nebulae at z ∼ 2.
+Jianrui Li,1 Bjorn H. C. Emonts,2 Zheng Cai et al.
+We present ALMA+ACA observations of CO(4-3) and continuum emission from 10 Enormous Lyα Nebula (ELANe) around ultraluminous type-I QSOs at z ∼ 2. We detect CO(4-3) in 100% of our targets, with 60% showing extended CO on scales of 15−100 kpc. Our results provide insight into roles of both the cold CGM and companions in driving the early evolution of massive galaxies.
+
+https://arxiv.org/pdf/2304.02036.pdf
+THE SPATIAL CLUSTERING OF ROSAT ALL-SKY SURVEY ACTIVE GALACTIC NUCLEI
+V. THE EVOLUTION OF BROAD-LINE AGN CLUSTERING PROPERTIES IN THE LAST 6 GYR.
+Mirko Krumpe1, Takamitsu Miyaji2,1,11, Antonis Georgakakis et al.
+ In this work we measure the cross-correlation function (CCF) between
+RASS/SDSS DR14 AGN with the SDSS CMASS galaxy sample at 0.44 < z < 0.64.  (i) no significant difference between the typical DMH masses of X-ray and optically-selected AGN, (ii) weak positive clustering dependencies
+of Mtyp,AGN with LX and MBH, (iii) no significant dependence of Mtyp,AGN on Eddington ratio, DMH DMH
+and (iv) the same DMH masses host more massive accreting black holes at high redshift than at low redshifts.
+
+https://arxiv.org/pdf/2304.02450.pdf
+A Tale of 3 Dwarfs: No Extreme Cluster Formation in Extreme Star-Forming Galaxies
+Rupali Chandar,1 Miranda Caputo
+Nearly all current simulations predict that outcomes of the star formation process, such as the fraction of stars that form in bound clusters (Γ), depend on the intensity of star formation activity (ΣSFR) in the host galaxy. The three blue compact dwarf (BCD) galaxies ESO185-IG13, ESO338-IG04, and Haro11 have played a central role on the observational side because they have some of the highest known ΣSFR and published values of Γ. We find no evidence that Γ increases with ΣSFR. These results imply that cluster formation efficiency does not vary with star formation intensity in the host galaxy. 
+
 https://arxiv.org/pdf/2304.01260.pdf
 The most luminous, merger-free AGN show only marginal correlation with bar presence
 Izzy L. Garland,1★ Matthew J. Fahey,1 Brooke D. Simmons et al.
