@@ -1,7 +1,43 @@
 Welcome to the ArXiv wiki!
-Post on interesting papers daily, mainly focus on the interest of myself.
+Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.04
+* https://arxiv.org/pdf/2304.04004.pdf
+Cold molecular gas outflow encasing the ionised one in the Seyfert galaxy NGC 3281
+Bruno Dall’Agnol de Oliveira1★, Thaisa Storchi-Bergmann1, Raffaella Morganti2,3, Rogemar A. Riffel4,
+Venkatessh Ramakrishnan
+We present ALMA CO (2-1) observations of the Seyfert 2 galaxy NGC 3281 at ∼ 100 pc spatial resolution. This galaxy was
+previously known to present a bi-conical ionised gas outflow extending to 2 kpc from the nucleus. The analysis of the CO moment
+and channel maps, as well as kinematic modelling reveals two main components in the molecular gas: one rotating in the galaxy
+plane and another outflowing and extending up to ∼ 1.8 – 2.6 kpc from the nucleus, partially encasing the ionised component. The similarity of the CO outflow – encasing the ionised gas one and the X-ray emission – to those seen in other sources, suggests that this may be a common property of galactic outflows.
+
+https://arxiv.org/pdf/2304.04465.pdf
+The ISM scaling relations using inner HI and an application of estimating dust mass
+Fujia Li   ,1, 2 Jing Wang   ,3 Fengwei Xu   ,3, 4 Xu Kong ,1, 2 Xinkai Chen   ,3, 1, 2 Zesen Lin   ,5, 1, 2 and
+  Shun Wang
+We select a disk-like galaxy sample with observations of the Hi, H2 and dust from Herschel Reference Survey (HRS), and derive inner Hi masses within the optical radius. We find that the inner gas-to-dust ratio is almost independent of gas-phase metallicity, and confirm that the inner gas mass (Hi+H2) shows tighter relationship with dust mass and monochromatic 500 μm luminosity than the integral gas mass.
+
+https://arxiv.org/pdf/2304.04732.pdf
+The Physical Drivers and Observational Tracers of CO-to-H2 Conversion Factor Variations in Nearby Barred Galaxy Centers
+Yu-Hsuan Teng   ,1 Karin M. Sandstrom   ,1 Jiayi Sun   ,2, 3 Munan Gong   ,4 Alberto D. Bolatto et al.
+ we obtained ALMA Band 3, 6, and 7 observations toward the inner ∼2 kpc of NGC 3627 and NGC 4321 tracing 12CO, 13CO, and C18O lines on ∼100 pc scales. Our multi-line modeling and Bayesian likelihood analysis of these datasets reveal variations of molecular gas density, temperature, optical depth, and velocity dispersion, which are among the key drivers of αCO.
+
+https://arxiv.org/pdf/2304.04737.pdf
+A Comparison of Outflow Properties in AGN Dwarfs vs. Star Forming Dwarfs
+Archana Aravindan   ,1 Weizhe Liu   ,2 Gabriela Canalizo   ,1 Sylvain Veilleux ,3, 4 Thomas Bohn   ,5 Remington O. Sexton   ,6, 7 David S.N. Rupke   ,8 and Vivian U
+We find that SF dwarfs have outflow components that have comparable widths (W80) to those of outflows in AGN dwarfs, but are much less blue-shifted, indicating that SF dwarfs have significantly slower outflows than their AGN counterparts.
+
+https://arxiv.org/pdf/2304.04683.pdf
+JWST AND ALMA IMAGING OF DUST-OBSCURED, MASSIVE SUBSTRUCTURES IN A TYPICAL z ∼ 3 STAR-FORMING DISK GALAXY
+Wiphu Rujopakarn1,2, Christina C. Williams3,4, Emanuele Daddi5, Malte Schramm6, Fengwu Sun4, Stacey Alberts4, George H. Rieke4, Qing-Hua Tan (谈清华)7, Sandro Tacchella8,9, Mauro Giavalisco10, and John D. Silverman1
+We present an identification of dust-attenuated star-forming galactic-disk substructures in a typical
+star-forming galaxy (SFG), UDF2, at z = 2.696. a central stellar-mass disk + substructure (≃ 2 kpc away from the galactic center; The largest substructure contains ≃ 20% of the total stellar mass and ≃ 5% of the total SFR of the galaxy; may be associated with interaction-induced instabilities.). 
+
+https://arxiv.org/pdf/2304.03875.pdf
+The C-Band All-Sky Survey (C-BASS): New Constraints on the Integrated Radio Spectrum of M 31
+Stuart E.Harper,1★ AdamBarr,1 C.Dickinson,1,2†M.W.Peel,3,4 RokeCepeda-Arroita,1 C.J.Copley,5 R. D. P. Grumitt,6 J. Patrick Leahy,1 J. L. Jonas,7,8 Michael E. Jones,6 J. Leech,6 T. J. Pearson,2 A. C. S. Readhead,2 Angela C. Taylor6
+Using new observations of M 31 at 4.76 GHz by the C-Band All-Sky Survey(C-BASS),and all available radio data at 1 deg resolution, we produce the integrated spectrum and put new constraints on the synchrotron spectral index and anomalous microwave emission (AME) from M 31.
+
 * https://arxiv.org/pdf/2304.02037.pdf 
 Kinematic analysis of the super-extended HI disk of the nearby spiral galaxy M 83⋆
 Cosima Eibensteiner1,⋆⋆, Frank Bigiel1, Adam K. Leroy et al.
