@@ -2,6 +2,68 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.04
+https://arxiv.org/pdf/2304.04786.pdf
+The impact of environmental effects on AGN: a decline in the incidence of ionized outflows
+B. Rodríguez Del Pino1, S. Arribas1, A. L. Chies-Santos2, I. Lamperti1, M. Perna1, J. M. Vílchez
+We select a sample of ∼ 3300 optical AGN from the Sloan Digital Sky Survey Data Release 13 that we match with the group catalogue from Lim et al. 2017 to identify galaxies in isolation and residing in groups. We further probe their environment through the projected distance to the central galaxy of the group/cluster and the projected surface density to the 5th neighbour (δ5). outflow in [Oiii] λ5007 emission line.  AGN in dense environments accrete less gas than those in the field potentially due to the removal of the gas reservoirs via stripping or starvation, leading to a negative connection between environment and AGN activity. 
+
+https://arxiv.org/pdf/2304.05893.pdf
+The diffuse radio emission in the high-redshift cluster
+PSZ2 G091.83+26.11: total intensity and polarisation analysis with Very Large Array 1-4 GHz observations
+G. Di Gennaro1⋆, M. Brüggen1, R.J. van Weeren2, A. Simionescu2, 3, 4, G. Brunetti et al.
+we present the peculiar case of PSZ2 G091.83+26.11 at z = 0.822. This cluster hosts a Mpc-scale radio halo and
+an elongated radio source, whose morphology resembles that of a radio relic. However, the location of this diffuse radio source with
+the respect to the intracluster medium (ICM) distribution and to the cluster centre is not consistent with a simple merger scenario.
+
+https://arxiv.org/pdf/2304.06090.pdf
+Morphological asymmetries of quasar host galaxies with Subaru Hyper Suprime-Cam
+Shenli Tang,1,2,3,4★ John D. Silverman,2,3,5 Hassen M. Yesuf,2,6 Xuheng Ding,2 Junyao Li et al.
+measuring the asymmetries of 2424 SDSS quasar hosts at 0.2 < 𝑧 < 0.8 using broad-band (𝑔𝑟𝑖𝑧𝑦) images from the Hyper Suprime-Cam Subaru Strategic Program. Control galaxies (without quasars) are selected by matching the redshifts and stellar masses of the quasar hosts. A two-step pipeline is run to decompose the PSF and Sérsic components, and then measure asymmetry indices (𝐴CAS, 𝐴outer, and 𝐴shape) of each quasar host and control galaxy. the influence of mergers on AGN activity.
+
+* https://arxiv.org/pdf/2304.06117.pdf
+WISDOM project - XIV. SMBH mass in the early-type galaxies NGC 0612, NGC 1574, and NGC 4261 from CO dynamical modelling
+Ilaria Ruffa,1⋆ Timothy A. Davis,1 Michele Cappellari,2 Martin Bureau,2 Jacob S. Elford et al.
+We present a CO dynamical estimate of the mass of the super-massive black hole (SMBH) in three nearby early-type galaxies:
+NGC 0612, NGC 1574 and NGC 4261. We detect disc-like CO
+distributions on scales from ≲ 200 pc (NGC 1574 and NGC 4261) to ≈ 10 kpc (NGC 0612). In NGC 0612 and NGC 1574 the
+bulk of the gas is regularly rotating. The data also provide evidence for the presence of a massive dark object at the centre of
+NGC 1574, allowing us to obtain the first measure of its mass, 𝑀 = (1.0 ± 0.2) × 108 M (1𝜎 uncertainty). 
+
+https://arxiv.org/pdf/2304.06659.pdf
+The role of previous generations of stars in triggering star formation and driving gas dynamics
+Nicholas P. Herrington,1★ Clare L. Dobbs,1 Thomas J. R. Bending
+Early time supernova from the initial population are im- portant in triggering new star formation and driving gas motions on larger scales above 100 pc, whilst the ionising feedback contribution from the initial population has less impact, since many members of the initial population have cleared out gas around them in the prior model.
+
+https://arxiv.org/pdf/2304.06356.pdf
+Direct observations of the atomic-molecular phase transition in the Milky Way’s nuclear wind
+Karlie A. Noon ,1★ Mark R. Krumholz ,1,2 Enrico M. Di Teodoro ,3 Naomi M. McClure-Griffiths ,1
+Felix J. Lockman 4 and Lucia Armillotta
+ This paper presents new high-resolution MeerKAT observations of three atomic gas clouds and studies the relationship between the atomic and molecular phases at ∼ 1 pc scales. For the cloud closest to the Galactic Centre, there is little correlation between the 𝑁HI and the probability that it will harbour detectable CO emissions. In contrast, for the intermediate cloud, detectable CO is heavily biased toward the highest values of 𝑁HI. 
+
+* https://arxiv.org/pdf/2304.07244.pdf
+UVIT view of NGC 5291: Ongoing star formation in tidal dwarf galaxies at ∼ 0.35 kpc resolution
+Rakhi R 1★, Geethika Santhosh 1, Prajwel Joseph 2,3, Koshy George et al.
+NGC 5291, an early-type galaxy surrounded by a giant HI ring, is believed to be formed from collision with another galaxy. Several star forming complexes and tidal dwarf galaxies are distributed along the collisional ring which are sites of star formation in environments where extreme dynamical effects are involved. we use high spatial resolution FUV and NUV imaging observations from the Ultraviolet Imaging Telescope onboard AstroSat. A total of 57 star-forming knots are identified to be part of this interacting system out of which 12 are new detections (star forming complexes that lie inside the HI contour) compared to the previous measurements from lower resolution UV imaging
+
+* https://arxiv.org/pdf/2304.06272.pdf
+H i 21 cm Extended Structures to the North-East, and South-West of NGC 5595: VLA Observations of the Disk Galaxy Pair NGC 5595 and NGC 5597
+J. Antonio Garcia-Barreto1 and Emmanuel Momjian2
+We report VLA B-configuration observations of the Hi 21 cm line on the close disk galaxy pair
+′′ ′′
+NGC 5595 and NGC 5597. At the angular resolution of the observations, ∼ 7. 1 × 4. 2, while most of the Hi 21 cm in NGC 5595 and in NGC 5597 has the same extent as the optical disk, we have detected for the first time extended structures (streamers) to the north-east (NE), and south-west (SW) of NGC 5595 with no counterparts in blue, red optical (continuum), 20 cm radio continuum, or Hα spectral-line emission.
+
+* https://arxiv.org/pdf/2304.05813.pdf
+Finding AGN remnant candidates based on radio morphology with machine learning
+Rafaël I.J. Mostert⋆1, 2, Raffaella Morganti2, 3, Marisa Brienza4, 5, 6, Kenneth J. Duncan et al.
+For a dataset of 4, 107 radio sources, with angular sizes larger than 60 arcsec, from the LOw Frequency ARray (LOFAR) Two-Metre Sky Survey second data release (LoTSS-DR2), we started with 151 radio sources that were visually classified as ‘AGN remnant candidate’. 
+We estimate that 31 ± 5% of sources with positive predictions from our classifier will be labelled ‘AGN remnant candidates’ upon visual inspection, while we estimate the upper bound of the 95% confidence interval for ‘AGN remnant candidates’ in the negative predictions at 8%.
+
+* https://arxiv.org/pdf/2304.05842.pdf
+In pursuit of giants:
+II. Evolution of dusty quiescent galaxies over the last six billion years from the hCOSMOS survey
+D. Donevski1, 2, 3, I. Damjanov4, 5, A. Nanni1, A. Man6, M. Giulietti2, 7, M. Romano et al.
+We analyse how the crucial markers of a galaxy dust life-cycle, such as specific dust mass (Mdust/M⋆), evolve with different physical parameters, i.e., gas-phase metallicity (Zgas), time since quenching (tquench), stellar mass (M⋆) and stellar population age. Quiescent spirals exhibit strong evolutionary trends of specific dust mass with M⋆, stellar age and galaxy size, in contrast to little to no evolution in ellipticals. 
+
 * https://arxiv.org/pdf/2304.04004.pdf
 Cold molecular gas outflow encasing the ionised one in the Seyfert galaxy NGC 3281
 Bruno Dall’Agnol de Oliveira1★, Thaisa Storchi-Bergmann1, Raffaella Morganti2,3, Rogemar A. Riffel4,
