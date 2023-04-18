@@ -29,6 +29,12 @@ distributions on scales from ≲ 200 pc (NGC 1574 and NGC 4261) to ≈ 10 kpc (N
 bulk of the gas is regularly rotating. The data also provide evidence for the presence of a massive dark object at the centre of
 NGC 1574, allowing us to obtain the first measure of its mass, 𝑀 = (1.0 ± 0.2) × 108 M (1𝜎 uncertainty). 
 
+* https://arxiv.org/pdf/2304.07244.pdf
+UVIT view of NGC 5291: Ongoing star formation in tidal dwarf galaxies at ∼ 0.35 kpc resolution
+Rakhi R 1★, Geethika Santhosh 1, Prajwel Joseph 2,3, Koshy George 4, Smitha Subramanian 2,
+Indulekha Kavila 5, J. Postma et al.
+NGC 5291, an early-type galaxy surrounded by a giant HI ring, is believed to be formed from collision with another galaxy. Several star forming complexes and tidal dwarf galaxies are distributed along the collisional ring which are sites of star formation in environments where extreme dynamical effects are involved. we use high spatial resolution FUV and NUV imaging observations from the Ultraviolet Imaging Telescope onboard AstroSat. A total of 57 star-forming knots are identified to be part of this interacting system out of which 12 are new detections (star forming complexes that lie inside the HI contour) compared to the previous measurements from lower resolution UV imaging. 
+
 https://arxiv.org/pdf/2304.06659.pdf
 The role of previous generations of stars in triggering star formation and driving gas dynamics
 Nicholas P. Herrington,1★ Clare L. Dobbs,1 Thomas J. R. Bending
