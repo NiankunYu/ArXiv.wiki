@@ -2,6 +2,21 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.04
+* https://arxiv.org/pdf/2304.08552.pdf
+Catching Tidal Dwarf Galaxies at a Later Evolutionary Stage with ALFALFA
+Laurin M. Gray,1 Katherine L. Rhode,1 Lukas Leisman et al.
+We present deep optical imaging and photometry of four objects classified as “Almost-Dark” galaxies in the ALFALFA survey because of their gas-rich nature and extremely faint or missing optical emission in existing catalogs. They have HI masses of 107-109 M⊙ and distances of ∼9-100 Mpc. Blind HI surveys like ALFALFA enable the detection of gas-rich, optically faint TDGs that can be overlooked in other surveys, thereby providing a more complete census of the low-mass galaxy population and an opportunity to study TDGs at a more advanced stage of their life cycle.
+
+https://arxiv.org/pdf/2304.08521.pdf
+An Updated Dust-to-Star Geometry: Dust Attenuation Does Not Depend on Inclination in 1.3 ≤ z ≤ 2.6 Star-Forming Galaxies from MOSDEF
+  Brian Lorenz ,1 Mariska Kriek   ,2 Alice E. Shapley et al.
+We investigate dust attenuation and its dependence on viewing angle for 308 star-forming galaxies at 1.3 ≤ z ≤ 2.6 from the MOSFIRE Deep Evolution Field (MOSDEF) survey. First, we find that none of the dust properties (Balmer decrement, AV, β) vary with axis ratio. Second, both stellar and nebular attenuation increase with increasing galaxy mass, showing little residual dependence on SFR or metallicity. Third, nebular emission is more attenuated than stellar emission, and this difference grows even larger at higher galaxy masses and SFRs.
+
+https://arxiv.org/pdf/2304.08613.pdf
+The Panchromatic Hubble Andromeda Treasury XX: The Disk of M31 is Thick
+Julianne J. Dalcanton   ,1, 2 Eric F. Bell ,3 Yumi Choi et al. 
+M31’s RGB stars must therefore have hz = 770 ± 80 pc, which is far thicker than the Milky Way’s thin disk, but comparable to its thick disk. The lack of a significant thin disk in M31 is unexpected, but consistent with its interaction history and high disk velocity dispersion
+
 https://arxiv.org/pdf/2304.09199.pdf
 Jellyfish galaxies with the IllustrisTNG simulations – No enhanced population-wide star formation according to TNG50
 Junia Göller1,2★, Gandhali Joshi2,3, Eric Rohr2, Elad Zinger2,4, and Annalisa Pillepich
