@@ -2,6 +2,16 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.04
+https://arxiv.org/pdf/2304.08284.pdf
+Discovery of Five Green Pea Galaxies with Double-peaked Narrow [O iii] Lines
+Ruqiu Lin,1,2 Zhen-Ya Zheng,1★Jun-Xian Wang,3 Fang-Ting Yuan et al.
+Here we present our discovery of five GPs with double-peaked narrow [O iii] emission lines, referred to as DPGPs, selected from the LAMOST and SDSS spectroscopic surveys. By analyzing the spectra and the spectral energy distributions (SEDs), we find that they have larger metallicities and stellar masses compared with other GPs. The H𝛼 line width, emission-line diagnostic, mid-infrared color, radio emission, and SED fitting provide evidence of the AGN activities in these DPGPs. They have the same spectral properties of Type 2 quasars. Furthermore, we discuss the possible nature of the double-peaked narrow emission-line profiles of these DPGPs and find that they are more likely to be dual AGN.
+
+https://arxiv.org/pdf/2304.08436.pdf
+Saying Hallo to M94’s Stellar Halo: Investigating the Accretion History of the Largest Pseudobulge Host in the Local Universe
+Katya Gozman   ,1 Eric F. Bell   ,1 Adam Smercina   ,2 Paul Price et al.
+It is not yet settled how the combination of secular processes and merging gives rise to the bulges and pseudobulges of galaxies. The nearby (D ∼4.2 Mpc) disk galaxy M94 (NGC 4736) has the largest pseudobulge in the local universe, and offers a unique opportunity for investigating the role of merging in the formation of its pseudobulge. This indicates that M94’s most-massive past merger was with a galaxy similar to, or less massive than, the Small Magellanic Cloud. Few nearby galaxies have had such a low-mass dominant merger; therefore we suggest that M94’s pseudobulge was not significantly impacted by merging.
+
 * https://arxiv.org/pdf/2304.08552.pdf
 Catching Tidal Dwarf Galaxies at a Later Evolutionary Stage with ALFALFA
 Laurin M. Gray,1 Katherine L. Rhode,1 Lukas Leisman et al.
