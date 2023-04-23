@@ -2,6 +2,40 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.04
+https://arxiv.org/pdf/2304.09199.pdf
+Jellyfish galaxies with the IllustrisTNG simulations – No enhanced population-wide star formation according to TNG50
+Junia Göller1,2★, Gandhali Joshi2,3, Eric Rohr2, Elad Zinger2,4, and Annalisa Pillepich
+
+https://arxiv.org/pdf/2304.09196.pdf
+Jellyfish galaxies with the IllustrisTNG simulations – When, where, and for how long does ram pressure stripping of cold gas occur?
+Eric Rohr1★   , Annalisa Pillepich1   , Dylan Nelson2   , Elad Zinger3,1, Gandhali Joshi4, and Mohommadreza Ayromlou2
+
+https://arxiv.org/pdf/2304.09202.pdf
+Jellyfish galaxies with the IllustrisTNG simulations – Citizen-science results towards large distances, low-mass hosts, and high redshifts
+Elad Zinger1,2★   , Gandhali Joshi2,3, Annalisa Pillepich2   , Eric Rohr2   , and Dylan Nelson
+
+https://arxiv.org/pdf/2304.09284.pdf
+The [OIII] profiles of far-infrared active and non-active optically-selected green valley galaxies
+ANTOINE MAHORO,1,2 PETRI VA ̈ISA ̈NEN,1,3 MIRJANA POVIC ́ et al.
+We present a study of the [OIII]λ 5007 A ̊ line profile in a sub-sample of 8 active galactic nuclei (AGN) and 6 non-AGN in the optically-selected green valley at z < 0.5 using long-slit spectroscopic observations with the 11 m Southern African Large Telescope. We also find that the AGN show blue wings with a median velocity width of approximately 600 km s−1 , and a velocity offset from the core component in the range -90 to -350 km s−1 , in contrast to the non-AGN galaxies, where we do not detect blue wings in any of their [OIII]λ 5007 A ̊ line profiles. 
+
+* https://arxiv.org/pdf/2304.09795.pdf
+FAST–ASKAP Synergy: Quantifying Coexistent Tidal and Ram-Pressure Strippings in the NGC 4636 Group
+XUCHEN LIN (林旭辰)   ,1 JING WANG (王菁)   ,2 VIRGINIA KILBORN ,3, 4 ERIC W. PENG et al.
+Combining new H I data from a synergetic survey of ASKAP WALLABY and FAST with the ALFALFA data, we study the effect of ram-pressure and tidal interactions in the NGC 4636 group. We develop two parameters to quantify and disentangle these two effects on gas stripping in H I-bearing galaxies: the strength of external forces at the optical-disk edge, and the outside-in extents of H I-disk stripping. We find that gas stripping is widespread in this group, affecting 80% of H I-detected non-merging galaxies, and that 34% are experiencing both types of stripping. 
+
+* https://arxiv.org/pdf/2304.09425.pdf
+Investigation of Stellar Kinematics and Ionized gas Outflows in Local [U]LIRGs
+Ashraf Ayubinia, Yongquan Xue, Huynh Anh Nguyen Le, Fan Zou, Shu Wang, et al.
+We explore properties of stellar kinematics and ionized gas in a sample of 1106 local [U]LIRGs from the AKARI telescope. We find that the incidence of ionized gas outflows in AGN [U]LIRGs (∼ 72%) is much higher than that in weak/non-AGN ones (∼ 39%). The AGN ULIRGs have extreme outflow velocities (up to ∼ 2300 km s−1) and high mass outflow rates (up to ∼ 60 M⊙ yr−1). Our results suggest that starbursts are insufficient to produce such powerful outflows.
+
+* https://arxiv.org/pdf/2304.10471.pdf
+WISDOM Project – XIV. Giant Molecular Clouds in the Central Region of the Barred Spiral Galaxy NGC 5806
+Woorak Choi,1★ Lijie Liu,2,3 Martin Bureau,4,5† Michele Cappellari et al.
+NGC 5806 has a highly structured molecular gas distribution with a clear nucleus, a nuclear ring
+and offset dust lanes. We identify 170 spatially- and spectrally-resolved giant molecular clouds
+(GMCs). bar-driven gas shocks and inflows along the offset dust lanes, and we infer an inflow velocity of ≈ 120 km s−1 and a total molecular gas mass inflow rate of ≈ 5 M⊙ yr−1 into the nuclear ring. The observed internal velocity gradients of the clouds are consistent with internal turbulence.
+
 https://arxiv.org/pdf/2304.09894.pdf
 A SPectroscopic survey of biased halos In the Reionization Era (ASPIRE): JWST Reveals a Filamentary Structure around a z = 6.61 Quasar
 Feige Wang,1 Jinyi Yang,1 , ∗ Joseph F. Hennawi,2, 3 Xiaohui Fan et al.
@@ -11,13 +45,6 @@ https://arxiv.org/pdf/2304.10419.pdf
 Fading AGN in Post-Starburst Galaxies
 K. Decker French,1 Nicholas Earl,1 Annemarie B. Novack et al.
 We present evidence from the Mapping Nearby Galaxies at APO (MaNGA) survey for fading AGN activity in 6/93 post-starburst galaxies. These six galaxies show extended emission line regions (EELRs) consistent with ionization from past AGN activity, analogous to “Hanny’s voorwerp”. The timescale for the galaxy to cycle between peaks in AGN luminosity is tEELR ∼ 1.1 − 2.3 × 105 yr. Given the rate at which we observe current AGN activity during this phase, we estimate that the AGN spends only 5.3% of this time (or tON = 0.6 − 1.3 × 104 yr) in its luminous phase, with the rest of the time spent “off” or in a low-luminosity phase.
-
-* https://arxiv.org/pdf/2304.10471.pdf
-WISDOM Project – XIV. Giant Molecular Clouds in the Central Region of the Barred Spiral Galaxy NGC 5806
-Woorak Choi,1★ Lijie Liu,2,3 Martin Bureau,4,5† Michele Cappellari et al.
-NGC 5806 has a highly structured molecular gas distribution with a clear nucleus, a nuclear ring
-and offset dust lanes. We identify 170 spatially- and spectrally-resolved giant molecular clouds
-(GMCs). bar-driven gas shocks and inflows along the offset dust lanes, and we infer an inflow velocity of ≈ 120 km s−1 and a total molecular gas mass inflow rate of ≈ 5 M⊙ yr−1 into the nuclear ring. The observed internal velocity gradients of the clouds are consistent with internal turbulence.
 
 https://arxiv.org/pdf/2304.09901.pdf
 The Chemodynamics of the Stellar Populations in M31 from APOGEE Integrated Light Spectroscopy
