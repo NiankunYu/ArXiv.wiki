@@ -2,6 +2,29 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.04
+https://arxiv.org/pdf/2304.09894.pdf
+A SPectroscopic survey of biased halos In the Reionization Era (ASPIRE): JWST Reveals a Filamentary Structure around a z = 6.61 Quasar
+Feige Wang,1 Jinyi Yang,1 , ∗ Joseph F. Hennawi,2, 3 Xiaohui Fan et al.
+ASPIRE will deliver the largest (∼ 280 arcmin2) galaxy redshift survey at 3–4 μm among JWST Cycle-1 programs and provide extensive legacy values for studying the formation of the earliest supermassive black holes (SMBHs), the assembly of galaxies, early metal enrichment, and cosmic reionization. In this first ASPIRE paper, we report the discovery of a filamentary structure traced by the luminous quasar J0305–3150 and ten [O III] emitters at z = 6.6. This structure has a 3D galaxy overdensity of δgal = 12.6 over 637 cMpc3, one of the most overdense structures known in the early universe, and could eventually evolve into a massive galaxy cluster.
+
+https://arxiv.org/pdf/2304.10419.pdf
+Fading AGN in Post-Starburst Galaxies
+K. Decker French,1 Nicholas Earl,1 Annemarie B. Novack et al.
+We present evidence from the Mapping Nearby Galaxies at APO (MaNGA) survey for fading AGN activity in 6/93 post-starburst galaxies. These six galaxies show extended emission line regions (EELRs) consistent with ionization from past AGN activity, analogous to “Hanny’s voorwerp”. The timescale for the galaxy to cycle between peaks in AGN luminosity is tEELR ∼ 1.1 − 2.3 × 105 yr. Given the rate at which we observe current AGN activity during this phase, we estimate that the AGN spends only 5.3% of this time (or tON = 0.6 − 1.3 × 104 yr) in its luminous phase, with the rest of the time spent “off” or in a low-luminosity phase.
+
+* https://arxiv.org/pdf/2304.10471.pdf
+WISDOM Project – XIV. Giant Molecular Clouds in the Central Region of the Barred Spiral Galaxy NGC 5806
+Woorak Choi,1★ Lijie Liu,2,3 Martin Bureau,4,5† Michele Cappellari et al.
+NGC 5806 has a highly structured molecular gas distribution with a clear nucleus, a nuclear ring
+and offset dust lanes. We identify 170 spatially- and spectrally-resolved giant molecular clouds
+(GMCs). bar-driven gas shocks and inflows along the offset dust lanes, and we infer an inflow velocity of ≈ 120 km s−1 and a total molecular gas mass inflow rate of ≈ 5 M⊙ yr−1 into the nuclear ring. The observed internal velocity gradients of the clouds are consistent with internal turbulence.
+
+https://arxiv.org/pdf/2304.09901.pdf
+The Chemodynamics of the Stellar Populations in M31 from APOGEE Integrated Light Spectroscopy
+Benjamin J. Gibson   ,1 Gail Zasowski ,1 Anil Seth  et al.
+We present analysis of nearly 1,000 near-infrared, integrated light spectra from APOGEE in the
+inner ∼7 kpc of M31. The chemodynamics of stellar populations encodes information about a galaxy’s chemical enrichment, star formation history, and merger history, allowing us to discuss new constraints on M31’s formation.
+
 https://arxiv.org/pdf/2304.04786.pdf
 The impact of environmental effects on AGN: a decline in the incidence of ionized outflows
 B. Rodríguez Del Pino1, S. Arribas1, A. L. Chies-Santos2, I. Lamperti1, M. Perna1, J. M. Vílchez
