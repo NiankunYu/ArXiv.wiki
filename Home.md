@@ -1,7 +1,44 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
+# 2023.05
+
 # 2023.04
+https://arxiv.org/pdf/2304.12421.pdf
+ALMACAL X: Constraints on molecular gas in the low-redshift circumgalactic medium
+Anne Klitsch,1★ Timothy A. Davis,2† Aleksandra Hamanowicz,3 Freeke van de Voort,2 Céline Péroux,4
+and Martin A. Zwaan4
+We present the first constraints on the molecular gas covering fraction in the CGM of low-redshift galaxies, using measurements of CO column densities along sightlines towards mm-bright background quasars with intervening galaxies.  ISM-like molecular clouds of ∼30 pc in radius with column densities of N(CO) >∼ 1016 cm−2 have volume filling factors of less than 0.2 per cent. Large-scale smooth gas reservoirs are ruled out much more stringently.
+
+https://arxiv.org/pdf/2304.11895.pdf
+The Performance of FAST with Ultra-Wide Bandwidth Receiver at 500-3300 MHz
+Chuan-Peng Zhang1,2, Peng Jiang1,2, Ming Zhu et al.
+ The sensitivity and stability of the UWB receiver are confirmed to satisfy expectation by spectral observations, e.g., H I and OH. The FAST UWB receiver already has a good performance for taking sensitive observations in various scientific goals.
+
+https://arxiv.org/pdf/2304.11711.pdf
+MaNGA DynPop – I. Quality-assessed stellar dynamical modelling from integral-field spectroscopy of 10K nearby galaxies: a catalogue of masses, mass-to-light ratios, density profiles and dark matter
+Kai Zhu 1,2,3★, Shengdong Lu 4†, Michele Cappellari et al.
+Here we present a catalogue of dynamically-determined quantities for over 10000 nearby galaxies based on integral-field stellar kinematics from the MaNGA survey. The dynamical properties are extracted using the axisymmetric Jeans Anisotropic Modelling (JAM) method, which was previously shown to be the most accurate for this kind of study. 
+
+https://arxiv.org/pdf/2304.11712.pdf
+MaNGA DynPop – II. Global stellar population, gradients, and star-formation histories from integral-field spectroscopy of 10K galaxies: link with galaxy rotation, shape and total-density gradients
+Shengdong Lu 1★, Kai Zhu 2,3,4†, Michele Cappellari 5, Ran Li2,3,4, Shude Mao 1,2, Dandan Xu
+We analyze the global stellar population, radial gradients and non-parametric star formation history of ∼ 10K galaxies from the MaNGA Survey final data release 17 (DR17), based on stellar population synthesis and full-spectrum fitting, and relate them with dynamical properties of galaxies. We confirm that stellar population correlates with stellar velocity dispersion 𝜎e better than with stellar mass 𝑀∗, but also find that younger galaxies are more metal-poor at fixed 𝜎e.
+
+https://arxiv.org/pdf/2304.11714.pdf
+MaNGA DynPop – III. Accurate stellar dynamics vs. stellar population relations in 6000 early-type and spiral galaxies: fundamental plane, mass-to-light ratios, total density slopes, and dark matter fractions
+Kai Zhu 1,2,3★, Shengdong Lu et al.
+
+https://arxiv.org/pdf/2304.11581.pdf
+Anatomy of galactic star formation history: Roles of different modes of gas accretion, feedback, and recycling
+Masafumi Noguchi
+ This scheme reproduces the high-mass slope in the SFR vs. stellar mass relation decreasing toward recent epochs whereas other two schemes show opposite trend which contradicts observation. Success in the fiducial scheme originates in the existence of high-mass cold-mode accretion which retards transition to the slow hot-mode accretion thereby inducing a larger drop in SFR. Aided by gas recycling, which creates monotonically increasing SFR in low-mass halos, this scheme can reproduce the downsizing galaxy formation.
+
+https://arxiv.org/pdf/2304.12061.pdf
+Nuclear activity in 𝑧 < 0.3 QSO 2’s mainly triggered by galaxy mergers 
+Bruna L. C. Araujo1★, Thaisa Storchi-Bergmann2, Sandro B. Rembold et al.
+Our results favour a scenario in which nuclear activity in QSO 2’s is triggered by close galaxy interactions – when the distance between the host and companion is of the order of the galaxy radius, implying that they are already in the process of merger.
+
 https://arxiv.org/pdf/2304.08284.pdf
 Discovery of Five Green Pea Galaxies with Double-peaked Narrow [O iii] Lines
 Ruqiu Lin,1,2 Zhen-Ya Zheng,1★Jun-Xian Wang,3 Fang-Ting Yuan et al.
