@@ -2,8 +2,55 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.05
+https://arxiv.org/pdf/2305.02910.pdf
+Dynamical hotness, star formation quenching and growth of supermassive black holes
+Hui Hong, Huiyuan Wang, H. J. Mo, Ziwen Zhang, Guangwen Chen et al.
+
+https://arxiv.org/pdf/2305.02676.pdf
+A complete catalogue of broad-line AGNs and double-peaked emission lines from MaNGA integral-field spectroscopy of 10K galaxies: stellar population of AGNs, supermassive black holes, and dual AGNs
+Youquan Fu,1★ Michele Cappellari,2 Shude Mao et al.
+We analyse the integral-field spectroscopy data for the ≈ 10, 000 galaxies in final data release of the MaNGA survey. We identify 188 galaxies for which the emission lines cannot be described by single Gaussian components. These galaxies can be classified into (1) 38 galaxies with broad H𝛼 and [OIII] 𝜆5007 lines, (2) 101 galaxies with broad H𝛼 lines but no broad [OIII] 𝜆5007 lines, and (3) 49 galaxies with double-peaked narrow emission lines. Most of the broad line galaxies are classified as Active Galactic Nuclei (AGN) from their line ratios.
+
+* https://arxiv.org/pdf/2305.02007.pdf
+Detections of 21-cm absorption with a blind FAST survey at z ⩽ 0.09
+Wenkai Hu, Yougang Wang, Yichao Li, et al.
+Three known Hi absorbers (UGC 00613, 3C 293 and 4C +27.14) and two new Hi absorbers (towards the direction of NVSS J231240-052547 and NVSS J053118+315412) are detected blindly.  Our results demonstrate the power of FAST in blindly searching Hi absorbers.
+
+* https://arxiv.org/pdf/2305.01389.pdf
+Atomic hydrogen scaling relations at z≈0.35
+Apurba Bera, Nissim Kanekar, Jayaram N. Chengalur, Jasjeet S. Bagla
+Using data from a deep Giant Metrewave Radio Telescope Hi 21 cm survey of the Extended Groth Strip, and the technique of spectral line stacking, we determine the scaling relation between the Hi mass and the stellar mass for star-forming galaxies at z ≈ 0.35. We find that massive star-forming galaxies at z ≈ 0.35, with stellar mass M∗ 􏰀 109.5 M⊙, are Hi-poor compared to local star-forming galaxies of a similar stellar mass. However, their characteristic Hi depletion time is lower by a factor of ≈ 5 than that of their local analogues, indicating a higher star- formation efficiency at intermediate redshifts (similar to that at z ≈ 1).  they must have acquired a significant amount of neutral gas through accretion from the circumgalactic medium over the past four Gyr, to avoid quenching of their star-formation activity.
+
+* https://arxiv.org/pdf/2305.01075.pdf
+The AGN fuelling/feedback cycle in nearby radio galaxies – V. The cold atomic gas of NGC 3100 and its group
+F. M. Maccagni1, 2, I. Ruffa3, 4, A. Loni2, 5, I. Prandoni et al.
+We present ATCA 21-cm observations of the nearby low-excitation radio galaxy (LERG) NGC 3100. This is the brightest galaxy of a loose group and hosts a young (∼ 2 Myr) radio source. The ATCA observations reveal for the first time the presence of neutral hydrogen (H i) gas in absorption in the centre of this radio galaxy, and in emission in two low-mass galaxies of the group and in a diffuse dark cloud in the proximity of NGC 3100. We suggest that the interactions occurring within the group are causing turbulent cold gas clouds in the intra-group medium to be slowly accreted towards the centre of NGC 3100. This caused the recent formation of the cold circum-nuclear disk which is likely sustaining the young nuclear activity.
+
+https://arxiv.org/pdf/2304.14692.pdf
+MeerKAT view of the Dancing Ghosts — Peculiar Galaxy Pair PKS 2130–538 in Abell 3785
+Velibor Velović1★, William D. Cotton et al.
+ The complex of bending and possibly interacting jets and lobes originate from two Active Galactic Nuclei hosts in the Abell 3785 galaxy cluster, one of which is the brightest cluster galaxy. While it could originate from the Abell 3785 radio halo, we investigate the possibility that it is a radio relic or emission associated with the two PKS 2130-538 hosts. We find no evidence of interaction between the two PKS 2130-538 hosts. 
 
 # 2023.04
+* https://arxiv.org/pdf/2304.13964.pdf
+FAST discovery of long tidal tails in NGC 4490/85
+Yao Liu, 1,3,4★ Ming Zhu,1,2,3,4† Haiyang Yu et al.
+We report the discovery of a 100 kpc HI tail in the merging galaxy pair NGC 4490/85 detected by FAST. We also found a collimated gas component pointing at a nearby dwarf galaxy KK 149, suggesting that this galaxy might also be interacting with the NGC 4490 pair. We discuss the possible origin of the long tidal tails and the extended gas envelope in this merging system based on the new data from FAST.
+
+* https://arxiv.org/pdf/2304.13252.pdf
+A ring-like accretion structure in M87 connecting its black hole and jet
+Ru-Sen Lu1,2,3,*, Keiichi Asada4,*, Thomas P. Krichbaum et al.
+Here we report images of M87 obtained in 2018, at a wavelength of 3.5 mm, showing that the compact radio core is spatially resolved. The images show that the edge–brightened jet connects to the accretion flow of the black hole. Close to the black hole, the emission profile of the jet-launching region is wider than the expected profile of a black -hole-driven jet, suggesting the possible presence of a wind associated with the accretion flow.
+
+* https://arxiv.org/pdf/2304.13066.pdf
+Ram-pressure stripped radio tail and two ULXs in the spiral galaxy HCG 97b
+Dan Hu,1★ Michal Zajaček,1 Norbert Werner et al.
+Given the observed morphology in optical, CO, and radio continuum, we propose that the galaxy is undergoing ram-pressure stripping and the relativistic plasma accelerated in star-forming regions is transported from the galactic disc by galaxy-intragroup medium interaction. Finally, we also demonstrate that the formation of the radio tail could, in principle, be the result of putative IMBH-induced activity, which could facilitate the stripping or inject the radio plasma via jets.
+
+https://arxiv.org/pdf/2304.13051.pdf
+MIGHTEE-Hi: The first MeerKAT Hi mass function from an untargeted interferometric survey
+Anastasia A. Ponomareva1⋆, Matt J. Jarvis et al.
+
 https://arxiv.org/pdf/2304.12421.pdf
 ALMACAL X: Constraints on molecular gas in the low-redshift circumgalactic medium
 Anne Klitsch,1★ Timothy A. Davis,2† Aleksandra Hamanowicz,3 Freeke van de Voort,2 Céline Péroux,4
