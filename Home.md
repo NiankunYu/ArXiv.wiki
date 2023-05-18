@@ -2,6 +2,26 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.05
+https://arxiv.org/pdf/2305.06366.pdf
+A radio-jet driven outflow in the Seyfert 2 galaxy NGC 2110?
+L. Peralta de Arriba1, A. Alonso-Herrero1, S. García-Burillo et al.
+We present a spatially-resolved study of the ionised gas in the central 2 kpc of the Seyfert 2 galaxy NGC 2110 and investigate the role of its moderate luminosity radio jet (kinetic radio power of Pjet = 2.3 × 1043 erg s−1 ). t part of observed ionised outflow in NGC 2110 might be driven by the radio jet. However, the radio jet was bent at radial distances of ∼ 200 pc (in projection) from the AGN, and beyond there, most of the gas in the galaxy disc is rotating.
+
+* https://arxiv.org/pdf/2305.06405.pdf
+FAST drift scan survey for Hi intensity mapping: I. preliminary data analysis
+Yichao Li ,1 Yougang Wang   ,2, 3, 4 Furen Deng et al.
+This work presents the initial results of the drift-scan observation for the neutral hydrogen (Hi) intensity mapping survey with the FAST. The difference in the flux measurement of 81 isolated NVSS sources is about 6.3%. Our research offers a systematic analysis for the FAST Hi intensity mapping drift-scan survey and serves as a helpful resource for further cosmology and associated galaxies sciences with the FAST drift-scan survey.
+
+https://arxiv.org/pdf/2305.07474.pdf
+Post-Starburst Properties of Post-Merger Galaxies
+Wenhao Li,1★ Preethi Nair,1 Kate Rowlands et al.
+Post-starburst galaxies (PSBs) are transition galaxies showing evidence of recent rapid star formation quenching. We find post-mergers have a PSB excess of 10 – 20 times that relative to their control galaxies using single-fiber PSB diagnostics. the fraction of outside-in quenching is 7 times higher than inside-out quenching in PSBs in post-mergers while PSBs in control galaxies do not show large differences in these quenching directions. In addition, we find a marginal deficit of HI gas in PSBs relative to non-PSBs in post-mergers using the MaNGA-HI data. The excesses of PSBs in post-mergers suggest that mergers play an important role in triggering quenching. AGN are not the dominant quenching mechanism in these galaxies, but that processes from the disk (gas inflows/consumption and stellar feedback) play a more important role.
+
+https://arxiv.org/pdf/2305.03650.pdf
+The impact of H ii regions on Giant Molecular Cloud properties in nearby galaxies sampled by PHANGS ALMA and MUSE
+Antoine Zakardjian1, Jérôme Pety2, 3, Cinthya N. Herrera et al.
+We identify giant molecular clouds (GMCs) associated with H ii regions for a sample of 19 nearby galaxies using catalogs of GMCs and Hii regions released by the PHANGS-ALMA and PHANGS-MUSE surveys, using the overlap of the CO and Hα emission as the key criterion for physical association. At the ∼100 pc scales accessed by the PHANGS-ALMA and PHANGS-MUSE data, pre-supernova feedback mecha- nisms in H ii regions have a subtle but measurable impact on the properties of the surrounding molecular gas, as inferred from CO observations.
+
 https://arxiv.org/pdf/2305.02910.pdf
 Dynamical hotness, star formation quenching and growth of supermassive black holes
 Hui Hong, Huiyuan Wang, H. J. Mo, Ziwen Zhang, Guangwen Chen et al.
