@@ -7,6 +7,18 @@ A radio-jet driven outflow in the Seyfert 2 galaxy NGC 2110?
 L. Peralta de Arriba1, A. Alonso-Herrero1, S. García-Burillo et al.
 We present a spatially-resolved study of the ionised gas in the central 2 kpc of the Seyfert 2 galaxy NGC 2110 and investigate the role of its moderate luminosity radio jet (kinetic radio power of Pjet = 2.3 × 1043 erg s−1 ). t part of observed ionised outflow in NGC 2110 might be driven by the radio jet. However, the radio jet was bent at radial distances of ∼ 200 pc (in projection) from the AGN, and beyond there, most of the gas in the galaxy disc is rotating.
 
+* https://arxiv.org/pdf/2305.04382.pdf
+KURVS: The outer rotation curve shapes and dark matter fractions of 𝑧 ∼ 1.5 star-forming galaxies.
+Annagrazia Puglisi1,2★, Ugne ̇ Dudzevičiu ̄te ̇ et al.
+We use the spatially-resolved H𝛼 emission to extract individual rotation curves out to 4 times the effective
+radius, on average, or ∼ 10 − 15 kpc. Most rotation curves are flat or rising between three and six disc scale radii. Only three
+objects with dispersion-dominated dynamics (𝑣rot/𝜎0 ∼ 0.2) have declining outer rotation curves at more than 5𝜎 significance.
+
+* https://arxiv.org/pdf/2305.05709.pdf
+NGC 1436: the making of a lenticular galaxy in the Fornax cluster
+Alessandro Loni,1,2⋆ Paolo Serra,2 Marc Sarzi et al.
+ This galaxy hosts an inner star-forming disc and an outer quiescent disc, and we analyse data from the MeerKAT Fornax Survey, ALMA, and the Fornax 3D survey to study the interstellar medium and the stellar populations of both disc components. We claim that NGC 1436 has begun to effectively interact with the cluster environment 5 Gyr ago, when a combination of gravitational and hydrodynamical interactions caused the temporary enhancement of the star-formation rate. Furthermore, due to the weaker gravitational binding HI was stripped from the outer disc, causing its rapid quenching. At the same time, accretion of gas onto the inner disc stopped, causing slow quenching in this region.
+
 * https://arxiv.org/pdf/2305.06405.pdf
 FAST drift scan survey for Hi intensity mapping: I. preliminary data analysis
 Yichao Li ,1 Yougang Wang   ,2, 3, 4 Furen Deng et al.
