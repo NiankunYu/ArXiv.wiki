@@ -2,6 +2,28 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.05
+https://arxiv.org/pdf/2305.10795.pdf
+H I Self-absorption toward the Cygnus X North: From Atomic Filament to Molecular Filament
+Chong Li1,2 , Keping Qiu1,2 , Di Li et al.
+The most remarkable H I cloud is characterized by a filamentary structure, associated in space and in velocity with the principal molecular filament in the Cygnus X North region.  The cold H I in the DR21 filament has a much larger column density (N(H I) ∼1 × 1020 cm−2) than the theoretical value of the residual atomic gas (∼1 × 1019 cm−2), suggesting that the H I-to-H2 transition is still in progress. The timescale of the H I-to-H2 transition is estimated to be 3 × 105 yr, which approximates the ages of massive protostars in the Cygnus X North region. This implies that the formation of molecular clouds and massive stars may occur almost simultaneously in the DR21 filament, in accord with a picture of rapid and dynamic cloud evolution.
+
+https://arxiv.org/pdf/2305.09822.pdf
+The flattening of dark matter halo of Centaurus A galaxy (NGC 5128) out to 40 kpc
+T. Versˇicˇ1,2, M. Rejkuba2, M. Arnaboldi2, O. Gerhard3, J. Hartke4,5, C. Pulsoni3, G. van de Ven
+ Cosmological simulations predict dark matter shapes that deviate from spherical symmetry. The exact shape depends on the prescription of the simulation and the interplay between dark matter and baryons.  With discrete axisymmetric mod- elling of GCs as the halo tracers of NGC 5128,  We derive a preliminary M200 ∼ 1 × 1012 M⊙ and flattening qDM ∼ 1.3 indicative of prolate/triaxial halo for NGC 5128.
+
+https://arxiv.org/pdf/2305.09829.pdf
+The Diffuse Ionized Gas Halo of the Large Magellanic Cloud
+B. M. Smart,1, 2, 3 L. M. Haffner,4, 3 K. A. Barger et al.
+The Large Magellanic Cloud (LMC) has an extensive Hα emission halo that traces an extended,
+warm ionized component of its interstellar medium. The upper limit of the ionized gas mass is comparable to that of neutral atomic gas. The results suggest that warm, ionized gas is as massive and dynamically-important as the neutral gas in the Magellanic System.
+
+https://arxiv.org/pdf/2305.09709.pdf
+"Dust Giant": Extended and Clumpy Star-Formation in a Massive
+Dusty Galaxy at z = 1.38
+Vasily Kokorev1,2,⋆, Shuowen Jin2,3, Carlos Gómez-Guijarro et al.
+We present NOEMA CO (2-1) line and ALMA 870 μm continuum observations of a main-sequence galaxy at z = 1.38. The galaxy was initially selected as a "gas-giant", based on the gas mass derived from sub-mm continuum (log(Mgas/M⊙) = 11.20±0.20), however the gas mass derived from CO (2-1) luminosity brings down the gas mass to a value consistent with typical star-forming galaxies at that redshift (log(Mgas/M⊙) = 10.84 ± 0.03). It is therefore possible that our object could serve as low-z analog of the HS T -dark populations. This galaxy serves as a caveat to the gas masses based on the continuum alone, with a larger sample required to unveil the full picture.
+
 https://arxiv.org/pdf/2305.06366.pdf
 A radio-jet driven outflow in the Seyfert 2 galaxy NGC 2110?
 L. Peralta de Arriba1, A. Alonso-Herrero1, S. García-Burillo et al.
