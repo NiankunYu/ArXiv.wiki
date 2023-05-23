@@ -2,6 +2,26 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.05
+* https://arxiv.org/pdf/2305.13163.pdf
+The MeerKAT Fornax Survey – II. The rapid removal of H i from dwarf galaxies in the Fornax cluster
+D. Kleiner1, 2, P. Serra2, F. M. Maccagni et al.
+We present MeerKAT Fornax Survey atomic hydrogen (H i) observations of the dwarf galaxies located in the central ∼ 2.5 × 4 deg2 of the Fornax galaxy cluster (Rvir ∼ 2◦ ). The H i images presented in this work have a 3σ column density sensitivity between 2.7 and 50 × 1018 cm−2 over 25 km s−1 for spatial resolution between 4 and 1 kpc. We are able to detect an impressive MHI = 5 × 105 M⊙ 3σ point source with a line width of 50kms−1 at a distance of 20Mpc. We detect Hi in 17 out of the 304 dwarfs in our field – 14 out of the 36 late type dwarfs (LTDs), and 3 of the 268 early type dwarfs (ETDs). We create a simple toy model to quantify the timescale of H i stripping in the cluster by reproducing the observed Mr′ - MHI relation. We find that a MHI = 108 M⊙ dwarf will be stripped in ∼ 240 Myr. 
+
+https://arxiv.org/pdf/2305.12750.pdf
+Galaxy And Mass Assembly (GAMA): The group H i mass as a function of halo mass
+Ajay Dev,1★ Simon P. Driver,1 Martin Meyer et al.
+We determine the atomic hydrogen (H i) to halo mass relation (HIHM) using Arecibo Legacy Fast ALFA survey H i data at the location of optically selected groups from the Galaxy and Mass Assembly (GAMA) survey. We make direct H i detections for 37 GAMA groups. Using H i group spectral stacking of 345 groups, we study the group H i content as function of halo mass across a halo mass range of 1011 − 1014.7 M⊙. 
+
+https://arxiv.org/pdf/2305.11804.pdf
+Powerful Radio-Loud Quasars are Triggered by Galaxy Mergers in the Cosmic Bright Ages
+Peter Breiding, Marco Chiaberge, Erini Lambrides et al.
+we test the hypothesis that major galaxy mergers are important triggers for radio-loud AGN activity in powerful quasars during cosmic noon (1 􏰂 z 􏰂 2). We find strong evidence for major-merger activity in nearly all radio-loud AGN, in contrast to the much lower merger fraction in the radio-quiet AGN. These results suggest major galaxy mergers are key ingredients to launching powerful radio jets. 
+
+https://arxiv.org/pdf/2305.12492.pdf
+A small and vigorous black hole in the early Universe
+Roberto Maiolino1,2,3*, Jan Scholtz1,2, Joris Witstok et al.
+Black holes with masses in excess of several billion solar masses have been found at redshifts 6–7.5, when the universe was less than 1 Gyr old [1–3]. The existence of such supermassive black holes already in place at such early epochs has been challenging for theoretical models [4–7] and distinguishing between different scenarios has prompted the search for their progenitors at earlier epochs. we present an extensive analysis of the JWST-NIRSpec spectrum (from the JADES survey) of GN-z11, an exceptionally luminous galaxy [8] at z=10.6.  Assuming local virial scaling relations, we derive a black hole mass of log (MBH/M⊙) = 6.2 ± 0.3, accreting at about 5 times the Eddington rate.
+
 https://arxiv.org/pdf/2305.10795.pdf
 H I Self-absorption toward the Cygnus X North: From Atomic Filament to Molecular Filament
 Chong Li1,2 , Keping Qiu1,2 , Di Li et al.
