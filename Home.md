@@ -2,6 +2,42 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.05
+https://arxiv.org/pdf/2305.17894.pdf
+Galaxy And Mass Assembly (GAMA): Comparing Visually and Spectroscopically Identified Galaxy Merger Samples
+Alice Desmons,1★ Sarah Brough,1 Cristina Martínez-Lombilla et al.
+Our volume-limited parent sample consists of 852 galaxies from the Galaxy And Mass Assembly (GAMA) survey in the redshift range 0.04 ≤ 𝑧 ≤ 0.20 and stellar mass range 9.50 ≤ log10 ( 𝑀★/M⊙ ) ≤ 11.0. We identify 198 galaxies possessing tidal features, resulting in a tidal feature fraction 𝑓tidal = 0.23 ± 0.02. We also identify 80 galaxies involved in close pairs, resulting in a close pair fraction 𝑓pair = 0.09 ± 0.01. Upon comparison of our tidal feature and close pair samples we identify 42 galaxies that are present in both samples, yielding a fraction 𝑓both = 0.05 ± 0.01.
+
+https://arxiv.org/pdf/2305.17172.pdf
+The Gas Morphology of Nearby Star-Forming Galaxies
+Sophia K. Stuber1, Eva Schinnerer1, Thomas G. Williams et al.
+Galaxies display a wide range of CO morphology, and this work provides a catalogue of morphological features in a representative sample of nearby galaxies.
+
+https://arxiv.org/pdf/2305.16394.pdf
+The MOSDEF-LRIS Survey: Detection of Inflowing Gas Towards Three Star-forming Galaxies at 𝑧 ∼ 2
+Andrew Weldon,1★ Naveen A. Reddy,1 Michael W. Topping et al.
+Analysis of Keck Low- Resolution Imaging Spectrometer spectroscopy reveals redshifted low-ionisation interstellar (LIS) metal absorption lines with centroid velocities of 60 – 130 km s−1. These inflows represent some of the most robust detections of inflowing gas into isolated, star-forming galaxies at high redshift.  inflows are due to recycling metal-enriched gas from previous ejections.
+
+https://arxiv.org/pdf/2305.16786.pdf
+GMRT Hi mapping of mid-infrared bright Blue Compact Dwarf Galaxies W1016+3754 & W2326+0608
+Yogesh Chandola1,2,3 ⋆, Chao-Wei Tsai3,4,5†, Di Li et al. 
+Star formation in these galaxies is likely to be due to the infall of Hi gas triggered by gravitational perturbation from nearby galaxies.
+
+* https://arxiv.org/pdf/2305.14823.pdf
+VERTICO VI: Cold-gas asymmetries in Virgo cluster galaxies
+Ian D. Roberts1, Toby Brown2, Nikki Zabel3, Christine D. Wilson et al.
+We analyze cold-gas distributions in Virgo cluster galaxies using resolved CO(2-1) (tracing molecular hydrogen, H2 ) and H i obser- vations from the Virgo Environment Traced In CO (VERTICO) and VLA Imaging of Virgo in Atomic Gas (VIVA) surveys. Sample: 51 star-forming satellite galaxies within the Virgo cluster, H I & CO observations  —> H I-normal, H I-tailed, and H I-truncated; a control sample of non-cluster galaxies (HERACLES, THINGS)
+Results: H I asymmetry is 40% higher than that of control; CO is only marginally high (20%); weal correaltion between H I and H2 asymmetry overall, but a trong correlation for galaxies being strongly impacted by environmental effects; excess molecular gas mass on the leading halves of the disc. 
+
+https://arxiv.org/pdf/2305.14437.pdf
+Fuelling the nuclear ring of NGC 1097
+Mattia C. Sormani,1★ Ashley T. Barnes,2,3 Jiayi Sun et al.
+we use CO datacubes from the PHANGS-ALMA survey and a simple geometrical method to measure the bar-driven mass inflow rate onto the nuclear ring of the barred galaxy NGC 1097. an inflow rate of 𝑀􏰀 = (3.0 ± 2.1) M⊙ yr−1 averaged over a time span of 40 Myr. Most of the inflow appears to be consumed by star formation in the ring which is currently occurring at a rate of SFR ≃ 1.8-2 M⊙ yr−1, suggesting that the inflow is causally controlling the star formation rate in the ring as a function of time.
+
+https://arxiv.org/pdf/2305.15143.pdf
+GN feedback in action in the molecular gas ring of the Seyfert galaxy NGC 7172
+A. Alonso Herrero1, S. García-Burillo2, M. Pereira-Santaella et al.
+ The ALMA CO(3-2) observations reveal the presence of a highly inclined cold molecular gas ring with an approximate radius of 3 − 4′′ ≃ 540 − 720 pc, which is likely associated with an inner Lindblad resonance of a putative stellar bar. We conclude that the effects of AGN feedback in NGC 7172, which are likely caused by the AGN wind and/or the moderate luminosity radio jet, are seen as a large-scale outflowing molecular gas ring and accompanying redistribution of molecular gas in the nuclear regions.
+
 * https://arxiv.org/pdf/2305.13163.pdf
 The MeerKAT Fornax Survey – II. The rapid removal of H i from dwarf galaxies in the Fornax cluster
 D. Kleiner1, 2, P. Serra2, F. M. Maccagni et al.
