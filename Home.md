@@ -2,6 +2,31 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.05
+https://arxiv.org/pdf/2306.01050.pdf
+H I Absorption in Low-power Radio AGNs Detected by FAST
+Qingzheng Yu (余清正)   ,1 Taotao Fang (方陶陶)   ,1 Junfeng Wang (王俊峰)   ,1 and Jianfeng Wu (武剑锋)
+We report the discovery of three H I  absorbers toward low-power radio active galactic nuclei (AGNs) in a pilot H I I absorption survey with FAST. (NVSS+SDSS, 10 mJy < S_1.4GHz < 30 mJy, z < 0.1, remove detection in HI-MaNGA and ALFALFA —> 29 sources in the radio power range of log (P1.4 GHz/W Hz−1) = 21.8 − 23.7)
+A low detection rate of H I absorption lines (6%-12%). —> may be due to more extended sources and dilution by H I emission
+Absorbers present narrow line widths and comparable column densities with that of literature.
+One absorber has a symmetric profile with a large velocity offset, while the other two show asymmetric profiles that can be decomposed into multiple components, suggesting various possibilities of gas origins and kinematics.
+
+https://arxiv.org/pdf/2306.01644.pdf
+HYPERION. Merger and outflow in the most luminous z > 6 quasar
+R. Tripodi1, 2, 3, 4, 5⋆, J. Scholtz4, 5, R. Maiolino4, 5, 6, S. Fujimoto7, 8, 9, S. Carniani et al. 
+We present ALMA deep observations of the [CII] 158 μm emission line and the continuum at 253 GHz and 99 GHz towards SDSS J0100+2802 at z ≃ 6.3 (~1’’ resolution), the most luminous QSO at z>6.
+(1) We detect a merging, tidally disrupted companion both in [CII] and in the continuum, stretching on scales up to 20 kpc from the quasar, with a knotty morphology. Companion: M_dust = 0.6-4.3*10^7 M_sun, SFR = 43-402 M_sun yr^-1, M_HI = 3.3*10^9 M_sun —> major merger boost the star formation.
+(2) We also detect a broad blueshifted component in the [CII] spectrum aligned with the radio jet of the QSO, suggesting that this may be the first detection of a radio jet-driven outflow at such a high redshift. Outflow rate: 115-269 M_sun yr^-1, the low momentum loading factor suggests that this outflow would not be very effective in removing the gas from the entire galaxy.
+
+https://arxiv.org/pdf/2306.01038.pdf
+Clouds accreting from the IGM are not able to feed the star formation of low-redshift disc galaxies
+Andrea Afruni,1★ Gabriele Pezzulli2 Filippo Fraternali,2 & Asger Grønnow2
+we investigate the evolution of cool CGM clouds accreted from the IGM and falling through a hot corona, similar to what is believed to surround low-redshift disc galaxies, through 3D high-resolution hydrodynamical simulations. Our results indicate that cold accretion from the IGM can not feed star formation in 𝑧 ∼ 0 star-forming galaxies in halos with masses of 1011.9 𝑀⊙ or above. This suggests that present-day massive star-forming galaxies can sustain their star formation only via the spontaneous or induced cooling of their hot corona.
+
+https://arxiv.org/pdf/2306.01524.pdf
+Systematically Measuring Ultra-Diffuse Galaxies (SMUDGes). V. The Complete SMUDGes Catalog and the Nature of Ultra-Diffuse Galaxies
+Dennis Zaritsky   ,1 Richard Donnerstein   ,1 Arjun Dey et al.
+We present the completed catalog of ultra-diffuse galaxy (UDG) candidates (7070 objects) from our search of the DR9 Legacy Survey images, including distance and total mass estimates for 1529 and 1436 galaxies, respectively, that we provide and describe in detail. 
+
 https://arxiv.org/pdf/2305.17894.pdf
 Galaxy And Mass Assembly (GAMA): Comparing Visually and Spectroscopically Identified Galaxy Merger Samples
 Alice Desmons,1★ Sarah Brough,1 Cristina Martínez-Lombilla et al.
