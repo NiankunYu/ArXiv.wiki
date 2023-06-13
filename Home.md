@@ -2,6 +2,8 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.06
+
+![](https://github.com/NiankunYu/ArXiv/blob/main/Siudek%2B2022_redNuggets.jpg)
 https://arxiv.org/pdf/2306.02550.pdf
 The Way to Quench: Galaxy evolution in Abell 2142
 CHENGGONG QU,1 HENG YU,1 ANTONALDO DIAFERIO,2, 3 JUBEE SOHN,4, 5 AND DENGQI LIU
