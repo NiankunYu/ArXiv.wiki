@@ -7,53 +7,52 @@ FAST reveals new evidence for M94 as a merger
 RuileiZhou,1,2,3 MingZhu,1,2,3,4 YanbinYang,5 HaiyangYu,1,2,3 LixiaYuan,6 PengJiang,1,3,4 and WenzheXi  
 we discovered that M94 has a very extended H I disk, twice larger than that observed by THINGS, which is accom- panied by an H I filament and seven HVCs (high velocity clouds) at different distances. We discussed the possibilities of the origin of this cloud, such as dark dwarf galaxy and RELHIC (REionization-Limited H I Cloud). Our results demonstrate that high-sensitivity and wide-field H I imaging is important in revealing the diffuse cold gas structures and tidal debris which is crucial to understanding the dynamical evolution of galaxies.
 
-https://arxiv.org/pdf/2306.03230.pdf
-Environments of red nuggets at z∼0.7 from the VIPERS survey
-M. Siudek,1,2★, K. Lisiecki3,4, J. Krywult5, D. Donevski3,6, C. P. Haines7, A. Karska8,4, K. Małek3,9,
-T. Moutard9, A. Pollo
+* https://arxiv.org/pdf/2306.03230.pdf  
+Environments of red nuggets at z∼0.7 from the VIPERS survey  
+M. Siudek,1,2★, K. Lisiecki3,4, J. Krywult5, D. Donevski3,6, C. P. Haines7, A. Karska8,4, K. Małek3,9, T. Moutard9, A. Pollo  
 we verify the environmental properties of red nuggets at intermediate redshift (0.5 < z < 0.9 ) using 42 red, massive (log(Mstar/M⊙) ≥ 10.9) and ultra-compact (Re < 1.5 kpc) from the VIMOS Public Extragalactic Redshift Survey (VIPERS). We speculate that red nuggets have survived to lower redshifts via two channels: i) in low-density environments where the fraction of red nuggets decreases as time passes due to (very) limited merger activity, ii) in high-density environments, where the number of red nuggets drops at higher redshift due to merger activity and is preserved at lower redshift as the high velocities of clusters prevent them from being cannibalised.
 ![](https://github.com/NiankunYu/ArXiv/blob/main/Siudek%2B2022_redNuggets.jpg)
 
-* https://arxiv.org/pdf/2306.03710.pdf
-Apertif 1.4 GHz continuum observations of the Boötes field and their combined view with LOFAR
-A. M. Kutkin1∗ , T. A. Oosterloo1, 2, R. Morganti1, 2, A. R. Offringa1, 2, E. A. K. Adams et al.
+* https://arxiv.org/pdf/2306.03710.pdf  
+Apertif 1.4 GHz continuum observations of the Boötes field and their combined view with LOFAR  
+A. M. Kutkin1∗ , T. A. Oosterloo1, 2, R. Morganti1, 2, A. R. Offringa1, 2, E. A. K. Adams et al.  
 For the Boötes region, we mosaic 187 Apertif images and extract a source catalog. The mosaic image has an angular resolution of 27 × 11.5′′ and a median background noise of 40 μJy beam−1. The catalog has 8994 sources and is complete down to the 0.3 mJy level. 
 
-https://arxiv.org/pdf/2306.04513.pdf
-ViCTORIA project: The LOFAR HBA Virgo Cluster Survey⋆
-H. W. Edler1, F. de Gasperin1, 2, T. W. Shimwell3, 4, M. J. Hardcastle5, A. Boselli et al. 
+https://arxiv.org/pdf/2306.04513.pdf  
+ViCTORIA project: The LOFAR HBA Virgo Cluster Survey⋆  
+H. W. Edler1, F. de Gasperin1, 2, T. W. Shimwell3, 4, M. J. Hardcastle5, A. Boselli et al.   
 With the ViCTORIA (Virgo Cluster multi-Telescope Observations in Radio of Interacting galaxies and AGN) project, we are carrying out multiple wide-field surveys of the Virgo cluster at different frequencies. 120 − 168 MHz, a resolution of 9′′ × 5′′ , we reach a median noise level of 140 μJy beam−1 inside the virial radius and 280 μJy beam−1 for the full area. We detect 112 Virgo member galaxies and 114 background galaxies.
 
-* WALLABY Pilot Survey: The diversity of HI structural parameters in nearby galaxies
-T.N. Reynolds,1,2 B. Catinella,1,2 L. Cortese,1,2 N. Deg,3 H. Dénes et al.
+* https://arxiv.org/pdf/2306.04035.pdf  
+WALLABY Pilot Survey: The diversity of HI structural parameters in nearby galaxies  
+T.N. Reynolds,1,2 B. Catinella,1,2 L. Cortese,1,2 N. Deg,3 H. Dénes et al.  
 We investigate the diversity in the sizes and average surface densities of the neutral atomic hydrogen (H I) gas discs in ∼ 280 nearby galaxies detected by the Widefield ASKAP L-band Legacy All-sky Blind Survey (WALLABY). We combine the uniformly observed, interferometric H I data from pilot observations of the Hydra cluster and NGC 4636 group fields with photometry measured from ultraviolet, optical and near-infrared imaging surveys to investigate the interplay between stellar structure, star formation and H I structural parameters. We find that galaxies with higher H I surface densities and more extended H I discs tend to be more star forming: the isodensity H I structural parameters have stronger correlations with star formation.
 
-https://arxiv.org/pdf/2306.02550.pdf
-The Way to Quench: Galaxy evolution in Abell 2142
-CHENGGONG QU,1 HENG YU,1 ANTONALDO DIAFERIO,2, 3 JUBEE SOHN,4, 5 AND DENGQI LIU
+https://arxiv.org/pdf/2306.02550.pdf  
+The Way to Quench: Galaxy evolution in Abell 2142  
+CHENGGONG QU,1 HENG YU,1 ANTONALDO DIAFERIO,2, 3 JUBEE SOHN,4, 5 AND DENGQI LIU  
 We show how the star formation activity of galaxies is progressively inhibited from the outer region to the center of the massive cluster A2142. From an extended spectroscopic redshift survey of 2239 galaxies covering a circular area of radius ∼ 11 Mpc from the cluster center, we extract a sample of 333 galaxies with known stellar mass, star formation rate, and spectral index Dn4000. We use the Blooming Tree algorithm to identify the substructures of the cluster and separate the galaxy sample into substructure galaxies, halo galaxies and outskirt galaxies. most actively star forming galaxies are within the cluster infall region, whereas most galaxies in the central region are quiescent.
 
-https://arxiv.org/pdf/2306.02839.pdf
-Measuring Galaxy Asymmetries in 3D
-N. Deg1,⋆ M. Perron-Cormier1, K. Spekkens2,1, M. Glowacki3, S.-L. Blyth4, N. Hank
+* https://arxiv.org/pdf/2306.02839.pdf  
+Measuring Galaxy Asymmetries in 3D  
+N. Deg1,⋆ M. Perron-Cormier1, K. Spekkens2,1, M. Glowacki3, S.-L. Blyth4, N. Hank  
  we develop a 3D version of the asymmetry statistic that can be applied to datacubes. and can be successfully ap- plied to lower spatial resolutions (3-4 beams across the galaxy major axis) than the 2D statistic. We have also modified the asymmetry definition from an ‘absolute difference’ version to a ‘squared difference’ version that removes much of the bias due to noise contributions for low signal-to-noise observations. This method can be applied to many marginally resolved galaxies in WALLABY.
 
-https://arxiv.org/pdf/2306.02465.pdf
-Overview of the JWST Advanced Deep Extragalactic Survey (JADES)
-Daniel J. Eisenstein,1 Chris Willott,2 Stacey Alberts et al.
+https://arxiv.org/pdf/2306.02465.pdf  
+Overview of the JWST Advanced Deep Extragalactic Survey (JADES)  
+Daniel J. Eisenstein,1 Chris Willott,2 Stacey Alberts et al.  
 We present an overview of the James Webb Space Telescope (JWST) Advanced Deep Extragalactic Survey (JADES), an ambitious program of infrared imaging and spectroscopy in the GOODS-S and GOODS-N deep fields, designed to study galaxy evolution from high redshift to cosmic noon. For nearly 30 years, the GOODS-S and GOODS-N fields have been developed as the premier deep fields on the sky; JADES is now providing a compelling start on the JWST legacy in these fields.
 
-https://arxiv.org/pdf/2306.03404.pdf
-An Escaping Outflow in a Galaxy with an Intermediate-mass Black Hole
-Zhiyuan Zheng,1 Yong Shi,1,2★ Fuyan Bian, 3 Xiaoling Yu,4 Junfeng Wang, 5 Jianhang Chen, 6
-Xin Li, 1 and Qiusheng Gu
+https://arxiv.org/pdf/2306.03404.pdf  
+An Escaping Outflow in a Galaxy with an Intermediate-mass Black Hole  
+Zhiyuan Zheng,1 Yong Shi,1,2★ Fuyan Bian, 3 Xiaoling Yu,4 Junfeng Wang, 5 Jianhang Chen, 6 Xin Li, 1 and Qiusheng Gu  
 With well spatially resolved data obtained from the Multi-Unit Spectroscopic Explorer (MUSE), we
 identify a spatially extended (∼ 3 kpc) and fast (𝑉80 ∼ 471 km s−1) AGN-driven outflow in a dwarf galaxy: SDSS J022849.51-
 090153.8 with 𝑀 ∼ 109.6 M that host an intermediate-mass black hole of 𝑀 ∼ 105 M and 𝐿 /𝐿 ∼ 0.15. Through ∗ ⊙ BH ⊙ AGN.
 
-https://arxiv.org/pdf/2306.03385.pdf
-Exploring the Impact of Galactic Interactions and Mergers on the Central Star Formation of APEX/EDGE-CALIFA Galaxies
-  Yeny Garay-Solis   ,1 Jorge K. Barrera-Ballesteros ,1 Dario Colombo et al.
+https://arxiv.org/pdf/2306.03385.pdf  
+Exploring the Impact of Galactic Interactions and Mergers on the Central Star Formation of APEX/EDGE-CALIFA Galaxies  
+Yeny Garay-Solis   ,1 Jorge K. Barrera-Ballesteros ,1 Dario Colombo et al.  
 we use the data from 236 star forming CALIFA galaxies with integrated molecular gas obser- vations in their central region (approximately within an effective radius) – from the APEX millimeter telescope and the CARMA millimeter telescope array. the change in star formation efficiency is the main driver for both an enhancement and/or suppression of the central star formation – except in merging galaxies where the enhanced star formation appears to be driven by an increase of molecular gas. We suggest that gravitational torques due to the interaction and subsequent merger transport cold molecular gas inwards, increasing the gas fraction without necessarily increasing star formation.
 
 https://arxiv.org/pdf/2306.01050.pdf
