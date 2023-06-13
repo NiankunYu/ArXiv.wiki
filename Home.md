@@ -2,9 +2,9 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.06
-* https://arxiv.org/pdf/2306.05080.pdf
-FAST reveals new evidence for M94 as a merger
-RuileiZhou,1,2,3 MingZhu,1,2,3,4 YanbinYang,5 HaiyangYu,1,2,3 LixiaYuan,6 PengJiang,1,3,4 andWenzheXi
+* https://arxiv.org/pdf/2306.05080.pdf  
+FAST reveals new evidence for M94 as a merger  
+RuileiZhou,1,2,3 MingZhu,1,2,3,4 YanbinYang,5 HaiyangYu,1,2,3 LixiaYuan,6 PengJiang,1,3,4 and WenzheXi  
 we discovered that M94 has a very extended H I disk, twice larger than that observed by THINGS, which is accom- panied by an H I filament and seven HVCs (high velocity clouds) at different distances. We discussed the possibilities of the origin of this cloud, such as dark dwarf galaxy and RELHIC (REionization-Limited H I Cloud). Our results demonstrate that high-sensitivity and wide-field H I imaging is important in revealing the diffuse cold gas structures and tidal debris which is crucial to understanding the dynamical evolution of galaxies.
 
 https://arxiv.org/pdf/2306.03230.pdf
