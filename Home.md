@@ -1,7 +1,35 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
-# 2023.05
+# 2023.06
+https://arxiv.org/pdf/2306.02550.pdf
+The Way to Quench: Galaxy evolution in Abell 2142
+CHENGGONG QU,1 HENG YU,1 ANTONALDO DIAFERIO,2, 3 JUBEE SOHN,4, 5 AND DENGQI LIU
+We show how the star formation activity of galaxies is progressively inhibited from the outer region to the center of the massive cluster A2142. From an extended spectroscopic redshift survey of 2239 galaxies covering a circular area of radius ∼ 11 Mpc from the cluster center, we extract a sample of 333 galaxies with known stellar mass, star formation rate, and spectral index Dn4000. We use the Blooming Tree algorithm to identify the substructures of the cluster and separate the galaxy sample into substructure galaxies, halo galaxies and outskirt galaxies. most actively star forming galaxies are within the cluster infall region, whereas most galaxies in the central region are quiescent.
+
+https://arxiv.org/pdf/2306.02839.pdf
+Measuring Galaxy Asymmetries in 3D
+N. Deg1,⋆ M. Perron-Cormier1, K. Spekkens2,1, M. Glowacki3, S.-L. Blyth4, N. Hank
+ we develop a 3D version of the asymmetry statistic that can be applied to datacubes. and can be successfully ap- plied to lower spatial resolutions (3-4 beams across the galaxy major axis) than the 2D statistic. We have also modified the asymmetry definition from an ‘absolute difference’ version to a ‘squared difference’ version that removes much of the bias due to noise contributions for low signal-to-noise observations. This method can be applied to many marginally resolved galaxies in WALLABY.
+
+https://arxiv.org/pdf/2306.02465.pdf
+Overview of the JWST Advanced Deep Extragalactic Survey (JADES)
+Daniel J. Eisenstein,1 Chris Willott,2 Stacey Alberts et al.
+We present an overview of the James Webb Space Telescope (JWST) Advanced Deep Extragalactic Survey (JADES), an ambitious program of infrared imaging and spectroscopy in the GOODS-S and GOODS-N deep fields, designed to study galaxy evolution from high redshift to cosmic noon. For nearly 30 years, the GOODS-S and GOODS-N fields have been developed as the premier deep fields on the sky; JADES is now providing a compelling start on the JWST legacy in these fields.
+
+https://arxiv.org/pdf/2306.03404.pdf
+An Escaping Outflow in a Galaxy with an Intermediate-mass Black Hole
+Zhiyuan Zheng,1 Yong Shi,1,2★ Fuyan Bian, 3 Xiaoling Yu,4 Junfeng Wang, 5 Jianhang Chen, 6
+Xin Li, 1 and Qiusheng Gu
+With well spatially resolved data obtained from the Multi-Unit Spectroscopic Explorer (MUSE), we
+identify a spatially extended (∼ 3 kpc) and fast (𝑉80 ∼ 471 km s−1) AGN-driven outflow in a dwarf galaxy: SDSS J022849.51-
+090153.8 with 𝑀 ∼ 109.6 M that host an intermediate-mass black hole of 𝑀 ∼ 105 M and 𝐿 /𝐿 ∼ 0.15. Through ∗ ⊙ BH ⊙ AGN.
+
+https://arxiv.org/pdf/2306.03385.pdf
+Exploring the Impact of Galactic Interactions and Mergers on the Central Star Formation of APEX/EDGE-CALIFA Galaxies
+  Yeny Garay-Solis   ,1 Jorge K. Barrera-Ballesteros ,1 Dario Colombo et al.
+we use the data from 236 star forming CALIFA galaxies with integrated molecular gas obser- vations in their central region (approximately within an effective radius) – from the APEX millimeter telescope and the CARMA millimeter telescope array. the change in star formation efficiency is the main driver for both an enhancement and/or suppression of the central star formation – except in merging galaxies where the enhanced star formation appears to be driven by an increase of molecular gas. We suggest that gravitational torques due to the interaction and subsequent merger transport cold molecular gas inwards, increasing the gas fraction without necessarily increasing star formation.
+
 https://arxiv.org/pdf/2306.01050.pdf
 H I Absorption in Low-power Radio AGNs Detected by FAST
 Qingzheng Yu (余清正)   ,1 Taotao Fang (方陶陶)   ,1 Junfeng Wang (王俊峰)   ,1 and Jianfeng Wu (武剑锋)
@@ -27,6 +55,7 @@ Systematically Measuring Ultra-Diffuse Galaxies (SMUDGes). V. The Complete SMUDG
 Dennis Zaritsky   ,1 Richard Donnerstein   ,1 Arjun Dey et al.
 We present the completed catalog of ultra-diffuse galaxy (UDG) candidates (7070 objects) from our search of the DR9 Legacy Survey images, including distance and total mass estimates for 1529 and 1436 galaxies, respectively, that we provide and describe in detail. 
 
+# 2023.05
 https://arxiv.org/pdf/2305.17894.pdf
 Galaxy And Mass Assembly (GAMA): Comparing Visually and Spectroscopically Identified Galaxy Merger Samples
 Alice Desmons,1★ Sarah Brough,1 Cristina Martínez-Lombilla et al.
