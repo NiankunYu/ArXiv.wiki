@@ -2,10 +2,52 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.06
+https://arxiv.org/pdf/2306.09502.pdf  
+The Dark Neutral Medium is (Mostly) Molecular Hydrogen  
+H. Liszt1 and M. Gerin2  
+More gas is sometimes inferred in molecular cloud complexes than is represented in HI or CO emission, and this is called dark neutral medium (DNM). We acquired ALMA ground rotational state absorption profiles of HCO+ and other molecules toward 33 compact extra- galactic continuum background sources seen toward the Galactic anticenter, deriving N(H2) = N(HCO+)/3 × 10−9 as before. We observed J=1-0 CO emission with the IRAM 30m telescope in directions where HCO+ was newly detected.  Our work sampled primarily atomic gas with a mean H2 fraction ≈ 1/3, but the DNM is almost entirely molecular. CO fulfills its role as an H2 tracer when its emission is strong, but large-scale CO surveys are not sensitive to H2 columns associated with typical values N(DNM) = 2 − 6 × 1020 cm−2. 
+
+* https://arxiv.org/pdf/2306.12751.pdf
+ViCTORIA project: MeerKAT H I observations of the ram pressure stripped galaxy NGC 4523⋆
+A. Boselli1,∗∗, P. Serra2, F. de Gasperin3,4, B. Vollmer et al.
+We present the first results of a 21 cm H i line pilot observation carried out with the MeerKAT radio telescope in preparation for the ViCTORIA (Virgo Cluster multi Telescope Observations in Radio of Interacting galaxies and AGN) project, an untargeted survey of the Virgo galaxy cluster. The extraordinary quality of the data in terms of sensitivity and angular resolution (rms ∼ 0.65 mJy beam−1 at ∼ 27′′× 39′′and 11 km S−1 resolution) allowed us to detect an extended (∼ 10 kpc projected length) low column density (N(HI) ≲ 2.5 × 1020 cm−2) H i gas tail associated with the dwarf (Mstar =1.6 × 109 M⊙) irregular galaxy NGC 4523 at the northern edge of the cluster.  The galaxy is located on the star formation main sequence when its star formation rate is derived using Hα narrow-band images obtained during the VESTIGE survey, suggesting that NGC 4523 is only at the beginning of its interaction with the surrounding environment.
+
+* https://arxiv.org/pdf/2306.10433.pdf  
+Star-formation driven outflows in local dwarf galaxies as revealed from [CII] observations by Herschel⋆  
+M. Romano⋆⋆1, 2, A. Nanni1, 3, D. Donevski1, 4, 5, M. Ginolfi  
+We characterize the physical properties of star-formation driven outflows in a sample of 29 local dwarf galaxies drawn from the Dwarf Galaxy Survey. We make use of Herschel/PACS archival data to search for atomic outflow signatures in the wings of individual [CII] 158 μm spectra and in their stacked line profile. despite their low efficiencies, galactic outflows can regulate the star formation history of dwarf galaxies. Specifically, they are able to enrich with metals the circumgalactic medium of these sources, bringing on average a non-negligible amount of gas into the IGM, where it will not be available anymore for new star formation. 
+
+* https://arxiv.org/pdf/2306.11231.pdf  
+Deep HI Mapping of Stephan’s Quintet and Its Neighborhood  
+Cheng Cheng,1, 2, 3 Cong Kevin Xu,1, 2 P. N. Appleton,4 P.-A. Duc et al.  
+We carried out deep mapping observations of the atomic hydrogen (HI) 21 cm line emission in a field centered on the famous galaxy group Stephan’s Quintet (SQ), using the Five-hundred-meter Aperture Spherical Telescope (FAST) equipped with the 19-Beam Receiver. The final data cube reaches an HI column density sensitivity of 5σ = 2.1×1017 cm−2 per 20 km s−1 channel with an angular resolution of 4′.0. Here we present a new study of the total HI emission of SQ and the detection of several neighboring galaxies, exploiting the high sensitivity and the large sky coverage of the FAST observations. A total HI mass of MHI = 3.48 ± 0.35 × 1010 M⊙ is found for SQ, which is significantly higher than previous measurements in the literature. This indicates that, contrary to earlier claims, SQ is not HI deficient. 
+
+* https://arxiv.org/pdf/2306.08120.pdf  
+The large molecular gas fraction of post-starburst galaxies at 𝑧 > 1  
+A. Zanella1★, F. Valentino2,3, A. Gallazzi4, S. Belli5, G. Magdis3,6,7, A. Bolamperti  
+We present
+CO(3-2) ALMA observations of two massive (M ∼ 5 × 1010 M ) post-starburst galaxies at 𝑧 > 1. We measure their molecular ★⊙
+gas fraction to be 𝑓H2 = MH2/M★ ∼ 8% - 16%, consistent with 𝑧 < 1 post-starburst galaxies from the literature.  Finally, one of our targets is undergoing a major merger phase with two highly star-forming companions. This hints at a picture where a perturber event (e.g., major merger) quenches star formation without completely removing the molecular gas.
+
+* https://arxiv.org/pdf/2306.07374.pdf  
+Asymmetries in random motions of neutral Hydrogen gas in spiral galaxies  
+P. Adamczyk1, 2,⋆, P. Amram2, L. Chemin3, B. Epinat2, 4, J. Braine5, F. Combes6, and W. J. G. de Blok 
+To investigate if perturbations in the velocity dispersion of nearby discs are comparable to those of M33, the sample is ex- tended to 32 galaxies from The H i Nearby Galaxy Survey (THINGS) and the Westerbork H i Survey of Spiral and Irregular Galaxies (WHISP). We study velocity asymmetries in the disc planes by performing Fourier transforms of high-resolution H i velocity disper- sion maps corrected for beam smearing effects, and measure the amplitudes and phase angles of the Fourier harmonics. H i velocity dispersions cannot be considered devoid of projection effects.
+ 
+* https://arxiv.org/pdf/2306.07640.pdf  
+The EDGE-CALIFA Survey: Spatially Resolved 13CO(1 − 0) Observations and Variations in 12CO(1 − 0)/13CO(1 − 0) in Nearby Galaxies on kpc Scales  
+Yixian Cao,1, 2 Tony Wong,1 Alberto D. Bolatto,3 Adam K. Leroy et al.  
+We present 13CO(J = 1 → 0) observations for the EDGE-CALIFA survey, which is a mapping survey of 126 nearby galaxies at a typical spatial resolution of 1.5 kpc. Using detected 12CO emission as a prior, we detect 13CO in 41 galaxies via integrated line flux over the entire galaxy, and in 30 galaxies via integrated line intensity in resolved synthesized beams.  the azimuthally-averaged R12/13 does not strongly correlate with any other gas or stellar properties in general, especially beyond 0.2r25 from the galaxy centers. Our findings suggest that in the complex environments in galaxy disks, R12/13 is not a sensitive tracer for ISM properties. Dynamical disturbances, like galaxy interactions or the presence of a bar, also have an overall impact on R12/13, which further complicate the interpretations of R12/13 variations.
+
 * https://arxiv.org/pdf/2306.06869.pdf  
 On the origin of the anomalous gas, non-declining rotation curve and disc asymmetries in NGC 253  
 Xuanyi Lyu (吕宣懿) 1★, T. Westmeier1†, Gerhardt R. Meurer1, D. J. Hanish  
 We present a multi-wavelength (from far ultraviolet to H i emission) study of star formation feedback on the kinematics of the interstellar medium in the Sculptor Galaxy, NGC 253. About 170 h of on-source ATCA observations are collected and reduced into two versions of H i data cubes of different angular resolution (30′′ / 2′) and HI column density sensitivity (7.4× 1019 cm−2 / 4× 1018 cm−2). We also find that the declining nature of the rotation curve perceived by previous studies is not intrinsic but a combined effect of kinematical asymmetries at 𝑅 = 7.5–16 kpc. This is likely the consequence of star formation triggered outflow. The mass distribution and the timescale of the anomalous gas also imply that it originates from gas outflow, which is perhaps caused by galaxy-galaxy interaction considering the crowded environment of NGC 253.
+
+https://arxiv.org/pdf/2306.07417.pdf  
+Closing the Gap between Observed Low-Mass Galaxy Hi Kinematics and CDM Predictions  
+Amy Sardone   ,1, 2 Annika H. G. Peter   ,1, 2, 3, 4 Alyson M. Brooks   ,5, 6 and Jane Kaczmarek  
+We use deep Hi observations of low-mass galaxies at high spectral resolution in combination with cosmological simulations of dwarf galaxies to better understand the connection between dwarf galaxy kinematics and low-mass halos. Specifically, we use Hi line widths to directly compare to the maximum velocities in a dark matter halo, and find that each deeper measurement approaches the expected one-to-one relationship between the observed kinematics and the predicted kinematics in ΛCDM. 
 
 https://arxiv.org/pdf/2306.06164.pdf  
 The Disturbed and Globular Cluster-Rich Ultra-diffuse Galaxy UGC 9050-Dw1   
