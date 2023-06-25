@@ -2,6 +2,23 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.06
+* https://arxiv.org/pdf/2306.06869.pdf  
+On the origin of the anomalous gas, non-declining rotation curve and disc asymmetries in NGC 253  
+Xuanyi Lyu (吕宣懿) 1★, T. Westmeier1†, Gerhardt R. Meurer1, D. J. Hanish  
+We present a multi-wavelength (from far ultraviolet to H i emission) study of star formation feedback on the kinematics of the interstellar medium in the Sculptor Galaxy, NGC 253. About 170 h of on-source ATCA observations are collected and reduced into two versions of H i data cubes of different angular resolution (30′′ / 2′) and HI column density sensitivity (7.4× 1019 cm−2 / 4× 1018 cm−2). We also find that the declining nature of the rotation curve perceived by previous studies is not intrinsic but a combined effect of kinematical asymmetries at 𝑅 = 7.5–16 kpc. This is likely the consequence of star formation triggered outflow. The mass distribution and the timescale of the anomalous gas also imply that it originates from gas outflow, which is perhaps caused by galaxy-galaxy interaction considering the crowded environment of NGC 253.
+
+https://arxiv.org/pdf/2306.06164.pdf  
+The Disturbed and Globular Cluster-Rich Ultra-diffuse Galaxy UGC 9050-Dw1   
+Catherine Fielder   ,1 Michael G. Jones   ,1 David J. Sand et al.  
+We use the Hubble Space Telescope’s Advanced Camera for Surveys to identify globular
+clusters (GCs) associated with UGC 9050-Dw1, and the Jansky Very Large Array to measure its H i
+content. formed via a rare dwarf merger event where induced, clumpy star formation led to its current observed properties.
+
+https://arxiv.org/pdf/2306.06260.pdf  
+Metallicity Distribution Functions of 13 Ultra-Faint Dwarf Galaxy Candidates from Hubble Space Telescope Narrowband Imaging  
+Sal Wanying Fu   ,1 Daniel R. Weisz   ,1 Else Starkenburg et al.
+We present uniformly measured stellar metallicities for 463 stars in 13 Milky Way (MW) ultra-faint dwarf galaxies (UFDs; MV = −7.1 to −0.8) using narrowband CaHK (F395N) imaging taken with the Hubble Space Telescope (HST). We find 19% of stars in our UFD sample to be metal-rich ([Fe/H]> −2), consistent with the sum of literature spectroscopic studies. MW UFDs are known to be predominantly > 13 Gyr old, meaning that all stars in our sample are truly ancient, unlike metal-poor stars in the MW, which have a range of possible ages.
+
 * https://arxiv.org/pdf/2306.05080.pdf  
 FAST reveals new evidence for M94 as a merger  
 RuileiZhou,1,2,3 MingZhu,1,2,3,4 YanbinYang,5 HaiyangYu,1,2,3 LixiaYuan,6 PengJiang,1,3,4 and WenzheXi  
