@@ -1,7 +1,45 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
+# 2023.07
+* https://arxiv.org/pdf/2307.02527.pdf  
+The AMIGA sample of isolated galaxies XIV. Disc breaks and interactions through ultra-deep optical imaging  
+P. M. Sánchez-Alarcón1, 2,⋆, J. Román1, 2, 3, 4,⋆⋆, J. H. Knapen et al.  
+We use optical imaging of a subsample of the AMIGA catalogue of isolated galaxies to study the type of disc break as a function of the degree of isolation and the presence of interaction indicators like tidal streams or plumes which are only detectable in the ultra-low surface brightness regime. We identify 9 galaxies (36%±10%) showing an exponential disc (Type I), 14 galaxies (56%±10%) with down-bending (Type II) profile and only 2 galaxies (8%±5%) with up-bending (Type III) profiles. We confirm that up-bending profiles are likely produced by major mergers while down-bending profiles are probably formed by a threshold in star formation. Unperturbed galaxies, evolving slowly with a low star formation rate could induce the high rate of Type I discs in isolated galaxies.
+
+https://arxiv.org/pdf/2307.02104.pdf  
+Molecular outflow in the reionization-epoch quasar J2054-0005 revealed by OH 119 μm observations  
+Dragan Salak,1, 2 Takuya Hashimoto,3 Akio K. Inoue et al.  
+To study the impact of outflows on star formation at the epoch of reionization, we performed sensitive ALMA observations of OH 119 μm toward J2054-0005, a luminous quasar at z = 6.04. The OH line is detected and exhibits a P-Cygni profile that can be fitted with a broad blue-shifted absorption component, providing unambiguous evidence of an outflow, and an emission component at near-systemic velocity.  
+
+https://arxiv.org/pdf/2307.01854.pdf  
+MOKA3D: An innovative approach to 3D gas kinematic modelling I. Application to AGN ionized outflows  
+C. Marconcini1, 2, A. Marconi1, 2, G. Cresci2, G. Venturi2, 3, 6, L. Ulivi et al.   
+we present MOKA3D, an innovative approach to model the 3D gas kinematics from integral field spectroscopy observations. In this first paper, we discuss its application to the case of AGN ionised outflows, whose observed clumpy emission and apparently irregular kinematics are only marginally accounted for by existing kinematical models. our model does not assume the surface brightness distribution of the gas, but exploits a novel procedure to derive it from the observations by reconstructing the 3D distribution of emitting clouds  
+
 # 2023.06
+* https://arxiv.org/pdf/2306.14843.pdf  
+Merger-driven infall of metal-poor gas in luminous infrared galaxies: a deep dive beneath the mass-metallicity relation  
+Borja P ́erez-D ́ıaz1, Enrique P ́erez-Montero1, Juan A. Ferna ́ndez-Ontiveros2, Jos ́e M. V ́ılchez1, Ricardo Amor ́ın3,4  
+For a sample of 77 luminous in- frared (IR) galaxies, we derive chemical abundances using new diagnostics based on nebular IR lines, which peer through the dusty medium of these objects and allow us to include the obscured metals in our abundance determinations.
+ four galax- ies with extreme star-formation rates (> 60M⊙yr−1) in their late merger stages show heavily depressed metallicities of 12+log(O/H) ∼ 7.7–8.1 along with solar- like N/O ratios, indicative of gas mixing processes affecting their chemical com- position. This evidence suggests the action of a massive infall of metal-poor gas in a short phase during the late merger stages, eventually followed by a rapid en- richment. 
+
+* https://arxiv.org/pdf/2306.14456.pdf  
+Rejuvenating Star Formation Activity in an Early-type Dwarf Galaxy, LEDA 1915372, with Accreted HI Gas  
+Sanjaya Paudel ,1, 2 Suk-Jin Yoon ,1, 2 Omkar Bait  
+We report a rare astrophysical phenomenon, in which an early-type dwarf galaxy (dE), LEDA 1915372, is accreting gas from a nearby star-forming dwarf galaxy, MRK 0689, and is rejuvenat- ing star-formation activity at the center. the Hi emission peak deviates from LEDA1915372 toward its optical blue plume, suggesting a tidal origin of ongoing central star formation.
+
+* https://arxiv.org/pdf/2306.16039.pdf  
+Hidden giants in JWST’s PEARLS:
+An ultra-massive z = 4.26 sub-millimeter galaxy that is invisible to HST  
+IAN SMAIL ,1 UGNE ̇ DUDZEVICˇ IU ̄ TE ̇ ,2 MARK GURWELL ,3 GIOVANNI G. FAZIO et al.  
+We present a multi-wavelength analysis using SMA, JCMT, NOEMA, JWST, HST, and SST of two dusty
+strongly star-forming galaxies, 850.1 and 850.2, seen through the massive cluster lens A 1489. These SMA-
+located sources both lie at z = 4.26 and have bright dust continuum emission, but 850.2 is a UV-detected Lyman-
+break galaxy, while 850.1 is undetected at <∼ 2 μm, even with deep JWST/NIRCam observations. Wefindthat850.1isoneofthemostmassiveandhighlyobscured,AV ∼5,galaxies
+known at z > 4 with M∗ ∼ 1011.8 M⊙ (likely forming at z > 6), and 850.2 is one of the least massive and least
+obscured, AV ∼ 1, members of the z > 4 dusty star-forming population.  We suggest that 850.1 is the central galaxy of a group in which 850.2 is a satellite that will likely merge in the near future.
+
 https://arxiv.org/pdf/2306.09502.pdf  
 The Dark Neutral Medium is (Mostly) Molecular Hydrogen  
 H. Liszt1 and M. Gerin2  
