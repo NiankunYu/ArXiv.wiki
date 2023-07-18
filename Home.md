@@ -2,6 +2,32 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.07
+* https://arxiv.org/pdf/2307.07078.pdf. 
+NEUTRALUNIVERSEMACHINE: An Empirical Model for the Evolution of H I and H2 Gas in the Universe  
+HONG GUO ,1 JING WANG ,2 MICHAEL G. JONES ,3 AND PETER BEHROOZI. 
+We propose a new empirical model NEUTRALUNIVERSEMACHINE for the evolution of H I and H2 gas along with dark matter halos based on the UNIVERSEMACHINE catalog.
+
+https://arxiv.org/pdf/2307.07141.pdf. 
+Ultra-Diffuse Galaxies (UDGs) with Hyper Suprime-Cam I: Revised Catalog of Coma Cluster UDGs∗  
+Jose Miguel G. Bautista,1 Jin Koda,1 Masafumi Yagi,2 Yutaka Komiyama,2, 3, 4 and Hitomi Yamanoi. 
+The HSC observations covered the whole Coma cluster up to the virial radius and beyond (an area twice larger than the previous studies) and doubled the numbers of UDGs (reff,r ≥ 1.5 kpc) and sub-UDGs (1.0 ≤ reff,r < 1.5 kpc) to 774 and 729 respectively.  
+
+https://arxiv.org/pdf/2307.06368.pdf.  
+Metallicity beats sSFR: The connection between superluminous supernova host galaxy environments and the importance of metallicity for their production. 
+Cressida Cleland,1★ Sean L. McGee,1 Matt Nicholl. 
+We analyse 33 Type I superluminous supernovae (SLSNe) taken from ZTF’s Bright Transient Survey to investigate the local
+environments of their host galaxies. Thus, our measurement of the environmental density of SLSN host galaxies appears to break the degeneracy between low-metallicity or high-sSFR as the driver for SLSN hosts and provides evidence that the most constraining factor on SLSN production is low-metallicity.  
+
+https://arxiv.org/pdf/2307.06087.pdf. 
+Star formation efficiency and AGN feedback in narrow-line Seyfert 1 galaxies with fast X-ray nuclear winds. 
+Q. Salomé1,2, Y. Krongold3, A. L. Longinotti3, M. Bischetti et al.  
+We present the first systematic study of the molecular gas and star formation efficiency in a sample of ten narrow-line Seyfert 1 galaxies selected to have X-ray Ultra Fast Outflows and, therefore, to potentially show AGN feedback effects. fitting the multi-band spectral energy distributions with the CIGALE code. we found a promising correlation between the star formation efficiency and the Eddington ratio, as well as a tentative correlation with the AGN luminosity. The role played by the AGN activity in the regulation of star formation within the host galaxies of our sample remains uncertain. Nevertheless, we can conclude that quenching by the AGN activity is minor and that star formation will likely stop in a short time due to gas exhaustion by the current starburst episode.
+
+https://arxiv.org/pdf/2307.06308.pdf  
+The Spatial and Emission Properties of the Large [O III] Emission Nebula Near M31  
+Robert A. Fesen,1 Stefan Kimeswenger,2, 3 J. Michael Shull,4 Marcel Drechsler,5 Xavier Strottner et al.
+Drechsler et al. (2023) reported the unexpected discovery of a 1.5◦ long [O III] emission nebula 1.2◦ southeast of the M31 nucleus. Here we present additional images of this large emission structure, called SDSO, along with radial velocity and flux measurements from low-dispersion spectra. We discuss SDSO as a possible unrecognized supernova remnant, a large and unusually nearby planetary nebula, a stellar bow shock nebula, or an interaction of M31’s outer halo gas with high-velocity circumgalactic gas.  
+
 * https://arxiv.org/pdf/2307.02527.pdf  
 The AMIGA sample of isolated galaxies XIV. Disc breaks and interactions through ultra-deep optical imaging  
 P. M. Sánchez-Alarcón1, 2,⋆, J. Román1, 2, 3, 4,⋆⋆, J. H. Knapen et al.  
