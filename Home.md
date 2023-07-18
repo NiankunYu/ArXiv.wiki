@@ -2,7 +2,7 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.07
-* https://arxiv.org/pdf/2307.07078.pdf. 
+* https://arxiv.org/pdf/2307.07078.pdf.  
 NEUTRALUNIVERSEMACHINE: An Empirical Model for the Evolution of H I and H2 Gas in the Universe  
 HONG GUO ,1 JING WANG ,2 MICHAEL G. JONES ,3 AND PETER BEHROOZI. 
 We propose a new empirical model NEUTRALUNIVERSEMACHINE for the evolution of H I and H2 gas along with dark matter halos based on the UNIVERSEMACHINE catalog.
