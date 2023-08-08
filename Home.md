@@ -23,6 +23,16 @@ Turgay Caglar,1 Michael J. Koss,2, 3 Leonard Burtscher,1 Benny Trakhtenbrot et a
 Velocity dispersion (both the CaT and the CaH+K +Mgi spectral complexes) and black hole mass for 173 ultra-hard X-ray selected low-redshift Type 1 AGNs. The slopes of M_BH - sigma_* relations are significantly shallower than that of literature —> sample selection: broad-line, low-redshift AGNs. BLR extinction plays an essential role in single-epoch (SE, or virial) M_BH  estimates.
 
 # 2023.07
+https://arxiv.org/pdf/2307.14209.pdf  
+Minor merger growth in action:
+JWST detects faint blue companions around massive quiescent galaxies at 0.5 ≤ z ≤ 3  
+Katherine A. Suess,1, 2 Christina C. Williams,3 Brant Robertson et al.  
+Here, we report the discovery of a large population of low-mass companions within 35 kpc of known logM∗/M⊙ ≳ 10.5 quiescent galaxies at 0.5 ≤ z ≤ 3. The accretion of these tiny companions is likely to drive evolution in the color gradients and stellar population properties of the host galaxies. Our results suggest that the well-established “minor merger growth” model for quiescent galaxies extends down to very low mass ratios of ≲1:100, and demonstrates the power of JWST to constrain both the spatially-resolved properties of massive galaxies and the properties of low-mass companions beyond the local universe.
+
+https://arxiv.org/pdf/2307.13739.pdf  
+IMPROVED GALEX UV PHOTOMETRY FOR 700,000 SDSS GALAXIES  
+Chandler Osborne,1 Samir Salim,1 Me ́de ́ric Boquien,2 Mark Dickinson,3 and Ste ́phane Arnouts. 
+
 * https://arxiv.org/pdf/2307.07078.pdf.  
 NEUTRALUNIVERSEMACHINE: An Empirical Model for the Evolution of H I and H2 Gas in the Universe  
 HONG GUO ,1 JING WANG ,2 MICHAEL G. JONES ,3 AND PETER BEHROOZI. 
