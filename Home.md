@@ -23,6 +23,24 @@ Turgay Caglar,1 Michael J. Koss,2, 3 Leonard Burtscher,1 Benny Trakhtenbrot et a
 Velocity dispersion (both the CaT and the CaH+K +Mgi spectral complexes) and black hole mass for 173 ultra-hard X-ray selected low-redshift Type 1 AGNs. The slopes of M_BH - sigma_* relations are significantly shallower than that of literature —> sample selection: broad-line, low-redshift AGNs. BLR extinction plays an essential role in single-epoch (SE, or virial) M_BH  estimates.
 
 # 2023.07
+https://arxiv.org/pdf/2307.10435.pdf  
+The co-evolution of strong AGN and central galaxies in different environments  
+V. M. Sampaio,1,2★ A. Aragón-Salamanca,1 M. R. Merrifield1, R. R. de Carvalho,2 S. Zhou,1 I. Ferreras  
+Stellar mass plays an important role in this morphological transformation: while low mass systems tend to emerge from the green valley with an elliptical morphology (T-Type ∼ −2.5 ± 0.7), their high-mass counterparts maintain a spiral morphology deeper into the red sequence. 
+
+https://arxiv.org/pdf/2307.09513.pdf  
+Probing the Conditions for the H i-to-H2 Transition in the Interstellar Medium  
+Gyueun Park,1, 2 Min-Young Lee,1, 2 Shmuel Bialy,3 Blakesley Burkhart,4, 5 et al.  
+
+https://arxiv.org/pdf/2307.09521.pdf  
+Flare, Warp, Satellite, and Truncation: the ultra-thin galaxy UGC 11859  
+Luis Ossa-Fuentes,1, 2 Alejandro S. Borlaff,3, 4, 5 John E. Beckman,6, 7 Pamela M. Marcum,3 and Michael N. Fanelli  
+ We analyzed the structure of the apparently isolated edge-on ultra-thin galaxy UGC 11859 to look for the presence of distortions. We find that UGC 11859’s disk displays a significant gravitational distortion. A warp is clearly detected on one side of the disk, and the galactic plane on both sides of the centre shows increasing scale height with increasing galactocentric radius, indicating the presence of a flare in the stellar distribution.
+
+https://arxiv.org/pdf/2307.11202.pdf  
+Searching in H i for Massive Low Surface Brightness Galaxies: Samples from HyperLeda and the UGC
+K. O’Neil,1 Stephan E. Schneider,2 W. van Driel,3, 4 G. Liu,2 T. Joseph,5, 6 A. C. Schwortz,2, 7 and Z. Butcher
+
 https://arxiv.org/pdf/2307.14209.pdf  
 Minor merger growth in action:
 JWST detects faint blue companions around massive quiescent galaxies at 0.5 ≤ z ≤ 3  
