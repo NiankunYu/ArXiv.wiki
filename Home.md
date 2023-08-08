@@ -1,6 +1,27 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
+# 2023.08
+https://arxiv.org/pdf/2308.01128.pdf  
+Merger-induced star formation in low-metallicity dwarf galaxy NGC 4809/4810  
+Yulong Gao1, 2, Qiusheng Gu1, 2, Guilin Liu3, 4, Hongxin Zhang3, 4, Yong Shi1, 2, Jing Dou1, 2, Xiangdong Li1, 2 and Xu Kong3, 4, 5  
+We identify approximately 112 star-forming knots scattered among the two galaxies, where the gas-phase metallicity distri- bution is inhomogeneous and mixing with metal-poor and metal-rich ionized gas. Star-forming knots at the interacting region show lower metallicity, the highest star formation rates (SFRs) and SFR to resolved main-sequence-relation (rMSR) ratios.  Our study suggests that the merging stage of two dwarf galaxies can induce starburst activities at the interaction areas, despite the metal-deficient environment. 
+
+https://arxiv.org/pdf/2308.01230.pdf  
+JADES. The diverse population of infant Black Holes at 4<z<11: merging, tiny, poor, but mighty  
+Roberto Maiolino1, 2, 3,⋆, Jan Scholtz1, 2, Emma Curtis-Lake4, Stefano Carniani et al.  
+We present 12 new AGN at 4<z<7 in the JADES survey (in addition to the previously identified AGN in GN-z11 at z=10.6) revealed through the detection of a Broad Line Region as seen in the Balmer emission lines.  These BHs at z∼4-11 are over-massive relative to their host galaxies stellar masses when compared to the local MBH − Mstar relation. However, we find that these early BH tend to be more consistent with the local relation between MBH and velocity dispersion, as well as between MBH and dynamical mass, suggesting that these are more fundamental and universal relations. On the BPT excitation-diagnostic diagram these AGN are located in the region that is that is locally occupied by star-forming galaxies, implying that they would be missed by the standard classification techniques if they did not display broad lines.
+
+https://arxiv.org/pdf/2308.01577.pdf  
+Neutral atomic and molecular clouds and star formation in the outer Carina arm  
+Geumsook Park (박금숙),1, 2 Bon-Chul Koo,3, 4 Kee-Tae Kim,1 and Bruce Elmegreen5  
+Nine CO- bright H i superclouds are associated with H ii regions, indicating ongoing star formation. We confirm the regular spacing of Hi superclouds along the spiral arm, which is likely due to some underlying physical process, such as gravitational instabilities. We observe a strong spatial correlation between H ii regions and MCs, with some offsets between MCs and local H i column density peaks.
+
+https://arxiv.org/pdf/2308.01800.pdf 
+BASS XXXV. The MBH − σ⋆ Relation of 105-Month Swift-BAT Type 1 AGNs  
+Turgay Caglar,1 Michael J. Koss,2, 3 Leonard Burtscher,1 Benny Trakhtenbrot et al.  
+Velocity dispersion (both the CaT and the CaH+K +Mgi spectral complexes) and black hole mass for 173 ultra-hard X-ray selected low-redshift Type 1 AGNs. The slopes of M_BH - sigma_* relations are significantly shallower than that of literature —> sample selection: broad-line, low-redshift AGNs. BLR extinction plays an essential role in single-epoch (SE, or virial) M_BH  estimates.
+
 # 2023.07
 * https://arxiv.org/pdf/2307.07078.pdf.  
 NEUTRALUNIVERSEMACHINE: An Empirical Model for the Evolution of H I and H2 Gas in the Universe  
