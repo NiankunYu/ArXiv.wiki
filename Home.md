@@ -2,6 +2,21 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.08
+https://arxiv.org/pdf/2308.06750.pdf  
+CO-CHANGES I: IRAM 30m CO Observations of Molecular Gas in the Sombrero Galaxy  
+Yan Jiang,1, 2 Jiang-Tao Li,1 Yu Gao,3, 4 Joel N. Bregman,5 Li Ji  
+We present IRAM 30m observations of the CO lines in the Sombrero galaxy (NGC 4594), the most massive spiral at d ≲ 30 Mpc. The total extrapolated molecular gas mass of the galaxy is MH2 ≈ 4 × 108 M⊙. The measured maximum CO gas rotation velocity of ≈ 379 km s−1 suggests that NGC 4594 locates in a dark matter halo with a mass M200 ≳ 1013 M⊙. 
+
+https://arxiv.org/pdf/2308.05795.pdf  
+Massive and Multiphase Gas Outflow in a Quenching Galaxy at z = 2.445  
+Sirio Belli1, Minjung Park2, Rebecca L. Davies et al.  
+Using deep spectroscopy from JWST, here we show the presence of an outflow of neutral and ionized gas in a massive galaxy observed during the rapid quenching of its star formation, at a redshift of z=2.445. The outflowing mass is mostly in the neutral phase, and the mass outflow rate is larger than the residual star formation rate, indicating that the gas ejection is likely to have a strong impact on the evolution of the galaxy.
+
+https://arxiv.org/pdf/2308.05146.pdf  
+WISDOM Project – XVII. Beam-by-beam Properties of the Molecular Gas in Early-type Galaxies  
+Thomas G. Williams,1,2★ Martin Bureau,1 Timothy A. Davis,3 Michele Cappellari  et al.  
+Comparing the internal turbulent pressure (𝑃turb) to the pressure required for dynamic equilibrium (𝑃DE), the ratio 𝑃turb/𝑃DE is significantly less than unity in all galaxies, indicating that the gas is not in dynamic equilibrium and is strongly compressed, in apparent contradiction to the virial parameters. 
+
 https://arxiv.org/pdf/2308.03913.pdf  
 Composite Bulges – III. A Study of Nuclear Star Clusters in Nearby Spiral Galaxies  
 Aishwarya Ashok,1 Anil Seth,1 Peter Erwin,2, 3 Victor P. Debattista,4 Adriana de Lorenzo-Ca ́ceres,5 Dmitri A. Gadotti, et al.  
