@@ -2,6 +2,17 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.08
+https://arxiv.org/pdf/2308.03913.pdf  
+Composite Bulges – III. A Study of Nuclear Star Clusters in Nearby Spiral Galaxies  
+Aishwarya Ashok,1 Anil Seth,1 Peter Erwin,2, 3 Victor P. Debattista,4 Adriana de Lorenzo-Ca ́ceres,5 Dmitri A. Gadotti, et al.  
+We present photometric and morphological analyses of nuclear star clusters (NSCs) – very dense, massive star clusters present in the central regions of most galaxies – in a sample of 33 massive disk galaxies within 20 Mpc, part of the “Composite Bulges Survey.” We clearly identify nuclear star clusters in nearly 80% of our galaxies, putting a lower limit on the nucleation fraction in these galaxies that is higher than previous estimates. We find that the NSCs in our massive disk galaxies are consistent with previous NSC mass-NSC radius and Galaxy Mass-NSC Mass relations.
+![](https://github.com/NiankunYu/ArXiv/blob/main/NuclearStarCluster-host.jpg)
+
+https://arxiv.org/pdf/2308.04108.pdf  
+NGC 2992: The interplay between the multiphase disk, wind and radio bubbles  
+M.V. Zanchettin1, 2, C. Feruglio2, 3, M. Massardi4, A. Lapi1, 3, 4, 5, M. Bischetti et al.  
+We present an analysis of the gas kinematics in NGC 2992, based on VLT/MUSE, ALMA and VLA data, aimed at characterising the disk, the wind and their interplay in the cold molecular and warm ionised phases. NGC 2992 is a changing look Seyfert known to host both a nuclear Ultra Fast Outflow, and an AGN driven kpc-scale ionised wind.  We detect a clumpy ionised wind in both Hβ , [O III], Hα , and [N II], distributed in two wide opening angle ionisation cones reaching scales of 7 kpc (40 arcsec). We found a fast, clumpy ionised wind traced by [O III] within a wide opening angle bi-conical configuration, extending from the nucleus out to 7 kpc, with velocity exceeding 1000 km s−1in central 600 pc region.   
+
 https://arxiv.org/pdf/2308.01128.pdf  
 Merger-induced star formation in low-metallicity dwarf galaxy NGC 4809/4810  
 Yulong Gao1, 2, Qiusheng Gu1, 2, Guilin Liu3, 4, Hongxin Zhang3, 4, Yong Shi1, 2, Jing Dou1, 2, Xiangdong Li1, 2 and Xu Kong3, 4, 5  
