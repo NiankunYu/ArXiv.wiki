@@ -2,6 +2,19 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.08
+* https://arxiv.org/pdf/2308.09093.pdf  
+The haloes and environments of nearby galaxies (HERON) – III. A 45 kpc spiral structure in the GLSB galaxy UGC 4599  
+Aleksandr V. Mosenkov,1,2★ R. Michael Rich,3 Michael Fusco,4 Julia Kennefick et al.   
+UGC 4599, is usually classified as an early-type galaxy surrounded by a blue ring making it a potential Hoag’s Object analog. 
+We detect an extremely faint outer disk with an extrapolated central surface brightness of 𝜇0,d (𝑟) = 25.5 mag arcsec−2 down to 31 mag arcsec−2 and a scale length of 15 kpc. 
+The spiral arms are detected out to ∼ 45 kpc in radius and the faint disk continues to ∼ 70 kpc: FUV, NUV, u, H I. 
+The pseudobulge and disk properties of UGC 4599 significantly differ from those of Hoag’s Object and of normal galaxies, pointing toward a GLSB galaxy nature and filamentary accretion of gas to generate its outer disk. 
+
+https://arxiv.org/pdf/2308.10732.pdf  
+A Search for Gas-Rich Dwarf Galaxies in the Local Universe with ALFALFA and the WIYN One Degree Imager  
+Katherine L. Rhode,1 Nicholas J. Smith,1 William F. Janesh,2 John J. Salzer, et al.  
+We present results from an optical search for Local Group dwarf galaxy candidates associated with the Ultra-Compact High Velocity Clouds (UCHVCs) discovered by the ALFALFA neutral hydrogen survey. We observed 26 UCHVCs with the WIYN 3.5-m telescope and One Degree Imager (ODI) in two broadband filters and searched the images for resolved stars with properties that match those of stars in typical dwarf galaxies at distances <2.5 Mpc. We identify one promising dwarf galaxy candidate at a distance of ∼570 kpc associated with the UCHVC AGC 268071, and five other candidates that may deserve additional follow-up.
+
 https://arxiv.org/pdf/2308.06750.pdf  
 CO-CHANGES I: IRAM 30m CO Observations of Molecular Gas in the Sombrero Galaxy  
 Yan Jiang,1, 2 Jiang-Tao Li,1 Yu Gao,3, 4 Joel N. Bregman,5 Li Ji  
