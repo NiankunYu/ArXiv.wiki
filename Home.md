@@ -2,6 +2,45 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.08
+https://arxiv.org/pdf/2308.13889.pdf  
+HI in Molecular Clouds: Irradiation by FUV plus Cosmic Rays  
+Amiel Sternberg,1, 2, 3 Shmuel Bialy,4 and Alon Gurman5  
+the production of atomic hydrogen (HI) via FUV photodissociation at the boundaries of dense interstellar molecular (H2) clouds, to also include the effects of penetrating (low-energy) cosmic-rays for the growth of the total HI column densities. For most Galactic GMCs and conditions, FUV photodissociation dominates over cosmic-ray ionization for the production of the HI column densities. Furthermore, the cosmic-rays do not affect the HI-to-H2 transition points.
+
+* https://arxiv.org/pdf/2308.13312.pdf  
+HI 21cm observations and dynamical modelling of the thinnest galaxy: FGC 2366  
+K. Aditya1 ⋆, Arunima Banerjee1 †, Peter Kamphuis2, Aleksandr Mosenkov3,4, Dmitry Makarov 5 Sviatoslav Borisov5,6,7  
+ We present Giant Me- trewave Radio Telescope (GMRT) HI 21cm radio-synthesis observations of FGC 2366, the thinnest galaxy known with a/b = 21.6. Employing the 3-D tilted-ring modelling using Fully Automated TiRiFiC (FAT), we determine the structure and kinematics of the HI gas disc, obtaining an asymptotic rotational velocity equal to 100 kms−1and a total HI mass equal to 109M⊙.
+
+* https://arxiv.org/pdf/2308.10943.pdf  
+VERTICO VII: Environmental quenching caused by suppression of molecular gas content and star formation efficiency in Virgo Cluster galaxies  
+Toby Brown ,1 Ian D. Roberts,2 Mallory Thorp,3 Sara L. Ellison, et al.  
+We study how environment regulates the star formation cycle of 33 Virgo Cluster satellite galaxies on 720 parsec scales. H i-poor cluster galaxies have reduced star formation rate (SFR) surface densities with respect to both Hi-normal cluster and field galaxies (∼ 0.5 dex), suggesting that mechanisms regulating the global Hi content are responsible for quenching local star formation. We observe systematically elevated SFRs that are driven by increased molecular gas surface densities at fixed stellar mass surface density in the outskirts of early-stage RPS galaxies, while SFE remains unchanged with respect to the field sample.  the quenching is caused by a simultaneous reduction in molecular gas surface densities and SFE at fixed stellar mass surface density.
+
+https://arxiv.org/pdf/2308.11618.pdf
+The Panchromatic Hubble Andromeda Treasury: Triangulum Extended Region (PHATTER). V. The Structure of M33 in Resolved Stellar Populations  
+Adam Smercina ,1 Julianne J. Dalcanton ,2, 1 Benjamin F. Williams et al.  
+We present a detailed analysis of the the structure of the Local Group flocculent spiral galaxy M33, including bar, spiral, rotation curve, and drak matter/energy fraction. We estimate a bar extent of ∼1kpc. The two spiral arms are asymmetric in orientation and strength, and likely represent the innermost impact of the recent tidal interaction responsible for M33’s warp at larger scales.  
+
+https://arxiv.org/pdf/2308.10992.pdf  
+The Baryonic Content of Galaxies Mapped by MaNGA and the Gas Around Them  
+Viacheslav V. Klimenko,1 Varsha Kulkarni,1 David A. Wake,2 Suraj Poudel,3 , ∗ Matthew A. Bershady,4, 5, 6 Celine Pe ́roux,7, 8 and Britt Lundgren2 
+We analyze the cool gas in and around 14 nearby galaxies (at z<0.1) mapped with the SDSS-IV MaNGA survey by measuring absorption lines produced by gas in spectra of background quasars/AGN at impact parameters of 0-25 effective radii from the galaxy center. Our data offer the first detailed comparisons of CGM properties (kinematics and metallicity) with extrapolations of detailed galaxy maps from integral field spectroscopy; similar studies for larger samples are needed to more fully understand how galaxies interact with their CGM.
+
+https://arxiv.org/pdf/2308.11803.pdf   
+GMC Collisions As Triggers of Star Formation. IX. Chemical Evolution  
+Chia-Jung Hsu,1 Jonathan C. Tan,1,2 Jonathan Holdship,3,4 Duo, Xu,2 Serena Viti,3,4 Benjamin Wu,5
+and Brandt Gaches1  
+Collisions between giant molecular clouds (GMCs) have been proposed as a mechanism to trigger massive star and star cluster formation. 
+
+https://arxiv.org/pdf/2308.12347.pdf  
+The MeerKAT Absorption Line Survey (MALS) data release I: Stokes I image catalogs at 1 – 1.4 GHz  
+P. P. Deka ,1 N. Gupta ,1 P. Jagannathan ,2 S. Sekhar et al.  
+The MeerKAT Absorption Line Survey (MALS) has observed 391 telescope pointings at L-band (900
+– 1670MHz) at δ ≲ +20◦. We present radio continuum images and a catalog of 495,325 (240,321)
+radio sources detected at a signal-to-noise ratio (SNR) >5 over an area of 2289 deg2 (1132 deg2) at
+1006 MHz (1381 MHz). The MALS catalogs and images are publicly available at https://mals.iucaa.in.
+
 * https://arxiv.org/pdf/2308.09093.pdf  
 The haloes and environments of nearby galaxies (HERON) – III. A 45 kpc spiral structure in the GLSB galaxy UGC 4599  
 Aleksandr V. Mosenkov,1,2★ R. Michael Rich,3 Michael Fusco,4 Julia Kennefick et al.   
