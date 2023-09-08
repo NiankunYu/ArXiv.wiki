@@ -2,6 +2,35 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.08
+* https://arxiv.org/pdf/2308.15534.pdf  
+DES J024008.08-551047.5: A New Member to the Family of Polar Ring Galaxies  
+Akhil Krishna R⋆, Sreeja S Kartha, Blesson Mathew, Ujjwal Krishnan, Savithri H Ezhikode, Robin Thomas  
+We observed that the ring component extends three times more than the host galaxy and shows a distinct color separation, being bluer than the host. The results showed DJ0240 had a remarkably low nring value of 0.13, supporting the galaxy’s classification as a PRG. Hence, we suggest that the ring galaxy DJ0240 is a highly promising candidate for inclusion in the family of PRGs. （感觉啥也没讲呀）
+
+https://arxiv.org/pdf/2308.15537.pdf  
+What drives the wheels of evolution in NGC 1512? A UVIT study  
+T. Robin1⋆, Sreeja S Kartha1, Ujjwal Krishnan1, Kanak Saha2, Viral Parekh3, Koshy George4, Blesson Mathew1  
+The ongoing interaction between barred-spiral galaxy NGC 1512 and its satellite NGC 1510 offers an opportunity to investigate how galactic interactions and the presence of a galactic bar influence the evolution of NGC 1512. We identified and characterized 175 star-forming regions in the UVIT FUV image of NGC 1512 and correlated with the neutral hydrogen (Hi) distribution. the galactic bar may have played an active role in the redistribution of gas and quenching of star formation inside identified bar region. Hence, we suggest that both the secular and environmental factors might be influencing the evolution of NGC 1512.
+
+* https://arxiv.org/pdf/2308.16152.pdf  
+A FUV and optical study of star formation in closely interacting galaxies: star forming rings, tidal arms and nuclear outflows  
+Jyoti Yadav,1,2⋆ Mousumi Das,1 Sudhanshu Barway1 Francoise Combes3  
+We present a study of the morphology of star formation and the associated nuclear activity in a sample of 8 closely interacting southern galaxies, which are in different stages of interaction, starting with nearly merged nuclei that have one prominent bulge to more widely spaced interacting galaxies. Most of our sample galaxies are gas-rich and show evidence of recent, massive star formation in tidal tails, rings and spiral arms. This is evident from their FUV and Hα emissions, which trace young, massive star-forming regions.
+
+* https://arxiv.org/pdf/2308.15134.pdf 
+Evidence for a large off-centered galactic outflow and its connection to the extraplanar diffuse ionized gas in IC 1553  
+L. Dirks1, R.-J. Dettmar1, 2, 3, D. J. Bomans1, 2, 3, P. Kamphuis1, and U. Schilling1  
+We analyze a MUSE optical integral field spectrum of the star-forming edge-on galaxy IC 1553 in order to study its extraplanar diffuse ionized gas (eDIG) and the processes shaping its disk-halo interface. eDIG scale height has a maximum value of approximately 1.0 kpc and decreases roughly linearly with the radial distance from the galactic center in projection. The ionization state of the eDIG is not consistent with a pure photoionization scenario and instead requires a significant contribution from shock ionization. 
+
+* https://arxiv.org/pdf/2308.14791.pdf  
+The morphological transformation of ram pressure stripped galaxies: a pathway from late to early galaxy types  
+A. Marasco,1 ★ B. M. Poggianti,1 J. Fritz,2 A. Werle,1 B. Vulcani,1 A. Moretti,1 M. Gullieuszik,1 A. Kulier,1  
+we use a sample of 91 galaxies with MUSE data from the GASP program and of their spatially resolved SF history derived with the spectral modelling software sinopsis. The initial galaxy population dominated by blue-cloud spirals (∼ 90%) evolves into a mixed population mostly composed by red-sequence spirals (50 − 55%) and lenticulars (∼ 40%). The morphology transformation is completed after just 1.5 − 3.5 Gyr, proceeding faster in more efficient quenching scenarios.
+
+https://arxiv.org/pdf/2308.14793.pdf  
+IllustrisTNG in the HSC-SSP: image data release and the major role of mini mergers as drivers of asymmetry and star formation
+Connor Bottrell,1,2,3★ Hassen M. Yesuf,1,4 Gergö Popping,5 Kiyoaki Christopher Omori,6 Shenli Tang et al.
+
 https://arxiv.org/pdf/2308.13889.pdf  
 HI in Molecular Clouds: Irradiation by FUV plus Cosmic Rays  
 Amiel Sternberg,1, 2, 3 Shmuel Bialy,4 and Alon Gurman5  
