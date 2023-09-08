@@ -1,6 +1,33 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
+# 2023.09
+https://arxiv.org/pdf/2309.02498.pdf  
+Complex AGN feedback in the Teacup galaxy⋆
+A powerful ionised galactic outflow, jet-ISM interaction, and evidence for AGN-triggered star formation in a giant bubble  
+G. Venturi1, 2, 3,⋆⋆, E. Treister1, C. Finlez1, G. D’Ago5, 6, F. Bauer et al.
+We detect a velocity dispersion enhancement (≳300 km/s) elongated over several kiloparsecs perpendicular to the radio jet, the active galactic nucleus (AGN) ionisation lobes, and the fast outflow, similar to what is found in other galaxies hosting compact, low-power jets, indicating that the jet strongly perturbs the host ISM during its passage.
+
+https://arxiv.org/pdf/2309.01135.pdf  
+Face-on Map of the Molecular Disc and 3-kpc Expanding Ring of the Galaxy based on a High-Accuracy Rotation Curve  
+Yoshiaki Sofue  
+Even if the RC is sufficiently accurate, non-circular motion such as with the 3 kpc expanding ring introduces significant artifacts in the resulting face-on-map, as long as a circular rotation is assumed. 
+
+* https://arxiv.org/pdf/2309.01890.pdf  
+FAST discovery of a fast neutral hydrogen outflow  
+Renzhi Su,1, 2, 3, 4 Minfeng Gu,2 S. J. Curran,5 Elizabeth K. Mahony et al.  
+In this letter, we report the discovery of a fast neutral hydrogen outflow in SDSS J145239.38+062738.0, a merging radio galaxy containing an optical type I active galactic nuclei (AGN). The outflow exhibits a blueshifted veloc- ity likely up to ∼ −1000 km s−1 with respect to the systemic velocity of the host galaxy with an absorp- tion strength of ∼ −0.6 mJy beam−1 corresponding to an optical depth of 0.002 at v = −500 km s−1. Plausible drivers of the outflow include the star bursts, the AGN radiation, and the radio jet, the last of which is considered the most likely culprit according to the kinematics. 
+
+* https://arxiv.org/pdf/2309.01268.pdf  
+Timescale of Stellar Feedback-Driven Turbulence in the ISM: A Deep Dive into UGC 4305  
+Laura Congreve Hunter ,1 Liese van Zee,1 Kristen B. W. McQuinn ,2 Roger E. Cohen,2 Madison Markham,3, 1 and Andrew E. Dolphin4, 5  
+To determine the timescales over which stellar feedback drives turbulence in the ISM, we performed a spatially resolved, multi-wavelength study of the nearby star-forming dwarf galaxy UGC 4305 (aka Holmberg II).  The strongest correlation identified at the 400 pc scale is between measures of HI turbulence and star formation 70-140 Myr ago.
+
+https://arxiv.org/pdf/2309.00449.pdf 
+The evolution of the cold gas fraction in nearby clusters ram-pressure stripped galaxies  
+Alessia Moretti,1 Paolo Serra,2 Cecilia Bacchini,1 Rosita Paladino,3 Mpati Ramatsoku,4, 5, 2 Bianca M. Poggianti,1 Benedetta Vulcani,1 Tirna Deb,6 Marco Gullieuszik,1 Jacopo Fritz,7 and Anna Wolter8
+we analyze a sample of sixteen galaxies belonging to clusters at redshift ∼ 0.05 showing evidence of an asymmetric HI morphology (based on MeerKAT observations) with and without a star forming tail. most galaxies with a star forming tail the H2 global content is enhanced with respect to undisturbed field galaxies with similar stellar masses, suggesting an evolutionary path driven by the ram-pressure stripping. As galaxies enter into the clusters their HI is displaced but also partially converted into H2, so that they are H2 enriched when they pass close to the pericenter
+
 # 2023.08
 * https://arxiv.org/pdf/2308.15534.pdf  
 DES J024008.08-551047.5: A New Member to the Family of Polar Ring Galaxies  
