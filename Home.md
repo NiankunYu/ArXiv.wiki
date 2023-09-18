@@ -2,6 +2,20 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.09
+https://arxiv.org/pdf/2309.05332.pdf  
+Gas-phase metallicity of local AGN in the GASP and MaNGA surveys: the role of ram-pressure stripping  
+Giorgia Peluso ,1, 2 Mario Radovich ,1 Alessia Moretti ,1 Matilde Mingozzi and et al.  
+we further explore the impact of RPS on the AGN activity by estimating the gas-phase metallicity of nuclear regions and the mass-metallicity relation of galaxies at z ≤ 0.07 and with stellar masses logM∗/M⊙ ≥ 9.0, either experiencing RPS or not. To measure oxygen abundances, we exploit Integral Field Spectroscopy data from the GASP and MaNGA surveys, photoionization models generated with the code Cloudy and the code Nebulabayes to compare models and observations. We find that the distributions of metallicity and [O III] λ5007 luminosity of galaxies undergoing RPS are similar to the ones of undisturbed galaxies. Independently of the RPS, we do not find a correlation between stellar mass and AGN metallicity in the mass range logM∗/M⊙ ≥ 10.4. 
+
+https://arxiv.org/pdf/2309.04467.pdf  
+A search for faint resolved galaxies beyond the Milky Way in DES Year 6: A new faint, diffuse dwarf satellite of NGC 55  
+M. McNanna,1 K. Bechtol,1 S. Mau,2, 3 E. O. Nadler,4, 5 J. Medoff and et al.   
+We report results from a systematic wide-area search for faint dwarf galaxies at heliocentric distances
+from 0.3 to 2Mpc using the full six years of data from the Dark Energy Survey (DES). We find no new field dwarfs in the
+DES footprint, but we report the discovery of one high-significance candidate dwarf galaxy at a dis-
+tance of 2.2+0.05 Mpc, a potential satellite of the Local Volume galaxy NGC 55, separated by 47 arcmin −0.12
+(physical separation as small as 30kpc).  
+
 https://arxiv.org/pdf/2309.02498.pdf  
 Complex AGN feedback in the Teacup galaxy⋆
 A powerful ionised galactic outflow, jet-ISM interaction, and evidence for AGN-triggered star formation in a giant bubble  
