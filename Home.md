@@ -22,18 +22,18 @@ WALLABY Pilot Survey: the Potential Polar Ring Galaxies NGC 4632 and NGC 6156
 N. Deg,1⋆ R. Palleske2, K. Spekkens1,2, J. Wang and et al.  
 We report on the discovery of two potential polar ring galaxies (PRGs)-- NGC 4632 and NGC 6156 -- in the WAL- LABY Pilot Data Release 1. We used the iDaVIE virtual reality software to separate the anomalous gas from the galactic gas and find that the anomalous gas comprises ∼ 50% of the total H i content of both systems. We have generated plau- sible 3D kinematic models for each galaxy assuming that the rings are circular and inclined at 90◦ to the galaxy bodies. These models show that the data are consistent with PRGs, but do not definitively prove that the galaxies are PRGs.
 
-https://arxiv.org/pdf/2309.04854.pdf  
-I Rich but Low Star Formation galaxies in MaNGA: Physical Properties and Comparison to Control Samples  
+* https://arxiv.org/pdf/2309.04854.pdf  
+H I Rich but Low Star Formation galaxies in MaNGA: Physical Properties and Comparison to Control Samples  
 Anubhav Sharma,1★ Karen L. Masters,1 David V. Stark,1,2 James Garland,1 Niv Drory3
 and Anne-Marie Weijmans4.  
 We make use of HI-MaNGA to construct a sample of (83) unusual neutral hydrogen (HI, 21cm) rich galaxies which have low Star Formation Rates (SFRs). We construct two stellar mass-matched control samples: HI rich galaxies with typical SFR (High SF Control) and HI poor galaxies with low SFR (Low HI Control). We find evidence for recent external accretion of gas in some galaxies (via high counter-rotating fractions), along with some evidence for AGN feedback (from a high cLIER and/or red geyser fraction), and bar quenching (via an enhanced strong bar fraction). Some galaxies in the sample are consistent with simply having their HI in a high angular momentum, large radius, low density disc. We conclude that no single physical process can explain all HI rich, low SFR galaxies.
 
-https://arxiv.org/pdf/2309.05332.pdf  
+* https://arxiv.org/pdf/2309.05332.pdf  
 Gas-phase metallicity of local AGN in the GASP and MaNGA surveys: the role of ram-pressure stripping  
 Giorgia Peluso ,1, 2 Mario Radovich ,1 Alessia Moretti ,1 Matilde Mingozzi and et al.  
 we further explore the impact of RPS on the AGN activity by estimating the gas-phase metallicity of nuclear regions and the mass-metallicity relation of galaxies at z ≤ 0.07 and with stellar masses logM∗/M⊙ ≥ 9.0, either experiencing RPS or not. To measure oxygen abundances, we exploit Integral Field Spectroscopy data from the GASP and MaNGA surveys, photoionization models generated with the code Cloudy and the code Nebulabayes to compare models and observations. We find that the distributions of metallicity and [O III] λ5007 luminosity of galaxies undergoing RPS are similar to the ones of undisturbed galaxies. Independently of the RPS, we do not find a correlation between stellar mass and AGN metallicity in the mass range logM∗/M⊙ ≥ 10.4. 
 
-https://arxiv.org/pdf/2309.04467.pdf  
+* https://arxiv.org/pdf/2309.04467.pdf  
 A search for faint resolved galaxies beyond the Milky Way in DES Year 6: A new faint, diffuse dwarf satellite of NGC 55  
 M. McNanna,1 K. Bechtol,1 S. Mau,2, 3 E. O. Nadler,4, 5 J. Medoff and et al.   
 We report results from a systematic wide-area search for faint dwarf galaxies at heliocentric distances
