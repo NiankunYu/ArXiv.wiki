@@ -2,6 +2,38 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.09
+* https://arxiv.org/pdf/2309.10267.pdf  
+Star Clusters in Tidal Debris  
+Michael Rodruck,1,2⋆ Jane Charlton,1 Sanchayeeta Borthakur,3 Aparna Chitre,4 Patrick R. Durrell,5 Debra Elmegreen et al. 
+We survey 12 tidal tails across seven merging systems, deriving ages and masses for 425 star cluster candidates (SCCs). Many objects in tidal tails show signs of line emission in colour-colour diagrams, indicating young ages < 10 Myr. Cluster radii of gravitationally bound objects, as determined using calculations from Portegies Zwart et al. (2010), fall in the range of 2 – 32 pc, with a median value of 7 pc. We do not see a relation between age and radius, or mass and radius. 
+
+* https://arxiv.org/pdf/2309.10358.pdf   
+Cold gas in the heart of Perseus A  
+Raffaella Morganti1, 2, Suma Murthy3, Tom Oosterloo1, 2, Jay Blanchard4, Claire Cook5, Zsolt Paragi3, Monica Orienti6, Hiroshi Nagai7, 8, Robert Schulz  
+We present new Karl G. Jansky Very Large Array (JVLA) and Very Long Baseline Array (VLBA) observations that traced the H i in the central region of 3C 84 (Perseus A). This radio source is hosted by the bright cluster galaxy NGC 1275 in the centre of the iconic Perseus cluster. With the JVLA, we detected very broad (FWHM ∼500 km s−1 ) H i absorption at arcsecond resolution (∼300 pc) that is centred at the systemic velocity of NGC 1275 against the bright radio continuum, suggesting that the detected gas is very close to the supermassive black hole (SMBH). 
+
+https://arxiv.org/pdf/2309.10777.pdf
+The Kinematic Structure of Magnetically Aligned HI Filaments
+Doyeon A. Kim,1★ S. E. Clark,2,3 M. E. Putman,1 and Larry Li1
+We extract three-dimensional filamentary structures using fil3d from the Galactic Arecibo L-Band Feed Array HI (GALFA-HI) survey 21-cm emission data.  Based on the mean velocity, we identify a population of local and intermediate velocity cloud (IVC) filaments. We find the orientations of the local (but not the IVC) HI filaments are aligned with the magnetic field orientations inferred from Planck 353 GHz polarized dust emission. GALFA-HI的结果发现HI和磁场的方向是一致的。
+
+* https://arxiv.org/pdf/2309.09046.pdf  
+Starbursts driven by central gas compaction  
+Elia Cenci1 ⋆, Robert Feldmann1 , Jindra Gensior1 , Jorge Moreno2,3 , Luigi Bassini1 , Mauro
+Bernardini1  
+We analyse a large sample of SB galaxies and a mass- and redshift-matched sample of control galaxies, drawn from the FIREbox cosmological volume at z = 0 − 1. We find that SB galaxies have both larger molecular gas fractions and shorter molecular depletion times than control galaxies, but similar total gas masses.  Control galaxies evolve towards the SB regime by gas compaction in their central regions, over timescales of ∼ 70 Myr, accompanied by an increase in the fraction of ultra-dense and molecular gas.
+
+https://arxiv.org/pdf/2309.09293.pdf  
+Star formation in CALIFA survey perturbed galaxies. III. Stellar & ionized-gas kinematic distributions  
+A. Morales-Vargas ID 1⋆, J. P. Torres-Papaqui ID 2, F. F. Rosales-Ortega ID 3, M. Chow-Mart ́ınez ID 4, R. A. Ortega-Minakata ID 5, A. C. Robleto-Oru ́s ID 6
+& the CALIFA survey Collaboration  
+We obtain the kinematic distributions of stars (synthetic model line absorption) and ionized gas (Hα line emission) for star-forming regions residing in CALIFA survey tidally perturbed (perturbed) and non-tidally perturbed (control) galaxies. Unlike the well-known trend in strongly interacting systems, the stellar and ionized-gas motions are not disturbed by the influence of close companions.
+
+https://arxiv.org/pdf/2309.09585.pdf。
+A MUSE/VLT spatially resolved study of the emission structure of Green Pea galaxies  
+A. Arroyo-Polonio1, J. Iglesias-Páramo1,2, C. Kehrig1, J.M. Vílchez1, R. Amorín3,4, I. Breda1, E. Pérez-Montero1, B. Pérez-Díaz1 and M. Hayes5  
+In this work, we performed an integral field spectroscopic (IFS) study for a set of 24 GPs to investigate the interplay between its ionized interstellar medium (ISM) and the massive star formation that these galaxies present.
+
 https://arxiv.org/pdf/2309.08403.pdf  
 The stratification of ISM properties in the edge-on galaxy NGC 891 revealed by NIKA2  
 S. Katsioli1, 2,⋆, E. M. Xilouris1, C. Kramer3, R. Adam4, P. Ade5, H. Ajeddig and et al.  
