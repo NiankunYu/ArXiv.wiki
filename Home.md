@@ -2,6 +2,16 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.09
+* https://arxiv.org/pdf/2309.11799.pdf  
+WALLABY Pre-Pilot Survey: Ultra-Diffuse Galaxies in the Eridanus Supergroup  
+B. -Q. For,1,2★ K. Spekkens,3 L. Staveley-Smith,1,2 K. Bekki, et al.  
+ We narrow down to 78 SMUDGes UDG candidates within the maximum radial extents of the Eridanus subgroups for this study. Most SMUDGes UDGs candidates in this study have effective radii smaller than 1.5 kpc and thus fail to meet the defining size threshold. We only find one H i detection, which we classify as a low-surface-brightness dwarf.
+
+https://arxiv.org/pdf/2309.11574.pdf  
+A COMPARISON BETWEEN THE MORPHOLOGIES AND STRUCTURES OF DWARF GALAXIES WITH AND WITHOUT ACTIVE MASSIVE BLACK HOLES  
+Seth J. Kimbrell, Amy E. Reines, Jenny E. Greene, and Marla Geha  
+We study the morphologies and structures of 57 dwarf galaxies that are representative of the general population of dwarf galaxies, and compare their demographics to a sample of dwarf galaxies hosting optically-selected AGNs. The AGN hosts almost always have a detectable (pseudo)bulge, while a large fraction of the non-AGN hosts are pure disk galaxies with no detectable (pseudo)bulge. Central point sources of light consistent with nuclear star clusters are detected in many of the non-AGN hosts.
+
 * https://arxiv.org/pdf/2309.10267.pdf  
 Star Clusters in Tidal Debris  
 Michael Rodruck,1,2⋆ Jane Charlton,1 Sanchayeeta Borthakur,3 Aparna Chitre,4 Patrick R. Durrell,5 Debra Elmegreen et al. 
