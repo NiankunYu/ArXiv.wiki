@@ -2,6 +2,26 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.09
+https://browse.arxiv.org/pdf/2309.14093.pdf  
+Nuclear rings are the inner edge of a gap around the Lindblad Resonance  
+Mattia C. Sormani,1★ Emanuele Sobacchi,2 and Jason L. Sanders3  
+Gaseous nuclear rings are large-scale coherent structures commonly found at the centres of barred galaxies. We propose that they are an accumulation of gas at the inner edge of an extensive gap that forms around the Inner Lindblad Resonance (ILR). 
+
+https://browse.arxiv.org/pdf/2309.13351.pdf  
+New insights in the bubble wall of NGC 3324: intertwined sub-structures and a bipolar morphology uncovered by JWST  
+L. K. Dewangan,1 A. K. Maity,1, 2 Y. D. Mayya,3 N. K. Bhadari,1, 2 Suman Bhattacharyya,4 Saurabh Sharma,5 and Gourav Banerjee4  
+We report the discovery of intertwined/entangled sub-structures towards the bubble wall of NGC 3324 below a physical scale of 4500 AU, which is the sharp edge/ionization front/elongated structure traced at the interface between the H ii region and the molecular cloud. --> the origin of these structures by “thin-shell” instability
+
+https://browse.arxiv.org/pdf/2309.12395.pdf. 
+MaNGA DynPop – V. The dark-matter fraction versus stellar velocity dispersion relation and initial mass function variations: dynamical models and full spectrum fitting of integral-field spectroscopy. 
+Shengdong Lu 1★, Kai Zhu 2,3,4, Michele Cappellari 5, Ran Li 2,3,4, Shude Mao 1, Dandan Xu1. 
+ We employ two techniques to estimate 𝑓DM: (i) Jeans Anisotropic Modelling (JAM), which performs dark matter decomposition based on the stellar kinematics and (ii) comparing the total dynamical mass-to-light ratios (𝑀/𝐿)JAM and the (𝑀∗/𝐿)SPS from Stellar Population Synthesis (SPS). --> increasing 𝑓DM with decreasing 𝜎e, for lg(𝜎e/km s−1) ≲ 2.1 and very low 𝑓DM at larger 𝜎e.
+
+https://browse.arxiv.org/pdf/2309.12730.pdf  
+The [CII] 158 μm emission line as a gas mass tracer in high redshift quiescent galaxies  
+C. D’Eugenio1, 2, E. Daddi3, D. Liu4, and R. Gobat5  
+we propose overcoming this impasse by using the carbon [CII] 158 μm emission line to systematically probe the gaseous budget of unlensed QGs at z>2.8. So far predominantly used for star-forming galaxies, this emission line is the best choice to probe the gas budget of spectroscopically confirmed QGs at z > 3, reaching 2-4 and 13-30 times deeper than dust continuum (ALMA band 7) and CO(2-1)/(1-0) (Very Large Array (VLA) K-Kα bands), respectively, at fixed integration time.
+
 https://browse.arxiv.org/pdf/2309.12394.pdf  
 Bridging the gap in the mass-size relation of compact galaxies with MaNGA  
 P. Grèbol-Tomàs1,2 ⋆ , A. Ferré-Mateu2,3, H. Domínguez-Sánchez4  
