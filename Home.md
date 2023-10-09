@@ -2,6 +2,13 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.09
+https://browse.arxiv.org/pdf/2309.12394.pdf  
+Bridging the gap in the mass-size relation of compact galaxies with MaNGA  
+P. Grèbol-Tomàs1,2 ⋆ , A. Ferré-Mateu2,3, H. Domínguez-Sánchez4  
+We present the analysis of the full MaNGA DR17 sample to characterize its population of compact galaxies. We select compact galaxies in the MaNGA DR17 sample according to their effective radius (Re) and stellar mass. 37 galaxies fulfill our selection criteria in the bridging region between cEs and CMGs. We derive their kinematics and stellar population parameters from the stacked spectra at 1 Re using a full spectral fitting routine.
+<img width="752" alt="image" src="https://github.com/NiankunYu/ArXiv/assets/109138113/46203519-5ada-4dfb-94d2-14f405a66c86">
+
+
 * https://arxiv.org/pdf/2309.11799.pdf  
 WALLABY Pre-Pilot Survey: Ultra-Diffuse Galaxies in the Eridanus Supergroup  
 B. -Q. For,1,2★ K. Spekkens,3 L. Staveley-Smith,1,2 K. Bekki, et al.  
