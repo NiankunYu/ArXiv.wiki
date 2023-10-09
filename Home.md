@@ -1,7 +1,51 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
+# 2023.10
+https://arxiv.org/pdf/2310.02202.pdf
+Hi content of selected mid-infrared bright, starburst blue compact dwarf galaxies
+Yogesh Chandola1,2,3⋆, Di Li1,4,5†, Chao-Wei Tsai1,6,7‡, Guodong Li and et al.
+We report measurements of Hi content in 11 nearby, actively star-forming, blue com- pact dwarf galaxies (BCDs) from 21 cm observations with the Arecibo telescope. We analyze our new detections in the context of previous Hi observations of 218 dwarf irregulars (dIs) and BCDs in the literature. The MHI- M∗ relation resulting from our observations confirms the dominating fraction of Hi gas among baryons in galaxies with lower stellar masses. The high sSFR for the BCDs in the Arecibo observed sample is mainly due to their high atomic gas star formation efficiency (SFE) or low τHI.
+
+* https://arxiv.org/pdf/2310.00584.pdf
+Unravelling the Post-Collision Properties of the Cartwheel Galaxy: A MUSE Exploration of its Bar and Inner Region
+Chayan Mondal1,⋆ and Sudhanshu Barway2
+The observed nature of intensity, V, and σ profiles altogether support the existence of a stellar bar as earlier revealed from near-infrared (NIR) Ks band imaging. A weak correlation between V/σ and h3 is found within the bar radius, providing more kinematic evidence for a stellar bar which survived the drop-through collision.
+
+SRG/eROSITA catalogue of X-ray active SDSS dwarf galaxies  
+S.D. Bykov1,2★, M.R. Gilfanov3,2 & R.A. Sunyaev3,2  
+We present a sample of 99 dwarf galaxies (𝑀∗ < 109.5𝑀⊙) with X-ray activity in their central regions. From their position on the BPT diagram, the majority of X-ray active dwarfs are identified as star-forming galaxies. However, for 82 objects their X-ray luminosity cannot be explained by collective emission of X-ray binaries, rendering them strong candidates for dwarf galaxies with an active accreting black hole in their centre. 
+
+* https://arxiv.org/pdf/2309.17440.pdf  
+Investigating the Drivers of Electron Temperature Variations in HII Regions with Keck-KCWI and VLT-MUSE  
+Ryan J. Rickards Vaught ,1 Karin M. Sandstrom ,2 Francesco Belfiore and et al.  
+We present electron temperatures (Te) measured using the optical auroral lines ([N II]λ5756, [O II]λλ7320,7330, [S II]λλ4069, 4076, [O III]λ4363, and [S III]λ6312) for a sample of H ii regions in seven nearby galaxies. the temperatures from [O II] and [S II] are likely over- estimated due to the presence of electron density inhomogeneities in H ii regions. 
+
+https://arxiv.org/pdf/2309.16832.pdf  
+ALMA Lensing Cluster Survey: average dust, gas, and star formation properties of cluster and field galaxies from stacking analysis  
+Guerrero, Andrea1★, Nagar, Neil1, Kohno, Kotaro2,3, Fujimoto, Seiji and et al.  
+We develop new tools for continuum and spectral stacking of ALMA data, and apply these to the ALMA Lensing Cluster Survey (ALCS). We derive average dust masses, gas masses and star formation rates (SFR) from the stacked observed 260 GHz continuum of 3402 individually undetected star-forming galaxies, of which 1450 are cluster galaxies and 1952 field galaxies, over three redshift and stellar mass bins (over 𝑧 = 0–1.6 and log 𝑀∗[𝑀⊙] = 8–11.7), and derive the average molecular gas content by stacking the emission line spectra in a SFR-selected subsample.
+
 # 2023.09
+https://arxiv.org/pdf/2309.15948.pdf
+The ALMA Reionization Era Bright Emission Line Survey The molecular gas content of galaxies at z ∼ 7
+M. Aravena1, K. Heintz2, 3, M. Dessauges-Zavadsky4, P. Oesch2, 3, 4, H. Algera and et al.
+We find substantial amounts of molecular
+gas (∼ 1010.5 M⊙) comparable to those found in lower redshift galaxies for similar stellar masses (∼ 1010 M⊙). The REBELS galaxies
+appear to follow the standard scaling relations of molecular gas to stellar mass ratio (μmol) and gas depletion timescale (tdep) with
+distance to the star-forming main-sequence expected from extrapolations of z ∼ 1 − 4 observations. --> the baryonic content of these galaxies is gas-phase dominated and little evolution from z ∼ 7 to 4. 
+
+https://browse.arxiv.org/pdf/2309.15720.pdf
+Identification of a transition from stochastic to secular star formation around z = 9 with JWST.
+L. Ciesla1,⋆, D. Elbaz2, O. Ilbert1, V. Buat3, B. Magnelli2, D. Narayanan4,5, E. Daddi2, C. Go ́mez-Guijarro2, and R. Arango-Toro1.
+we aim at characterising the SFH variability of early galaxies as a function of their stellar mass and redshift.  This dynamical approach of the relation between the SFR and stellar mass allows us to show that, at z > 9, 87% of massive galaxies, (log(M∗/M⊙) ≳9), have SFR gradients consistent with a stochastic star-formation activity during the last 100 Myr, while this fraction drops to 15% at z < 7. On the other hand, we see an increasing fraction of galaxies with a star-formation activity following a common stream on the SFR-M∗ plane with cosmic time, indicating that a secular mode of star-formation is emerging. 
+
+https://browse.arxiv.org/pdf/2309.15148.pdf  
+The star formation histories of quiescent ultra-diffuse galaxies and their dependence on environment and globular cluster richness  
+Anna Ferré-Mateu1,2,3★, Jonah S. Gannon3,4, Duncan A. Forbes3,4, Maria Luisa Buzzo3,4,
+Aaron J. Romanowsky5,6 and Jean P. Brodie3,4 
+We derive the stellar population parameters of 11 quiescent ultra-diffuse galaxies (UDGs) from Keck/KCWI data. We supplement these with 14 literature UDGs, creating the largest spectroscopic sample of UDGs to date (25). UDGs that formed on very short timescales have elevated [Mg/Fe] abundance ratios, whereas those forming over extended periods present lower values. a small fraction of UDGs could be ‘failed-galaxies’
+
 * https://browse.arxiv.org/pdf/2309.14830.pdf  
 GALAXY CRUISE: Spiral and ring classifications  
 for 700K bright galaxies at z=0.01–0.3  
