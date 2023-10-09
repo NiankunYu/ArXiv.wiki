@@ -2,6 +2,18 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.09
+* https://browse.arxiv.org/pdf/2309.14830.pdf  
+GALAXY CRUISE: Spiral and ring classifications  
+for 700K bright galaxies at z=0.01–0.3  
+Rhythm SHIMAKAWA1,2, Masayuki TANAKA3, Kei ITO4 and Makoto ANDO4  
+This paper presents a morphology classification catalog of spiral and ring features of 687,859 magnitude-limited galaxies at z = 0.01–0.3 (r < 20 mag) based on the Third Public Data Release of the Hyper Suprime-Cam Subaru Strategic Program.  The number of spiral and ring galaxies contain 385,449 and 33,993 sources, respectively, which constitute 56% and 5% of the sample. Additionally, we confirm that most spiral galaxies are located on the star-forming main sequence, whereas ring galaxies preferentially reside in the green valley at stellar mass of 1010.5–1011 solar mass. Furthermore, decreasing fractions of spiral and ring galaxies are ob- served toward the centers of the galaxy clusters.  
+<img width="1215" alt="image" src="https://github.com/NiankunYu/ArXiv/assets/109138113/dbadf482-e92b-43c3-8653-ba84c370ba4a">
+
+https://browse.arxiv.org/pdf/2309.14710.pdf
+GALAXY CRUISE: Deep Insights into Interacting Galaxies in the Local Universe∗
+Masayuki Tanaka1,2, Michitaro Koike1, Sei’ichiro Naito1, Junko Shibata1 and et al.
+We have launched a community science project, GALAXY CRUISE, in 2019 and collected over 2 million indepen- dent classifications of 20,686 galaxies at z < 0.2. We show that there is a clear sign of enhanced activities of super massive black holes and star formation in interacting galaxies compared to those in isolated galaxies. The enhancement seems particularly strong for galaxies undergoing violent merger.
+
 https://browse.arxiv.org/pdf/2309.14093.pdf  
 Nuclear rings are the inner edge of a gap around the Lindblad Resonance  
 Mattia C. Sormani,1★ Emanuele Sobacchi,2 and Jason L. Sanders3  
