@@ -2,6 +2,31 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on the interests of myself.
 ★★: quite important and have read carefully
 # 2023.10
+https://arxiv.org/pdf/2310.06614.pdf
+tellar and AGN Feedback Probed with Outflows in JWST Galaxies at z = 3 − 9: Implications of Frequent Nearly-Spherical Galactic Fountains
+YiXu,1,2 MasamiOuchi,3,1,4,5 KimihikoNakajima,3 YuichiHarikane,1 YukiIsobe,1,6 YoshiakiOno,1 HiroyaUmeda,1,6 andYechiZhang1,2,5
+We identify 30 out of the 130 galaxies with broad components of FWHM∼ 200−700 km s−1 in the emission lines of Hα and [Oiii] that trace ionized outflows, and find no excesses from the star-formation main sequence. The large fraction of galaxies with outflows (30% with high resolution data) provides constraints on outflow parameters, suggesting a wide opening angle of ≳ 45 deg and a large duty-cycle of ≳ 30%, which gives a picture of more frequent and spherical outflows in high-z galaxies.
+
+* https://arxiv.org/pdf/2310.06501.pdf
+A sensitive, high-resolution, wide-field IRAM NOEMA CO(1-0) survey of the very nearby spiral galaxy IC 342
+Miguel Querejeta1, Jérôme Pety2, 3, Andreas Schruba4, Adam K. Leroy5, Cinthya N. Herrera and et al.
+We present a new wide-field 10.75 × 10.75 arcmin2 (≈ 11 × 11 kpc2 ), high-resolution (θ = 3.6′′ ≈ 60 pc) NOEMA CO (1−0) survey of the very nearby (d = 3.45 Mpc) spiral galaxy IC 342. The survey spans out to about 1.5 effective radii and covers most of the region where molecular gas dominates the cold interstellar medium. We speculate that bar-driven gas inflow could explain the large gas concentration in the central kiloparsec and the buildup of the massive nuclear star cluster. 
+
+* https://arxiv.org/pdf/2310.05206.pdf
+COALAS II. Extended molecular gas reservoirs are common in a distant, forming galaxy cluster
+Z. Chen1,2,3,4★, H. Dannerbauer2,3,, M. D. Lehnert5, B. H. C. Emonts6, Q. Gu, and et al.
+This paper presents the results of 475 hours of interferometric observations with the Australia Telescope Compact Array towards the Spiderweb protocluster at 𝑧 = 2.16. we have identified 14 robust and 7 tentative candidates that exhibit large extended molecular gas reservoirs. These extended reservoirs are defined as having sizes greater than 40 kpc or super-galactic scale. This result suggests a high frequency of extended gas reservoirs, comprising at least 30% of our CO-selected sample. The large gas reservoirs in the Spiderweb protocluster are a potential source of the intracluster medium seen in low redshift Virgo- or Coma-like galaxy clusters.
+
+* https://arxiv.org/pdf/2310.05496.pdf
+A resolved study of the inner regions of nearby galaxies with an excess of young massive stars: missing link in the AGN-starburst connection?
+Guinevere Kauffmann1⋆, Iker Milla ́n-Irigoyen2, Paul Crowther3, Claudia Maraston4
+We have selected galaxies with very high levels of Hα emission (EQW(Hα)>700  ̊A.) in their central regions from the final data release of the MaNGA survey. By comparing stacked spectra covering these regions with stacked spectra covering normal starburst regions.  1) Clear signatures of excess Wolf Rayet stars are found in half of the Hα excess regions, 2)Galaxy regions containing excess Wolf Rayet stars are more often associated with the presence of high-ionization emission lines characteristic of accreting black holes. 3) Regions of the galaxy with excess Wolf Rayet stars are located where the interstellar medium has larger ionized gas turbulent velocities and higher neutral gas overdensities.
+
+https://arxiv.org/pdf/2310.04382.pdf  
+Supernova Remnants in the Irregular Galaxy NGC 4449  
+P. Frank Winkler,1, 2 Knox S. Long,2, 3, 4 and William P. Blair2, 5  
+We have carried out an optical imaging and spectroscopic survey in an attempt to identify these SNRs. Using narrow-band interference-filter images, we first identified 49 objects that have elevated [S II]:Hα ratios compared to nearby H II regions. Using Gemini-N and GMOS, we then obtained high-resolution spectra of 30 of these SNR candidates, 25 of which have [S II]:Hα ratios greater than 0.5.
+
 https://arxiv.org/pdf/2310.02202.pdf
 Hi content of selected mid-infrared bright, starburst blue compact dwarf galaxies
 Yogesh Chandola1,2,3⋆, Di Li1,4,5†, Chao-Wei Tsai1,6,7‡, Guodong Li and et al.
