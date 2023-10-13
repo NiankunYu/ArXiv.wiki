@@ -1,7 +1,23 @@
 Welcome to the ArXiv wiki!
-Post on interesting papers daily, mainly focusing on the interests of myself.
+Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2023.10
+https://arxiv.org/pdf/2310.06928.pdf  
+Unraveling the Complex Structure of AGN-driven Outflows. VI. 
+Strong Ionized Outflows in Type 1 AGNs and the Outflow Size–Luminosity Relation  
+Changseok Kim ,1 Jong-Hak Woo ,1, 2 Rongxin Luo ,1, 3 Aeree Chung ,4 Junhyun Baek ,4 Huynh Anh N. Le ,5 and Donghoon Son
+AGN photoionization is dominant in the central region of most targets, and some of them also show ring-like structures of LINER or composite that surround the AGN-dominated center.
+
+https://arxiv.org/pdf/2310.07267.pdf 
+Morphology of star-forming clumps in ram-pressure stripped galaxies as seen by HST  
+Eric Giunchi ,1, 2 Bianca M. Poggianti ,1 Marco Gullieuszik ,1 Alessia Moretti and et al.  
+The catalogs comprise 2406 (323 in the tails) Hα clumps, 3750 (899) UV clumps and 424 tail optical complexes. We find that more than half of the complexes contain no Hα clumps, while most of them contain at least one UV clump. the reciprocal displacement of the different stellar generations increases as a consequence of the velocity gradient caused by ram pressure.
+
+https://arxiv.org/pdf/2310.07163.pdf  
+The Qitai Radio Telescope  
+Na Wang1,2,3*, Qian Xu1,2,3, Jun Ma1,2,4, Zhiyong Liu1,2,3, Qi Liu  
+an elevation of about 1800 m. The QTT is a fully steerable, Gregorian-type telescope with a standard parabolic main reflector of 110 m diameter.  The structural design aims to ultimately allow high-sensitivity observations from 150 MHz up to 115 GHz. 
+
 https://arxiv.org/pdf/2310.06614.pdf
 tellar and AGN Feedback Probed with Outflows in JWST Galaxies at z = 3 − 9: Implications of Frequent Nearly-Spherical Galactic Fountains
 YiXu,1,2 MasamiOuchi,3,1,4,5 KimihikoNakajima,3 YuichiHarikane,1 YukiIsobe,1,6 YoshiakiOno,1 HiroyaUmeda,1,6 andYechiZhang1,2,5
