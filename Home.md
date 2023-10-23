@@ -2,6 +2,27 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2023.10
+https://arxiv.org/pdf/2310.12231.pdf
+An almost dark galaxy with the mass of the Small Magellanic Cloud
+Mireia Montes1, 2, 3, Ignacio Trujillo1, 2, Ananthan Karunakaran4, 5, Raúl Infante-Sainz and et al.
+we present the serendipitous discovery of Nube, an almost dark galaxy with < μV >e∼ 26.7 mag/arcsec2. The galaxy was identified using deep optical imaging from the IAC Stripe82 Legacy Project. Follow-up observations with the 100m Green Bank Telescope strongly suggest that the galaxy is at a distance of 107 Mpc. Ultra-deep multi-band observations with the 10.4m Gran Telescopio Canarias favour an age of ∼ 10 Gyr and a metallicity of [Fe/H]∼ −1.1.
+
+* https://arxiv.org/pdf/2310.11872.pdf
+MUSE observations of the giant low surface brightness galaxy Malin 1: Numerous HII regions, star formation rate, metallicity, and dust attenuation
+Junais1, P. M. Weilbacher2, B. Epinat3, 4, S. Boissier3, G. Galaz5, E. J. Johnston6, T. H. Puzia5, P. Amram2, K. Małek1, 2
+Our observations reveal, for the first time, the presence of strong Hα emission distributed across numerous regions along the extended disk of Malin 1, reaching up to radial distances of ∼100 kpc, indicating recent star formation activity.
+
+https://arxiv.org/pdf/2310.10235.pdf  
+The Quasar Feedback Survey: characterising CO excitation in quasar host galaxies.  
+S. J. Molyneux,1,2★ G. Calistro Rivera,2 C. De Breuck,2 C. M. Harrison, and et al.  
+We observe high 𝑟21 ratios (r21 = L’CO(2−1)/L’CO(1−0)) with a median 𝑟21 = 1.06, similar to local (U)LIRGs (with 𝑟21 ∼ 1) and higher than normal star-forming galaxies (with 𝑟21 ∼ 0.65).  any effects of quasar feedback (e.g. via outflows and radio jets) do not have a significant instantaneous impact on the global molecular gas content and excitation and we suggest that it only occurs on more localised scales.
+<img width="1162" alt="image" src="https://github.com/NiankunYu/ArXiv/assets/109138113/2993c55b-1a1f-4c2c-bdbf-f02406ccef18">
+
+https://arxiv.org/pdf/2310.08925.pdf  
+The dynamical lineage of field ultra-diffuse galaxies  
+Nilanjana Nandi,1 Arunima Banerjee,1, ∗ and Ganesh Narayanan1  
+field UDGs and dIrrs possibly share a common dynamical lineage.
+
 https://arxiv.org/pdf/2310.06928.pdf  
 Unraveling the Complex Structure of AGN-driven Outflows. VI. 
 Strong Ionized Outflows in Type 1 AGNs and the Outflow Size–Luminosity Relation  
