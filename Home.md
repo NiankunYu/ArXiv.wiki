@@ -2,6 +2,22 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2023.10
+https://arxiv.org/pdf/2310.15162.pdf  
+Ionized Gas Extended Over 40 kpc in an Odd Radio Circle Host Galaxy
+Alison L. Coil∗1, Serena Perrotta1, David S. N. Rupke2, Cassandra Lochhaas and et al.
+A new class of extragalactic astronomical sources discovered in 2021, named Odd Radio Circles (ORCs)1, are large rings of faint, diffuse radio continuum emission spanning ∼1 arcminute on the sky. Themorphology,kinematics, and strength of the [O II] emission are consistent with the infall of shock ionized gas near the galaxy, following a larger-scale, outward moving shock driven by a galactic wind. Both the extended optical and radio emission, while observed on very different scales, may therefore result from the same dramatic event.
+
+https://arxiv.org/pdf/2310.16037.pdf  
+Star Formation Efficiency in Nearby Galaxies Revealed with a New CO-to-H2 Conversion Factor Prescription
+Yu-Hsuan Teng ,1 I-Da Chiang Alberto D. Bolatto ,8 Antonio Usero
+,2 Karin M. Sandstrom ,1, 3 Jiayi Sun ,4, 5, 6 Adam K. Leroy and et al.
+our results suggest that the high level of star formation activity in barred centers is not simply due to an increased amount of molecular gas but also an enhanced SFE compared to non-barred centers or disk regions.
+
+https://arxiv.org/pdf/2310.16651.pdf  
+Dwarf Galaxies Show Little ISM Evolution from z ∼ 1 to z ∼ 0: a Spectroscopic Study of Metallicity, Star Formation, and Electron Density  
+John Pharo,1, 2 Yicheng Guo,2 Guillermo Barro Calvo,3 Teja Teppala,2 Fuyan Bian,4 Timothy Carleton,5 Sandra Faber,6 Puragra Guhathakurta,7 and David C. Koo6  
+We construct mass-metallicity relations (MZR) for each calibration method, finding MZRs consistent with other strong-line results at comparable redshift, as well as with z ∼ 0 galaxies.  We find a weak influence of SFR in the fundamental metallicity relation as well, with an SFR coefficient of α = 0.21.
+
 https://arxiv.org/pdf/2310.12231.pdf
 An almost dark galaxy with the mass of the Small Magellanic Cloud
 Mireia Montes1, 2, 3, Ignacio Trujillo1, 2, Ananthan Karunakaran4, 5, Raúl Infante-Sainz and et al.
