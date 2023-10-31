@@ -2,6 +2,26 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2023.10
+https://arxiv.org/pdf/2310.17694.pdf.  
+Where do stars explode in the ISM? – The distribution of dense gas around massive stars and supernova remnants in M33
+Sumit K. Sarbadhicary,1, 2, 3 Jordan Wagner,1, 2, 3 Eric W. Koch,4 Ness Mayker Chen and et al.
+In the well-resolved Local Group spiral M33, we specifically observe the environments of red supergiants (RSGs, progenitors of Type II SNe), Wolf-Rayet stars (WRs, tracing stars >30M⊙, and possibly future stripped-envelope SNe), and supernova remnants (SNRs, locations where SNe have exploded). We find that massive stars evolve not only in dense, molecular-dominated gas (with younger stars in denser gas), but also a substantial fraction (∼45% of WRs; higher for RSGs) evolve in lower-density, atomic-gas-dominated, inter-cloud media. 
+
+https://arxiv.org/pdf/2310.17939.pdf  
+JWST Reveals Widespread AGN-Driven Neutral Gas Outflows in Massive 𝑧 ∼ 2 Galaxies  
+Rebecca L. Davies1,2★, Sirio Belli,3 Minjung Park,4 J. Trevor Mendel,5,2 Benjamin D. Johnson and et al.  
+ We detect excess Na i d absorption (beyond the stellar contribution) in 46% of massive galaxies (log M∗/M⊙ > 10), with similar incidence rates in star- forming and quenching systems. The outflows from the quenching systems (log(sSFR)[yr−1] ≲ -10) have mass loading factors of 4 – 360, and the energy and momentum outflow rates exceed the expected injection rates from supernova explosions, suggesting that these galaxies could possibly be caught in a rapid blowout phase powered by the AGN. Our findings suggest that AGN-driven ejection of cold gas may be a dominant mechanism for fast quenching of star formation at 𝑧 ∼ 2.
+
+https://arxiv.org/pdf/2310.17204.pdf.  
+Cold molecules in H i 21-cm absorbers across redshifts ∼ 0.1 - 4 ⋆  
+F. Combes1 and N. Gupta2   
+We report here the search for CO and other molecules in emission and absorption in front of a sample of 30 targets, comprising 16 associated and 14 intervening H i 21-cm absorbers. The associated H i absorption lines are broad, exhibit multiple components and the molecular absorption generally corresponds to the broader and weaker 21-cm absorption component. This indicates two distinct phases: one near galaxy centers with a larger CO-to-H i abundance ratio, and another with lower molecular abundance in the outer regions of the galaxy. 
+
+https://arxiv.org/pdf/2310.17409.pdf  
+MIGHTEE: multi-wavelength counterparts in the COSMOS field
+I. H. Whittam1,2★, M. Prescott2,3, C. L. Hale4, M .J. Jarvis1,2, I. Heywood1,5,6, Fangxia An and et al.  
+The radio data used in this work covers 0.86 deg2 of the COSMOS field, reaches a thermal noise of 1.7 μJy/beam and contains 6102 radio components. We visually inspect and cross-match the radio sample with optical and near-infrared data from the Hyper Suprime-Cam (HSC) and UltraVISTA surveys.  In the near future, the MIGHTEE survey will be expanded in area to cover a total of ∼20 deg2; thus the combination of automated and visual identification will be critical. 
+
 https://arxiv.org/pdf/2310.15162.pdf  
 Ionized Gas Extended Over 40 kpc in an Odd Radio Circle Host Galaxy
 Alison L. Coil∗1, Serena Perrotta1, David S. N. Rupke2, Cassandra Lochhaas and et al.
