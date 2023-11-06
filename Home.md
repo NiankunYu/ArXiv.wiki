@@ -1,7 +1,22 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
+# 2023.11
+
+
 # 2023.10
+* https://arxiv.org/pdf/2310.18597.pdf  
+Polar-ring galaxies in the Illustris TNG50 simulation  
+Daniil V. Smirnov1 ⋆, Aleksandr V. Mosenkov2, Vladimir P. Reshetnikov1  
+We present a study of PRGs from TNG50 cosmological simulations, focusing on the origin of their polar structures. Based on the synthetic images and baryonic mass distribution, we found 6 galaxies with stellar polar rings. We track two formation paths for the stellar polar rings in our sample: (i) star formation in the accreted gas, (ii) tidal disruption of the satellite’s stellar component. Rings formed during the first scenario are, on average, bluer and younger than ones formed due to the satellite disruption.The formation of a polar structure in some cases can increase the nuclear activity of the central galaxy and/or turn the active nucleus off completely.
+
+* https://arxiv.org/pdf/2310.18407.pdf.  
+Resolved low-J 12CO excitation at 190 parsec resolution across NGC 2903 and NGC 3627.  
+J. S. den Brok,1⋆, A. K. Leroy2, A. Usero3, E. Schinnerer4, E. Rosolowsky5, E. W. Koch1 and et al.   
+The ratios of low-J rotational transitions of 12CO are sensitive to excitation and physical conditions in the molecular gas.  We compare the low-J CO ratios across the disk of two massive, star-forming spiral galaxies NGC 2903 and NGC 3627 to investigate whether and how local environments drive excitation variations at GMC scales.  toward the center, R21, R32, and R31 increase by 35%, 50%, and 66%, respectively compared to their average disk values.
+<img width="502" alt="image" src="https://github.com/NiankunYu/ArXiv/assets/109138113/9e9d3e1b-29ee-4d5d-bd9c-33c4d9f292fb">
+
+
 https://arxiv.org/pdf/2310.17694.pdf.  
 Where do stars explode in the ISM? – The distribution of dense gas around massive stars and supernova remnants in M33
 Sumit K. Sarbadhicary,1, 2, 3 Jordan Wagner,1, 2, 3 Eric W. Koch,4 Ness Mayker Chen and et al.
