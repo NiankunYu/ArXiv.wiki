@@ -2,7 +2,46 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2023.11
+https://arxiv.org/pdf/2311.01904.pdf.   
+ViCTORIA project: The LOFAR-view of environmental effects in Virgo Cluster star-forming galaxies
+H. W. Edler1, I. D. Roberts2, A. Boselli3, 4, F. de Gasperin1, 5, V. Heesen1, M. Brüggen1, A. Ignesti6, and L. Gajovic ́1
+We constructed a sample of 17 RPS galaxies in the Virgo cluster and a statistical control sample of 119 nearby galaxies from the Herschel Reference Survey. We found that Virgo cluster RPS galaxies have radio luminosities that are a factor of 2-3 larger than galaxies in our control sample. The radio excess and the spectral steepening for the RPS sample could be explained by an increased magnetic field strength if the disk-wide radio enhancement is due to projection effects.
 
+https://arxiv.org/pdf/2311.00336.pdf
+MALS discovery of a rare H i 21-cm absorber at z ∼ 1.35: origin of the absorbing gas in powerful AGN
+P. P. Deka 1, N. Gupta 1, H. W. Chen2, S. D. Johnson3, P. Noterdaeme4, 5, F. Combes6, E. Boettcher and et al.
+We report a new, rare detection of H i 21-cm absorption associated with a quasar (only six known at 1 < z < 2) here towards J2339-5523 at zem= 1.3531, discovered through the MeerKAT Absorption Line Survey (MALS). The absorption profile is broad (∼400kms−1),andthepeakisredshiftedby∼200kms−1 fromzem. quasars are primarily tracing the gas in the inner circumnuclear disk and cocoon created by the jet-ISM interaction.
+
+https://arxiv.org/pdf/2311.00025.pdf  
+The Gas Accretion Rate of Galaxies over z ≈ 0 − 1.3  
+ADITYA CHOWDHURY,1 NISSIM KANEKAR,1 AND JAYARAM N. CHENGALUR1  
+ We determine the net gas accretion rate RAcc and the molecular gas formation rate RMol by combining the relations between the stellar mass and the atomic gas mass, the molecular gas mass, and the star-formation rate (SFR) at three epochs, z = 1.3, z = 1.0, and z = 0, with the assumption that galaxies evolve continuously on the star-forming main-sequence. We find that, for all galaxies, RAcc is far lower than the average SFR RSFR at z ≈ 1.3 − 1.0; however, RMol is similar to RSFR during this interval. 
+
+https://arxiv.org/pdf/2311.00407.pdf  
+Resolved Maps of the CO-to-H2 Conversion Factor in 41 Nearby Galaxies  
+I-DA CHIANG (江宜達) ,1 KARIN M. SANDSTROM,2 JÉRÉMY CHASTENET,3 ALBERTO D. BOLATTO,4 ERIC W. KOCH,5
+ADAM K. LEROY,6, 7 JIAYI SUN (孙嘉懿) ,8, 9, 10 YU-HSUAN TENG,11 AND THOMAS G. WILLIAMS12, 13   
+We examine how αCO scales with several physical
+quantities, e.g. star-formation rate (SFR), stellar mass, and interstellar radiation field (ISRF). Among them, the
+strength of the ISRF and the resolved specific SFR have the strongest anti-correlation with spatially resolved
+αCO. No strong correlations are found between galaxy-averaged αCO and galaxy properties. We interpret the decrease in αCO with increasing Σ⋆ as a result of higher velocity dispersion compared to isolated, self-gravitating clouds due to the additional gravitational force from stellar sources, which leads to the reduction of αCO. 
+<img width="1071" alt="image" src="https://github.com/NiankunYu/ArXiv/assets/109138113/a7d80e48-04cd-4231-b4d7-627077c88b60">
+
+
+* https://arxiv.org/pdf/2310.20675.pdf   
+NOEMA reveals the true nature of luminous red JWST z > 10 galaxy candidates  
+R. A. Meyer1,2 , L. Barrufet1 , L. A. Boogaard2 , R. P. Naidu3,4 , P. A. Oesch1, 5 , and F. Walter2  
+The first year of JWST has revealed a surprisingly large number of luminous galaxy candidates beyond z > 10. While some galaxies are already spectroscopically confirmed, there is mounting evidence that a subsample of the candidates with particularly red inferred UV colors are in fact lower redshift contaminants. We present NOEMA Polyfix follow-up observations of four JWST red 1.5-2.0 μm dropouts selected by Yan et al. (2023a) as ultra-high-redshift candidates in the PEARLS field. We model their optical-to-FIR spectral energy distribution (SED) with multiple SED codes, and find that they are not z > 10 galaxies but instead dust-obscured, massive star-forming galaxies at z ∼ 2 − 4.
+
+https://arxiv.org/pdf/2310.20417.pdf  
+Radio-continuum spectra of ram pressure stripped galaxies in the Coma Cluster
+I.D. Roberts1, R.J. van Weeren1, D.V. Lal2, M. Sun3, H. Chen4, A. Ignesti5, M. Brüggen6, N. Lyskova7, 8, T. Venturi9, and M. Yagi10. 
+We used the nearby Coma Cluster as a laboratory in order to probe the impact of ram pressure on star formation as well as to constrain the characteristic timescales and velocities for the stripping of the non-thermal ISM. ram pressure stripped tails in Coma have steep (−2 ≲ α ≲ −1) spectral indices. In a resolved sense, there are gradients in spectral index across the discs of ram pressure stripped galaxies in Coma. These gradients are aligned with the direction of the observed radio tails, with the flattest spectral indices being found on the ‘leading half’. 
+
+https://arxiv.org/pdf/2310.20701.pdf  
+Observing the LMC with APEX: Signatures of large-scale feedback in the molecular clouds of 30 Doradus
+K. Grishunin1, A. Weiss1, D. Colombo1, 2, M. Chevance3, 4, C.-H. R. Chen1, R. Güsten and et al.
+The intense star formation region 30 Doradus, which is located in the Large Magellanic Cloud (LMC), is a unique target for detailed investigation of stellar feedback. compared with the rest of the observed molecular clouds in the LMC disc, those in 30 Doradus show the highest areal number density; they are spatially more clustered, move faster with respect to each other and feature larger linewidths. In parallel, we do not find statistically significant differences in such properties as the CO-line luminosity, size, and virial mass between the clouds of 30 Doradus and the rest of the observed field. signatures of gas dispersal and fragmentation due to high-energy large-scale feedback.
 
 # 2023.10
 * https://arxiv.org/pdf/2310.18597.pdf  
