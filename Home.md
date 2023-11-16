@@ -2,6 +2,38 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2023.11
+https://arxiv.org/pdf/2311.05679.pdf
+The magnetised and thermally unstable tails of jellyfish galaxies  
+Martin Sparre1,2★, Christoph Pfrommer2, Ewald Puchwein2  
+ we use the arepo code to perform magnetohydrodynamical windtunnel simulations of a jellyfish galaxy experiencing ram-pressure stripping by interacting with an ICM wind. the magnetic field is aligned with the jellyfish tails. gas in the tail is very fragmentative, which is a prediction of shattering due to radiative cooling.
+
+https://arxiv.org/pdf/2311.05832.pdf  
+Dynamically cold disks in the early Universe: myth or reality?
+M. Kohandel1★ , A. Pallottini1 , A. Ferrara1 , A. Zanella2 , F. Rizzo3, 4 , S. Carniani1  
+We use 3218 galaxies from the serra suite of zoom-in simulations, with 8 ≤ log (𝑀★/𝑀⊙) ≤ 10.3 and SFR ≤ 128 M⊙/yr, within 4 ≤ 𝑧 ≤ 9 range. Our simulations predict the existence of dynamically cold disks in the early Universe. However, different tracers are sensitive to different kinematic properties. While [C II] effectively traces the thin, gaseous disk of galaxies, H𝛼 includes the contribution from ionized gas beyond the disk region.
+
+https://arxiv.org/pdf/2311.04964.pdf
+The Surprising Lack of Effect from Stellar Feedback on the Gas Stripping Rate from Massive Jellyfish Galaxies
+Nina Akerman,1,2★ Stephanie Tonnesen,3 Bianca Maria Poggianti,1 Rory Smith,4 Antonino Marasco,1
+Andrea Kulier,1 Ancla Müller,5 and Benedetta Vulcani,1  
+stellar feedback has no direct effect on the stripping process
+
+https://arxiv.org/pdf/2311.03453.pdf
+Quasar Feedback Survey: molecular gas affected by central outflows and by ∼10 kpc radio lobes reveal dual feedback effects in ‘radio quiet’ quasars
+A. Girdhar,1,2,3 ★ C. M. Harrison,1 † V. Mainieri,3 R. Fernández Aranda,4,5,3 D. M. Alexander and et al.  
+. In two targets, we observe extended molecular gas structures beyond the central disks, containing 9 – 53 % of the total molecular gas mass. These structures tend to be elongated, extending from the core, and wrap-around (or along) the radio lobes.  moderate-power jets can have a direct (but modest) impact on molecular gas on small scales, through direct jet-cloud interactions. Then, on larger scales, jet-cocoons can push gas aside. Both processes could contribute to the long-term regulation of star formation.
+
+https://arxiv.org/pdf/2311.02152.pdf
+Gas and star formation in satellites of Milky Way analogs
+Michael G. Jones ,1 David J. Sand ,1 Ananthan Karunakaran ,2, 3, 4 Kristine Spekkens and et al.
+We have imaged the entirety of eight (plus one partial) Milky Way-like satellite systems, a total of 42 (45) satellites, from the Satellites Around Galactic Analogs (SAGA) II catalog in both Hα and H i with the Canada-France-Hawaii Telescope and the Jansky Very Large Array.  currently undergoing ram pressure stripping (RPS),  a clear suppression of gas fraction (MHI/M∗) with decreasing (projected) satellite–host separation;
+
+https://arxiv.org/pdf/2311.02230.pdf
+The first ground-based detection of the 752 GHz water line in local ultra-luminous infrared galaxies using APEX-SEPIA
+Daysi Quinatoa,1★ Chentao Yang,2 Edo Ibar,1 Elizabeth Humphreys and et al.
+While exploring the correlation between the p-H2O(211–202) and the total infrared luminosity, our galaxies are found to follow the trend at the bright end of the local ULIRG’s distribution. 
+<img width="650" alt="image" src="https://github.com/NiankunYu/ArXiv/assets/109138113/2c2f6346-f9d6-4b32-abf8-b403276ab26d">
+
 https://arxiv.org/pdf/2311.01904.pdf.   
 ViCTORIA project: The LOFAR-view of environmental effects in Virgo Cluster star-forming galaxies
 H. W. Edler1, I. D. Roberts2, A. Boselli3, 4, F. de Gasperin1, 5, V. Heesen1, M. Brüggen1, A. Ignesti6, and L. Gajovic ́1
