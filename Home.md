@@ -2,6 +2,31 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2023.11
+https://arxiv.org/pdf/2311.07653.pdf  
+Black holes regulate cold gas accretion in massive galaxies  
+Tao Wang1,2, Ke Xu1,2, Yuxuan Wu1,2, Yong Shi1,2, David Elbaz3, Luis C. Ho4,5, Zhi-Yu Zhang1,2, Qiusheng Gu1,2, Yijun Wang1,2, Chenggang Shu6, Feng Yuan7, Xiaoyang Xia8 & Kai Wang4  
+we reveal that the atomic hydrogen content ( 𝑓HI = 𝑀HI/𝑀★)
+is tightly and anti-correlated with black hole mass (𝑀BH) with 𝑓HI ∝ 𝑀−𝛼 (𝛼 ∼ 0.5 − 0.6). BH
+This correlation is valid across five orders of magnitude in 𝑀BH. These findings provide critical evidence for how the accumulated energy from BH accretion impacts galaxy-wide ISM, representing a crucial step forward in our understanding on the role of BHs in regulating the growth and quenching of massive galaxies.
+<img width="891" alt="image" src="https://github.com/NiankunYu/ArXiv/assets/109138113/9d29e2d8-8604-4987-aa93-36d144a47a7e">
+
+
+https://arxiv.org/pdf/2311.06583.pdf
+Star formation history of the post-collisional Cartwheel galaxy using Astrosat/UVIT FUV images
+Y. D. Mayya⋆1 ID, Sudhanshu Barway2 ID, V. M. A. G ́omez-Gonz ́alez3 ID,J. Zaragoza-Cardiel1,4,5
+We present the results obtained by analysing new Astrosat/UVIT far ultraviolet (FUV) image of the collisional-ring galaxy Cartwheel. The FUV emission is principally associated with the star-forming outer ring, with no UV detection from the nucleus and inner ring. We find that the ring regions contain stellar populations of wide range of ages, with the bulk of the FUV emission coming from non-ionizing stars, formed over the last 20 to 150 Myr, that are ∼25 times more massive than the ionizing populations. The presence of populations of a wide range of ages in the ring suggests that the stars formed in the wave in the past were dragged along it to the current position of the ring.
+
+https://arxiv.org/pdf/2311.07240.pdf
+The H i-rich Ultra-diffuse Galaxies follow the Extended Schmidt Law
+Sai Zhai,1,2 Yong Shi,1,2 ★ Zhi-Yu Zhang,1,2 Jun-Zhi Wang,3,4 Yu Gao, 5,6 Qiusheng Gu, 1,2 Tao Wang, 1,2 Kaiyi Du, 1,2 Xiaoling Yu, 7,1,2 and Xin Li 1,2
+ HUDGs follow the tight correlation between
+the hydrostatic pressure in the galaxy mid-plane and the quantity on the x-axis (log(Σ0.5 Σ )) of the extended Schmidt law.
+
+https://arxiv.org/pdf/2301.04149.pdf   
+[CII] 158 𝜇m emission as an indicator of galaxy star formation rate
+Lichen Liang1,2★ , Robert Feldmann2 , Norman Murray1,3 , Desika Narayanan and et al.
+In this work, we study the 𝐿[CII]-SFR relation of galaxies using a sample of 𝑧 = 0 − 8 galaxies with 𝑀∗ ≈ 107 − 5 × 1011 𝑀⊙ extracted from cosmological volume and zoom-in simulations from the Feedback in Realistic Environments(FIRE)project. We find two distinct physical regimes: H2-rich galaxies where 𝑡dep is the main driver of the [CII] deficit and H2-poor galaxies where 𝑍gas is the main driver. 
+
 https://arxiv.org/pdf/2311.05679.pdf
 The magnetised and thermally unstable tails of jellyfish galaxies  
 Martin Sparre1,2★, Christoph Pfrommer2, Ewald Puchwein2  
