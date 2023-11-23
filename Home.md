@@ -2,6 +2,37 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2023.11
+https://arxiv.org/pdf/2311.13251.pdf  
+The Tully-Fisher relation from SDSS-MaNGA: Physical causes of scatter and variation at different radii  
+A. Ristea,1,2★ L. Cortese,1,2 A. Fraser-McKelvie,1,2,3 B. Catinella,1,2 J. van de Sande,2,4 S. M. Croom,2,4
+and A. M. Swinbank5  
+stellar and ionised gas (traced by H𝛼 emission) kinematic measurements. We report a steeper STFR for the stars in the inner parts (⩽1.3𝑅e) compared to the gas. At 2𝑅e, the relations for the two components are consistent. stellar and gas STFRs shows no strong correlation with: optical morphology, star formation rate surface density, tidal interaction strength or gas accretion signatures. Our results suggest that the STFR scatter is driven by an increase in stellar/gas dispersional support, from either external (mergers) or internal (feedback) processes. No correlation between STFR scatter and environment is found. 
+
+https://arxiv.org/pdf/2311.10132.pdf  
+Multi-phase characterization of AGN winds in 5 local type-2 quasars
+G. Speranza1, 2, C. Ramos Almeida1, 2, J. A. Acosta-Pulido1, 2, A. Audibert1, 2, L. R. Holden3, C. N. Tadhunter3, A. Lapi4, O. González-Martín5, M. Brusa6, 7, I. E. López6, 7, B. Musiimenta6, 7, and F. Shankar8
+
+https://arxiv.org/pdf/2311.09280.pdf  
+Dwarf-Dwarf Interactions Can Both Trigger and Quench Star Formation  
+Erin Kado-Fong,1 Azia Robinson,2 Kristina Nyland,3 Jenny E. Greene,2 Katherine A. Suess,4, ∗ Sabrina Stierwalt,5 and Rachael Beaton6, 7  VLA 21 cm line observations of UGC5205 that demonstrate that the lack of star formation is caused by an absence of H I in the main body of the galaxy. The HI of UGC5205 is highly disturbed; the bulk of the HI resides in several kpc-long tails, while the HI of PGC027864 is dominated by ordered rotation. major mergers can both quench and trigger star formation in dwarfs.  such mergers only temporarily quench star formation.
+
+https://arxiv.org/pdf/2311.09925.pdf  
+Formation of a massive lenticular galaxy under the tidal interaction with a group of dwarf galaxies
+Jin-LongXu,1,2,3 MingZhu,1,2,3 KelleyM.Hess,4,5 NaipingYu,1,2,3 Chuan-PengZhang,1,2,3 Xiao-LanLiu,1,2,3 MeiAi,1,2,3 PengJiang,1,2,3 and Jie Wang1
+FAST observation of the gas-rich massive S0 galaxy NGC 1023 in a nearby galaxy group. The presence of an Hi extended warped disk in NGC 1023 indicates that this S0 galaxy originated from a spiral galaxy. The data also suggest that NGC 1023 is interacting with four dwarf galaxies.
+
+https://arxiv.org/pdf/2311.08474.pdf  
+The ALMA-ALPINE [CII] survey: Kennicutt-Schmidt relation in four
+massive main-sequence galaxies at z∼4.5  
+M. Béthermin1, 2, C. Accard1⋆, C. Guillaume1, M. Dessauges-Zavadsky3, E. Ibar4, P. Cassata5, 6, T. Devereaux and et al.  
+We obtained ∼0.3"-resolution [CII] and continuum maps of our objects:  z∼4.5 using a sample of four massive main-sequence galaxies (DC).  Our galaxy sample follows the KS relation measured in main-sequence galaxies at lower redshift. This suggests that the mechanisms triggering starbursts at high redshift may be different than in the low- and intermediate-z Universe.
+
+https://arxiv.org/pdf/2311.08160.pdf  
+The spatially resolved star formation history of the dwarf spiral galaxy NGC 5474  
+G. Bortolini1,2★, M. Cignoni2,3,5†, E. Sacchi4,5, M. Tosi5, F. Annibali5, R. Pascale and et al.  
+Method: colour-magnitude diagram fitting technique; morphology:  off-centre bulge-like structure;results:  clear evidence of prolonged SF activity (lasting until ∼ 10 Myr ago). The stellar over-density located to the South-West of the bulge-like structure shows a significant SF event older than 1 Gyr, while it is characterised by two recent peaks of SF, around ∼ 10 and ∼ 100 Myr ago. 
+<img width="1236" alt="image" src="https://github.com/NiankunYu/ArXiv/assets/109138113/76a54341-8e36-464e-9598-f9b42eada61b">
+
 https://arxiv.org/pdf/2311.07653.pdf  
 Black holes regulate cold gas accretion in massive galaxies  
 Tao Wang1,2, Ke Xu1,2, Yuxuan Wu1,2, Yong Shi1,2, David Elbaz3, Luis C. Ho4,5, Zhi-Yu Zhang1,2, Qiusheng Gu1,2, Yijun Wang1,2, Chenggang Shu6, Feng Yuan7, Xiaoyang Xia8 & Kai Wang4  
