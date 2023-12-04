@@ -1,7 +1,28 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
+# 2023.12
+https://arxiv.org/pdf/2312.00441.pdf.  
+New Continuum Observations of the Andromeda galaxy M31 with FAST. 
+Wenjun Zhang, Xiaohui Sun, Jie Wang. 
+We present a new total intensity image of M 31 at 1.248 GHz, observed with the
+Five-hundred-meter Aperture Spherical radio telescope (FAST) with an angular resolution
+of 4′and a sensitivity of about 16 mK.
+
 # 2023.11
+https://arxiv.org/pdf/2311.17848.pdf.   
+WISDOM Project -- XIX. The link between circumnuclear molecular gas reservoirs and active galactic nucleus fuelling
+Timothy A. Davis, Ilaria Ruffa, Martin Bureau, Michele Cappellari, Satoru Iguchi, Fu-Heng Liang et al.
+ We use measurements of nuclear millimetre continuum emission along with other archival tracers
+of AGN accretion/activity to investigate previous claims that at, circumnuclear scales (<100 pc), these should correlate with the
+mass of the cold molecular gas. We find that the molecular gas mass does not correlate with any tracer of nuclear activity.  
+
+https://arxiv.org/pdf/2311.16279.pdf.  
+Measuring the gas reservoirs in 109 < M⋆ < 1011 M⊙ galaxies at 1 ≤ z ≤ 3.  
+Rosa M. Mérida12, Carlos Gómez-Guijarro3, Pablo G. Pérez-González1, Patricia Sánchez-Blázquez45, David Elbaz3, Maximilien Franco6, Lucas Leroy3, Georgios E. Magdis789, Benjamin Magnelli3, and Mengyuan Xiao10.   
+We stack ALMA 1.1 mm data to measure the gas content of a mass-complete sample of galaxies down to ∼ 108.6 M⊙ at
+z = 1 (∼ 109.2 M⊙ at z = 3), extracted from the HST/CANDELS sample in GOODS-S. At 1010−11 M⊙, our gas fractions (fgas=Mgas/(Mgas+M⋆)), ranging from 0.32 to 0.48; At 109−10 M⊙, we obtain 3σ upper limits for fgas which range from 0.69 to 0.77. These results reflect how the inclusion of bluer, less obscured, and more MS-like objects progressively pushes the level of gas to lower values.
+
 https://arxiv.org/pdf/2311.15690.pdf.  
 The Clumpy Structure Of Five Star-bursting Dwarf Galaxies In The MaNGA Survey.  
 Mengting Ju1,2, Jun Yin1,3, Lei Hao1, Chenxu Liu4, Chao-Wei Tsai5,6,2, Junfeng Wang7, Zhengyi Shao1,3, Shuai Feng8,9 and Yu Rong10.  
