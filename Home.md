@@ -2,6 +2,53 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2023.11
+https://arxiv.org/pdf/2311.15690.pdf.  
+The Clumpy Structure Of Five Star-bursting Dwarf Galaxies In The MaNGA Survey.  
+Mengting Ju1,2, Jun Yin1,3, Lei Hao1, Chenxu Liu4, Chao-Wei Tsai5,6,2, Junfeng Wang7, Zhengyi Shao1,3, Shuai Feng8,9 and Yu Rong10.  
+ Using the stellar population synthesis software FADO, we obtain the spatially-resolved distribution
+of the star formation history, which allows us to construct the g-band images of the five galaxies at different ages. We find that the properties such as the central surface brightness and the effective radii of the hosts of the five galaxies are in between
+those of dwarf ellipticals (dEs) and dwarf irregulars (dIrrs), with two clearly more similar to dEs and one
+more similar to dIrrs.
+
+https://arxiv.org/pdf/2311.15624.pdf.  
+The star formation histories of galaxies in different stages of pre-processing in the Fornax A group⋆.  
+S. I. Loubser1,2†, K. Mosia1, P. Serra3, D. Kleiner4,3, R.F. Peletier5, R.C. Kraan-Korteweg6, E. Iodice7, A. Loni8, P. Kamphuis9 and N. Zabel6.  
+The group galaxies are gas-rich, and their neutral atomic hydrogen (HI) was studied in detail with
+observations from the MeerKAT telescope. This allowed them to be classified into different stages of pre-processing
+(early, ongoing, advanced). The fact that most galaxies are on the secular evolution sequence implies
+that pre-processing has a negligible effect on these galaxies compared to secular evolution. We find EW(Hα) to be
+a useful tool for classifying the stage of pre-processing in group galaxies. The recent sSFR and HI morphology show
+that galaxies in the Fornax A vicinity are pre-processing from the outside in.
+
+https://arxiv.org/pdf/2311.15447.pdf.  
+WISDOM project - XVIII. Molecular gas distributions and kinematics of three megamaser galaxies.   
+Fu-Heng Liang (梁 赋珩),★1 Mark D. Smith,1 Martin Bureau,1,2 Feng Gao,3 Timothy A. Davis,4 Michele Cappellari,1 Jacob S. Elford,4 Jenny E. Greene,5 Satoru Iguchi,6,7 Federico Lelli,8 Anan Lu,9 Ilaria Ruffa,4 Thomas G. Williams1 and Hengyue Zhang1.   
+. We present Atacama Large Millimeter/sub-millimeter Array
+(ALMA) 12CO(2-1) and 230-GHz continuum observations with angular resolutions of ≈ 0.′′5. 230 GHz radio continuum. NGC 1194 is highly inclined and has disturbed and lopsided central 12CO(2-1) emission; NGC 3393 has a nuclear disc with fairly
+regular but patchy 12CO(2-1) emission with little gas near the kinematic major axis, faint emission in the very centre and two
+brighter structures reminiscent of a nuclear ring and/or spiral; NGC 5765B has a strong bar and very bright 12CO(2-1) emission
+concentrated along two bisymmetric offset dust lanes and two bisymmetric nuclear spiral arms. 12CO(2-1) and 12CO(3-2)
+observations with the James Clerk Maxwell Telescope are compared with the ALMA observations.
+
+https://arxiv.org/pdf/2311.13684.pdf
+GBT/Argus Observations of Molecular Gas in the Inner Regions of IC 342
+Jialu Li, 1 Andrew I. Harris, 1 Erik Rosolowsky, 2 Amanda A. Kepley, 3 David Frayer, 4 Alberto D. Bolatto, 1 Adam K. Leroy, and et al.
+We report observations of the ground state transitions of 12CO, 13CO, C18O, HCN, and HCO+ at
+88–115 GHz in the inner region of the nearby galaxy IC 342. We confirm the angular
+offset (∼10′′) between the spatial distribution of molecular gas and the star formation sites. Finally, we
+find a breakdown of the LIR-LHCN correlation at high spatial resolution due to the effect of incomplete
+sampling of star-forming regions by HCN emission in IC 342.
+
+https://arxiv.org/pdf/2311.14274.pdf.  
+Probing star formation in five of the most massive spiral galaxies observed through ASTROSAT UltraViolet Imaging Telescope.  
+Shankar Ray,1,2★ Suraj Dhiwar,3,4 Joydeep Bagchi,1 and M. B. Pandge.  
+We present highly resolved and sensitive imaging of the five nearby massive spiral galaxies (with rotation velocities > 300kms−1)
+observed by the UltraViolet Imaging Telescope onboard India’s multi-wavelength astronomy satellite ASTROSAT, along with
+other archival observations. From the spectral energy distributions, under the assumption of a delayed star formation
+model, we show that the star formation of these objects had peaked in the period of ∼ 0.8−2.8 Gyr after the ‘Big Bang’ and the
+object that has experienced the peak sooner after the ‘Big Bang’ show relatively less star-forming activity at z∼0 and falls below
+the main-sequence relation for a stellar content of >∼ 1011M⊙.
+
 https://arxiv.org/pdf/2311.13251.pdf  
 The Tully-Fisher relation from SDSS-MaNGA: Physical causes of scatter and variation at different radii  
 A. Ristea,1,2★ L. Cortese,1,2 A. Fraser-McKelvie,1,2,3 B. Catinella,1,2 J. van de Sande,2,4 S. M. Croom,2,4
