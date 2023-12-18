@@ -2,6 +2,70 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2023.12
+https://arxiv.org/pdf/2312.09220.pdf.  
+Diagnostic diagrams for ram-pressure stripped candidates
+A. C. Krabbe, J. A. Hernandez-Jimenez, C. Mendes de Oliveira, Y. L. Jaffe, C. B. Oliveira Jr., N. M. Cardoso, A. V. Smith Castelli, O. L. Dors and et al.
+We consider a sample of about 600 galaxies located in different
+environments such as groups and clusters, tidally interacting pairs and the field. The sample includes 160 RPS previously
+classified in the literature into classes from J1 to J5, based on the increasing level of disturbances.
+
+https://arxiv.org/pdf/2312.09188.pdf  
+Hot Gas Outflow Properties of the Starburst Galaxy NGC 4945   
+Natalia Porraz Barrera, Sebastian Lopez, Laura A. Lopez, Adi Foord, Dustin D. Nguyen, Todd A. Thompson, Alberto D. Bolatto   
+We analyze 330 ks of Chandra X-ray imaging and spectra of the nearby, edge-on starburst and
+Seyfert Type 2 galaxy NGC 4945 to measure the hot gas properties along the galactic outflows. We find that the hot gas
+temperatures and number densities peak in the central regions and decrease along the outflows. These
+profiles are inconsistent with a spherical, adiabatically-expanding wind model.
+
+https://arxiv.org/pdf/2312.06880.pdf   
+Detection of diffuse H i emission in the circumgalactic medium of NGC 891
+and NGC 4565 - II
+Sanskriti Das , 1,2★ Mary Rickel , 2 Adam Leroy,2,3 Nickolas M. Pingel , 4,5 D. J. Pisano,6 George Heald,7 Smita Mathur , 2,3 Joshua Kingsbury,2 and Amy Sardone2
+GBT + WSRT HI observation of 2 HALOGAS galaxies, We achieve an unprecedented 5sigma sensitivity of 6.1 × 1016 cm−2 per 20 km s−1 velocity channel. y. At small impact parameters, > 31 − 43% of the emission detected by the GBT cannot be explained by emission seen in the WSRT maps, and it increases to > 64 − 73% at large impact parameters. This implies the presence of diffuse circumgalactic H i. Including the circumgalactic H i, the depletion time and the accretion rate of
+NGC 4565 are sufficient to sustain its star formation. In NGC 891, most of the required accreting material is still missing.
+
+https://arxiv.org/pdf/2312.07334.pdf
+Starburst-induced gas-stars kinematic misalignment   
+Elia Cenci ,1 Robert Feldmann ,1Jindra Gensior ,1James S. Bullock ,2Jorge Moreno ,3, 4Luigi Bassini ,1 and Mauro Bernardini 
+we study the evolution of a Milky Way mass galaxy in the FIREbox cosmological volume that displays
+a thin, counter-rotating gas disc with respect to its stellar component at low redshift. In all cases, we identify central starburst-driven depletion as the main reason for the removal of the pre-existing co-rotating gas component, with no need for feedback from, e.g., a central active black hole.
+
+https://arxiv.org/pdf/2312.06879.pdf.  
+The history of star-forming regions in the tails of 6 GASP jellyfish galaxies observed with the Hubble Space Telescope. 
+A. Werle, E. Giunchi, B. Poggianti, M. Gullieuszik, A. Moretti, A. Zanella, S. Tonnesen, J. Fritz and et al.
+
+https://arxiv.org/pdf/2312.06762.pdf  
+‘Beads on a String’ Star Formation Tied to one of the most
+Powerful AGN Outbursts Observed in a Cool Core Galaxy Cluster
+OSASE OMORUYI , 1 GRANT R. TREMBLAY ,1 FRANCOISE COMBES ,2 TIMOTHY A. DAVIS , 3 MICHAEL D. GLADDERS and et al.
+The galaxy cluster SDSS J1531+3414 (z = 0.335) offers an excellent laboratory to study the interplay between mergers, AGN feedback, and star formation. We propose that the multiphase gas originated from low-entropy gas entrained by the Xray supercavity, attribute the offset between the young stars and the molecular gas to turbulent intracluster gas
+motions, and suggest that tidal interactions stimulated the “beads on a string" star formation morphology.
+
+https://arxiv.org/pdf/2312.06097.pdf.   
+The FAST All Sky H I Survey (FASHI): the first release of catalog.  
+Chuan-Peng Zhang1,2,*, Ming Zhu1,2,∗, Peng Jiang1,2,∗, Cheng Cheng3, Jing Wang4, Jie Wang and et al.  
+The FAST All Sky H I survey (FASHI) had covered more than 7600 square degrees, which is approximately 35% of the total sky
+observable by FAST. It has a median detection sensitivity of around 0.76 mJy beam−1 and a spectral line velocity resolution of ∼6.4 km s−1 at a frequency of ∼1.4 GHz. As of now, a total of 41741 extragalactic H I sources have been detected in the frequency
+range 1305.5-1419.5 MHz, corresponding to a redshift limit of z ≲ 0.09. 
+
+https://arxiv.org/pdf/2312.05358.pdf 
+Stellar Population Properties in the Stellar Streams Around SPRC047.  
+Seppo Laine, 1 David Mart´ınez–Delgado, 2 Kristi A. Webb,3, 4 Mohammad Akhlaghi,5Roberto Baena–Galle´,6 Sanjaya Paudel,7, 8 Michael Stein,9 and Denis Erkal10.  
+We have investigated the properties (e.g., age, metallicity) of the stellar populations
+of a ring-like tidal stellar stream (or streams) around the edge-on galaxy SPRC047 (z =
+0.031) using spectral energy distribution (SED) fits to integrated broad-band aperture
+flux densities. Our SED fits that used several different star formation history priors.
+
+https://arxiv.org/pdf/2312.05167.pdf  
+Bipolar Outflows out to 10 kpc for Massive Galaxies at Redshift z ≈ 1
+Yucheng Guo1, Roland Bacon1, Nicolas F. Bouche´1, Lutz Wisotzki2, Joop Schaye3, Jer´ emy ´Blaizot1, Anne Verhamme4, Sebastiano Cantalupo5, Leindert Boogaard6, Jarle Brinchmann and et al.
+Galactic outflows are believed to play a critical role in the evolution of galaxies by regulating
+their mass build-up and star formation. we present an ultra-deep MUSE image of the mean Mg II emission surrounding a sample
+of galaxies at z ≈ 1 that strongly suggests the presence of outflowing gas on physical scales
+of more than 10 kpc. We find a strong dependence of the detected signal on the inclination
+of the central galaxy, with edge-on galaxies clearly showing enhanced Mg II emission along
+the minor axis, while face-on galaxies display much weaker and more isotropic emission. After dividing the galaxy sample in subsamples by mass, the bipolar emission is only detected in galaxies with stellar mass M∗ ≳ 10^9.5M⊙
+
 https://arxiv.org/pdf/2312.03999.pdf  
 Specific star formation rates in the Mbh-M∗,sph diagram and the
 evolutionary pathways of galaxies across the sSFR-M∗ diagram
