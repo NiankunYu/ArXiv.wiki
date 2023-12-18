@@ -2,6 +2,78 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2023.12
+https://arxiv.org/pdf/2312.03999.pdf  
+Specific star formation rates in the Mbh-M∗,sph diagram and the
+evolutionary pathways of galaxies across the sSFR-M∗ diagram
+Alister W. Graham1⋆, T. H. Jarrett2, and M. E. Cluver1,
+![image](https://github.com/NiankunYu/ArXiv/assets/109138113/c576c187-dcae-41c8-81f6-5ac7aa2b53b7)
+
+https://arxiv.org/pdf/2312.03995.pdf   
+The EDGE-CALIFA survey: Molecular Gas and Star Formation Activity Across the Green Valley.  
+Vicente Villanueva , 1, 2 , ∗ Alberto D. Bolatto ,1 Stuart N. Vogel ,1 Tony Wong ,3 Adam K. Leroy and et al.  
+We present a 12CO(J=2-1) survey of 60 local galaxies (36 are on the star-formation main sequence, 13 are on the red sequence, and 11 lie in the “green valley” transition between these sequences) using data from the Atacama Large Millimeter/submillimeter Compact Array as part of the Extragalactic Database for Galaxy Evolution: the ACA EDGE survey. although gas depletion (or removal) seems to be the most important driver of the star-formation quenching in galaxies transiting through the green valley, a reduction in star formation efficiency is also required during this stage.
+
+* https://arxiv.org/pdf/2312.03599.pdf   
+The H i study of XMP gas-rich dwarfs in nearby voids – I  
+Sushma Kurapati,1⋆ Simon A. Pustilnik,2 Evgeniya S. Egorova  
+We present and discuss the results of the Giant Metrewave Radio Telescope (GMRT)
+H i 21-cm line mapping for five isolated low-mass (Mbary∼(2–8)×107 M⊙) eXtremely
+Metal Poor (XMP) dwarfs [12+log(O/H)=7.13-7.28], selected from the Nearby Void
+Galaxy (NVG) sample. The most straightforward interpretation of
+the ubiquitous phenomenon of the gas component non-equilibrium state in these and
+similar void dwarfs is the cold accretion from the void filaments and/or minor mergers.
+The cold gas accretion in voids could be linked to the presence of small filaments that
+constitute the substructure of voids.
+
+* https://arxiv.org/pdf/2312.03132.pdf.  
+The ALMaQUEST Survey XI: A strong but non-linear relationship between star formation and dynamical equilibrium pressure.   
+Sara L. Ellison1, Hsi-An Pan2, Asa F. L. Bluck3, Mark R. Krumholz4,5, Lihwai Lin6, Leslie Hunt7, Edvige Corbelli7, Mallory D. Thorp1,8, Jorge Barrera-Ballesteros9,Sebastian F. Sanchez ´9, Jillian M. Scudder10, Salvatore Quai1. 
+We present the extended ALMA MaNGA QUEnching and STar formation survey, a combination of the original 46 ALMaQUEST galaxies plus new ALMA observations for a further 20 interacting galaxies.  We additionally investigate the relationship between the dynamical equilibrium pressure (PDE) and star formation rate surface density (ΣSFR), which we refer to as the resolved PDE (rPDE) relation. finding that galaxies residing on the global SFMS do indeed closely follow the rPDE relation predicted by the PRFM theory.
+
+https://arxiv.org/pdf/2312.03601.pdf  
+On the existence, rareness and uniqueness of quenched Hi-rich galaxies in the local Universe
+Xiao Li , 1 Cheng Li , 1 H. J. Mo , 2 Jianhong Hu,1 Jing Wang ,3 and Ting Xiao
+Using data from ALFALFA, xGASS, HI-MaNGA and SDSS, we identify a sample of 49 “red but
+Hi-rich”(RR) galaxies with NUV − r > 5 and unusually high Hi-to-stellar mass ratios. We compare
+the optical properties and local environments between the RR galaxies and a control sample of “red
+and Hi-normal”(RN) galaxies that are matched in stellar mass and color. If assumed to follow the Hi size-mass relation of normal galaxies, the RR galaxies have an average Hi-to-optical radius ratio of RHI/R90 ∼ 4, four times the average ratio for the RN sample. We conclude that the RR galaxies form a unique but rare population, accounting for only a small fraction of the massive quiescent galaxy population.
+
+https://arxiv.org/pdf/2312.03060.pdf  
+The JWST Resolved Stellar Populations Early Release Science Program IV: The Star Formation History of the Local Group Galaxy WLM.   
+Kristen. B. W. McQuinn, 1 Max J. B. Newman, 1 Alessandro Savino, 2 Andrew E. Dolphin, 3, 4 Daniel R. Weisz, and et al.   
+We present the first star formation history (SFH) and age-metallicity relation (AMR) derived from resolved stellar populations imaged with the JWST NIRCam instrument. The target is the Local Group star-forming galaxy WLM at 970 kpc.
+
+https://arxiv.org/pdf/2312.02742.pdf
+Search for the edge-on galaxies using an artificial neural network
+S.S. Savchenkoa,b,c, D.I. Makarovc, A.V. Antipovac, I.S. Tikhonenkod
+We present an application of an artificial neural network methodology to a modern wide-field sky survey Pan-STARRS1 in order
+to build a high-quality sample of disk galaxies visible in edge-on orientation. The method demonstrates good effectiveness with
+detection rate about 97% and it works equally well for galaxies over a wide range of brightnesses and sizes, which resulted in a
+creation of a catalogue of edge-on galaxies with 105 of objects. The catalogue is published on-line with an open access.
+
+https://arxiv.org/pdf/2312.02782.pdf.  
+HI content at cosmic noon – a millimeter-wavelength perspective
+Hugo Messias1,2★, Andrea Guerrero3, Neil Nagar3, Jack Regueiro4, Violette Impellizzeri5, Gustavo Orellana6, Miguel Vioque1,7
+ We assemble an heterogeneous sample of 335 galaxies at 0.01 < z < 6.4 detected in both
+mm-continuum and carbon monoxide (CO), with special focus on a blindly selected sample to retrieve HI cosmological content
+when the Universe was ∼ 2 − 6 Gyr old (1 < z < 3). We find no significant evolution with redshift of the MHI/MH2
+ratio, which is about 1 − 3 (depending on the relation used to estimate MHI).
+
+https://arxiv.org/pdf/2312.01936.pdf  
+Radio Jet Feedback on the Inner Disk of Virgo Spiral Galaxy Messier 58.  
+Patrick M. Ogle,1 Ivan E. L ´ opez, ´2, 3, 4 Victoria Reynaldi,5, 4 Aditya Togi,6 R. Michael Rich and et al.   
+M58 hosts a radio-loud AGN. The inner 2.6 kpc of the galaxy appears to be overrun
+by shocks from the radio jet cocoon. Gemini NIRI imaging of the H2 1-0 S(1) emission line, ALMA CO 2-1,
+and HST multiband imagery indicate that much of the molecular gas is shocked in-situ, corresponding to lanes
+of dusty molecular gas that spiral towards the galaxy nucleus. The CO 2-1 and ionized gas kinematics are
+highly disturbed, with velocity dispersion up to 300 km s−1. jet-shocked H2 may substantially reduce star formation and help to regulate the stellar mass of the inner disk
+
+https://arxiv.org/pdf/2312.00924.pdf.  
+MAGIC: Muse gAlaxy Groups In Cosmos - A survey to probe the
+impact of environment on galaxy evolution over the last 8 Gyr ⋆.   
+B. Epinat1, 2,⋆⋆, T. Contini3,⋆⋆⋆, W. Mercier2, 3, L. Ciesla2, B. C. Lemaux4, 5, S. D. Johnson6, J. Richard7 and et al.   
+The MAGIC survey consists of 17 Multi-Unit Spectrocopic Exporer (MUSE) fields targeting 14 massive, known structures at intermediate redshift (0.3 < z < 0.8) in the COSMOS area, with a total on-source exposure of 67h. We securely measure redshifts for 1419 sources and identify 76 galaxy pairs and 67 groups of at least three members using a friends-of-friends algorithm. galaxies are pre-processed in groups of increasing mass before entering rich groups and clusters.
+
 https://arxiv.org/pdf/2312.00441.pdf.  
 New Continuum Observations of the Andromeda galaxy M31 with FAST. 
 Wenjun Zhang, Xiaohui Sun, Jie Wang. 
