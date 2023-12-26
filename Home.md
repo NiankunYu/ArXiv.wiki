@@ -2,6 +2,36 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2023.12
+https://arxiv.org/pdf/2312.14702.pdf.  
+The ALMaQUEST Survey XIV: do radial molecular gas flows affect the star-forming ability of barred galaxies?   
+Lucy M. Hogarth, Amélie Saintonge, Tim A. Davis, Sara L. Ellison, Lihwai Lin, Carlos López-Cobá, Hsi-An Pan, Mallory D. Thorp.  
+By combining our bar classifications with our radial bar-flow detections, we find that galaxies classed as barred
+are statistically more likely to host large-scale radial gas motion compared to their un-barred and edge-on counterparts. Our “barred + radial flow” subset also possess consistently centrally concentrated molecular gas distributions,
+with no indication of depleted gas fractions, suggesting that gas exhaustion is not the cause of their suppressed star-formation.
+
+https://arxiv.org/pdf/2312.14017.pdf.  
+The dynamical state of bars in cluster dwarf galaxies: The cases of NGC 4483 and NGC 4516.   
+V. Cuomo, L. Morelli, J. A. L. Aguerri, E. M. Corsini, V. P. Debattista, L. Coccato, A. Pizzella, A. Boselli, and et al.   
+We present a photometric and kinematic characterisation of bars hosted by two dwarf galaxies in the Virgo Cluster, NGC 4483 and NGC 4516. . Bars in the dwarf galaxies are shorter and weaker, and rotate slightly slower with respect to those in massive galaxies. This could be due to a different bar formation mechanism and/or to a large dark matter fraction in the centre of dwarf galaxies. We show that it is possible to push the application of the Tremaine-Weinberg method to the galaxy low mass regime.
+
+https://arxiv.org/pdf/2312.12893.pdf  
+The Frequency and Sizes of Inner Bars and Nuclear Rings in Barred Galaxies and Their Dependence on Galaxy Properties  
+Peter Erwin  
+Using a volume- and mass-limited (D < 30 Mpc, log (M★/M⊙) ⩾ 9.75) sample of 155 barred S0–Sd galaxies, I determine
+the fraction with secondary structures within their bars. Some 20 ± 3% have a separate inner bar, making them double-barred;
+an identical fraction have nuclear rings, with 11+3−2% hosting both.  In contrast, nuclear ring size is only weakly correlated with galaxy mass or bar size, with more scatter in size than is true of inner bars.
+
+https://arxiv.org/pdf/2312.09567.pdf   
+Discovery of a large-scale H I plume in the NGC 7194 Group   
+Mina Pak, Junhyun Baek, Joon Hyeop Lee, Aeree Chung, Matt Owers, Hyunjin Jeong, Eon-Chang Sung, Yun-Kyeong Sheen  
+VLA observation of the NGC 7194 group (z~0.027, 5 quiescent galaxy members) —> reveals a 200 kpc-long H I plume that spans the entire group with a total mass of MHI = 3.4×10^10 M⊙.
+The structure is not spatially coincident with any member galaxies but it shows close associations with several blue star-forming knots. This HI feature could have originated from tidal interactions among group members or the infall of a late-type galaxy into the group. Alternatively, it might be leftover gas from flyby intruders.
+
+https://arxiv.org/pdf/2312.09649.pdf   
+Revisiting the Dragonfly Galaxy II. Young, radiatively efficient radio-loud AGN drives massive molecular outflow in a starburst merger at z=1.92   
+Yuxing Zhong, Akio K. Inoue, Yuma Sugahara, Kana Morokuma-Matsui, Shinya Komugi, Hiroyuki Kaneko, Yoshinobu Fudamoto   
+we studied CO(6-5) line emission and continuum emission in a high-redshift radio galaxy, MRC 0152-209, at z=1.92 using ALMA up to a 0.′′024-resolution (corresponding to ∼ 200 pc). The Cycle 6 observation further reveals a massive (MH2 ∼ 2 × 109 M⊙), compact (∼ 500 pc), and lopsided molecular outflow perpendicular to the jet axis.  Our study reveals a unique object where starburst, powerful jets, and rapid BH growth co-exist, which may represent a fundamental stage of AGN-host galaxy co-evolution.
+
 https://arxiv.org/pdf/2312.09220.pdf.  
 Diagnostic diagrams for ram-pressure stripped candidates
 A. C. Krabbe, J. A. Hernandez-Jimenez, C. Mendes de Oliveira, Y. L. Jaffe, C. B. Oliveira Jr., N. M. Cardoso, A. V. Smith Castelli, O. L. Dors and et al.
