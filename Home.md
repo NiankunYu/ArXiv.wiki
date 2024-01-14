@@ -1,7 +1,52 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
+# 2024.01
+https://arxiv.org/pdf/2401.02876.pdf  
+Extraplanar emission in isolated edge-on late-type galaxies. I. The Hα distribution versus to the old and young stellar discs   
+Minerva M. Sardaneta, Philippe Amram, Roberto Rampazzo, Margarita Rosado, Monica Sanchez-Cruces, Isaura Fuentes-Carrera, Soumavo Ghosh   
+ We selected a complete sample of 14 nearby, late-type, highly inclined (𝑖 ≥ 80◦), isolated galaxies from the Catalogue of Isolated Galaxies (CIG) which offers a vertical view of their disc structure. We aim to study extraplanar Diffuse Ionized Gas (eDIG) by comparing the old and young disc components traced by near-infrared (NIR) and Ultraviolet (UV) imaging with the H𝛼 emission structure. As suggested by the extraplanar UV emission found in 13 out of 14 galaxies the star formation extends well beyond the disc defined by the H𝛼 map.
+
+https://arxiv.org/pdf/2401.02226.pdf  
+Revealing ringed galaxies in group environments  
+Julia Fernandez, . Sol Alonso, Valeria Mesa, Fernanda Duplancic  
+We obtained a sample of 637 ringed galaxies residing in groups. We found that about 76% of these galaxies inhabit poor groups, whereas only about 24% are present in rich groups. Inner rings are prevalent in both rich and poor groups, while nuclear rings are the least common in both groups. Ringed galaxies also show an excess of red colors and tend to populate the green valley and the red sequence of color-magnitude and color-color diagrams, with a surplus of galaxies in the red sequence, while non-ringed galaxies are found in the green valley and the blue region. These trends are more significant in galaxies with ringed structures residing in rich groups.
+
+https://arxiv.org/pdf/2401.01931.pdf  
+All Puffed Up: Tidal Heating as an Ultra Diffuse Galaxy Formation Pathway  
+Catherine Fielder, Michael Jones, David Sand, Paul Bennet, Denija Crnojevic, Ananthan Karunakaran, Burcin Mutlu-Pakdil, Kristine Spekkens   
+HST F555W and F814W imaging: new follow-up observations of two ultra-diffuse galaxies (UDGs) --> we identify 8 ± 2 globular clusters (GCs) in KUG 0203-Dw1 and 6 ± 2 in KDG 013, abundances that are fairly typical for normal dwarf galaxies of similar stellar mass. H i gas is found near the location of KDG 013 but is likely unrelated to the UDG itself due to the morphology and the numerous gas tails within the host group. they likely originated as normal dwarf galaxies that have been subjected to significant stripping and tidal heating, causing them to become more diffuse. Four UDGs in this sample, consistent with dwarfs ‘puffed-up’ by tidal interactions, contrast with an outlier, suggesting a dwarf merger origin. These findings indicate that tidal heating of dwarfs is a viable formation pathway for UDGs.
+
+* https://arxiv.org/pdf/2401.01517.pdf  
+The rotation curve and mass distribution of M31  
+Xiangwei Zhang, Bingqiu Chen, Pinjian Chen, Jiarui Sun, Zhijia Tian  
+we have constructed the rotation curve of M31 out to ∼125 kpc using 13,679 M31 objects obtained n from various sources, including the LAMOST data release 9 (LAMOST DR9), the DESI survey, and relevant literature. Our measurement of the M31 virial mass is 𝑀vir = 1.14+0.51 × 10^12 𝑀⊙ within 𝑟vir = 220 ± 25 kpc.
+
+https://arxiv.org/pdf/2401.00934.pdf  
+ADES: Rest-frame UV-to-NIR Size Evolution of Massive Quiescent Galaxies from Redshift z=5 to z=0.5
+Zhiyuan Ji ,1 Christina C. Williams ,2, 1 Katherine A. Suess ,3, 4 Sandro Tacchella ,5, 6 Benjamin D. Johnson ,7 Brant Robertson ,3 Stacey Alberts ,1 William M. Baker, and et al.
+For lower- mass quiescent galaxies, this relationship is broadly consistent with Re ∝ (1 + zform)−1, in line with the expectation of the progenitor effect.
+![image](https://github.com/NiankunYu/ArXiv/assets/109138113/780fb9d1-2bd6-449f-ab2d-05c8f417df85)
+![image](https://github.com/NiankunYu/ArXiv/assets/109138113/55993d05-0753-49f5-9b53-999634f0aeb5)
+
+
+https://arxiv.org/pdf/2401.00458.pdf  
+Two sequences of spiral galaxies with different shapes of the metallicity gradients  
+L. S. Pilyugin, G. Tautvaisiene  
+We considered two sequences of spiral galaxies with different shapes of the radial gas-phase oxygen abundance distributions from the galaxies in the MaNGA survey. the 12+log(O/H) gradients: an S (slope) gradients, level-slope (LS) gradients, and level (L) gradients.  These galaxies clearly show the effect of the inside-out disc evolution model, which predicts that the galactic centre evolves more rapidly than the regions at greater galactocentric distances. We find that the shape of the radial abundance distribution in a galaxy is not related to its macroscopic characteristics (rotation velocity, stellar mass, isophotal radius, and star formation rate) and is independent of its present-day environment.
+
 # 2023.12
+https://arxiv.org/pdf/2312.16661.pdf  
+The AMIGA sample of isolated galaxies -- Effects of Environment on Angular momentum  
+A. Sorgho, L. Verdes-Montenegro, K. M. Hess, M. G. Jones, T. H. Jarrett, S. Sanchez-Expósito, J. Garrido  
+A sample of 36 isolated disc galaxies with resolved Hi kinematics and infrared WISE photometry.
+The specific angular momenta of the AMIGA galaxies are on average higher than those of non-isolated galaxies in the literature. —> galaxy-galaxy interactions are able to impact the angular momentum content of galaxies
+
+https://arxiv.org/pdf/2312.15694.pdf   
+An AstroSat/UVIT study of galaxies in the cluster Abell 2199  
+Smriti Mahajana,1 Kulinder Pal Singha Somak Raychaudhury  
+A comparison of optical and FUV star formation rate of UVIT detected galaxies shows enhanced star formation in half of the RPS candidates, suggesting that environment-related mechanisms may lead to a burst of star formation in RPS galaxies.  
+
 https://arxiv.org/pdf/2312.14702.pdf.  
 The ALMaQUEST Survey XIV: do radial molecular gas flows affect the star-forming ability of barred galaxies?   
 Lucy M. Hogarth, Amélie Saintonge, Tim A. Davis, Sara L. Ellison, Lihwai Lin, Carlos López-Cobá, Hsi-An Pan, Mallory D. Thorp.  
