@@ -2,6 +2,21 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.01
+https://arxiv.org/pdf/2401.05976.pdf  
+The ALMaQUEST Survey XII: Dense Molecular Gas as traced by HCN and HCO+ in Green Valley Galaxies
+LIHWAI LIN,1 , ∗ HSI-AN PAN,2 SARA L. ELLISON,3 NANASE HARADA,4, 5 MARÍA J. JIMÉNEZ-DONAIRE,6, 7 K. DECKER FRENCH,8 WILLIAM M. BAKER,9, 10 BAU-CHING HSIEH,1 YUSEI KOYAMA,11, 5 CARLOS LÓPEZ-COBÁ and et al.   
+We present ALMA observations of two dense gas tracers, HCN(1-0) and HCO+(1-0), for three galaxies in the green valley and two galaxies on the star-forming main sequence with comparable molecular gas fractions as traced by the CO(1-0) emissions, selected from the ALMaQUEST survey. We conclude that the star formation of the 3 green valley galaxies with a normal abundance of molecular gas is suppressed mainly due to the reduced SFEdense rather than the lack of dense gas.
+
+
+https://arxiv.org/pdf/2401.03985.pdf  
+BST1047+1156: A (Failing) Ultradiffuse Tidal Dwarf in the Leo I Group  
+J. Christopher Mihos, Patrick R. Durrell, Aaron E. Watkins, Stacy S. McGaugh, John J. Feldmeier  
+
+https://arxiv.org/pdf/2401.03202.pdf  
+The Giant Molecular Cloud G148.24+00.41: Gas Properties, Kinematics, and Cluster Formation at the Nexus of Filamentary Flows  
+Vineet Rawat, M. R. Samal, D. L. Walker, D. K. Ojha, A. Tej, A. Zavagno, C. P. Zhang, Davide Elia and et al.  
+Filamentary flows toward the centre of molecular clouds have been recognized as a crucial process in the formation and evolution of stellar clusters. In this paper, we present a comprehensive observational study that investigates the gas properties and kinematics of the Giant Molecular Cloud G148.24+00.41 using the observations of CO (1-0) isotopologues. Our results show that large-scale filamentary accretion flows towards the central region of the collapsing cloud is an important mechanism for supplying the matter necessary to form the central high-mass clump and subsequent stellar cluster.
+
 https://arxiv.org/pdf/2401.02876.pdf  
 Extraplanar emission in isolated edge-on late-type galaxies. I. The Hα distribution versus to the old and young stellar discs   
 Minerva M. Sardaneta, Philippe Amram, Roberto Rampazzo, Margarita Rosado, Monica Sanchez-Cruces, Isaura Fuentes-Carrera, Soumavo Ghosh   
