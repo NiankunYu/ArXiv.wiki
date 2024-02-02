@@ -2,6 +2,57 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.01
+https://arxiv.org/pdf/2401.17553.pdf  
+Dark matter measurements combining stellar and HI kinematics: 30% 1−σ outliers with low dark matter content at 5Re  
+Meng Yang, Ling Zhu, Yu Lei, Nicholas Boardman, Anne-Marie Weijman, Raffaella Morganti, Tom Oosterloo, Pierre-Alain Duc  
+We construct the Schwarzschild dynamical models for 11 early-type galaxies with the SAURON and Mitchell stellar IFUs out to 2 − 4𝑅e, and construct dynamical models with combined stellar and H i kinematics for a subsample of 4 galaxies with H i velocity fields out to 10𝑅e obtained from the Westerbork Synthesis Radio Telescope, thus robustly obtaining the dark matter content out to large radii for these galaxies.
+
+https://arxiv.org/pdf/2401.17364.pdf  
+HiFAST: an HI data calibration and imaging pipeline for FAST
+Yingjie Jing, Jie Wang, Chen Xu, Ziming Liu, Qingze Chen, Tiantian Liang, Jinlong Xu, and et al.  
+We present HiFAST (https://hifast. readthedocs.io), a dedicated, modular, and self-contained calibration and imaging pipeline for processing the H i data of FAST. The pipeline consists of frequency-dependent noise diode calibration, baseline fitting, standing wave removal using an FFT-based method, flux density calibration, stray radiation correction, and gridding to produce data cubes. These modules can be combined as needed to process the data from most FAST observation modes: tracking, drift scanning, On-The-Fly mapping, and most of their variants. With HiFAST, the RMS noises of the calibrated spectra from all 19 beams were only slightly (∼ 5%) higher than the theoretical expectation. The results for the extended source M33 and the point sources are consistent with the results from Arecibo. 
+
+https://arxiv.org/pdf/2401.16376.pdf  
+The MASSIVE survey -- XIX. Molecular gas measurements of the supermassive black hole masses in the elliptical galaxies NGC 1684 and NGC 0997  
+Pandora Dominiak, Martin Bureau, Timothy A. Davis, Chung-Pei Ma, Jenny E. Greene, Meng Gu  
+With the same modelling method, we nevertheless constrain the SMBH mass to be in the range 4.0 × 107 to 1.8 × 109 M⊙ and the F160W-filter stellar mass-to-light ratio to be (1.52 ± 0.11) M⊙/L⊙,F160W. Both SMBH masses are consistent with the SMBH mass – stellar velocity dispersion (𝑀BH – 𝜎e) relation, suggesting that the over-massive SMBHs present in other very massive ETGs are fairly uncommon. The comparison of observation from ALMA and IRAM shows that IRAM may miss flux.
+
+https://arxiv.org/pdf/2401.15152.pdf  
+MaNGA AGN dwarf galaxies (MAD) - I. A new sample of AGN in dwarf galaxies with spatially resolved spectroscopy  
+M. Mezcua1,2★, H. Domínguez Sánchez3  
+We make use of the MaNGA survey, comprising ∼10,000 galaxies at z < 0.15, to identify AGN dwarf galaxies using a spaxel by spaxel classification in three spatially-resolved emission line diagnostic diagrams (the [NII-, [SII]- and [OI]-BPT) and the WHAN diagram. This yields a sample of 664 AGN dwarf galaxies, the largest to date, and an AGN fraction of ∼ 20% that is significantly larger than that of single-fiber-spectroscopy studies (i.e. ∼ 1%). Our results show how integral-field spectroscopy is a powerful tool for uncovering faint and low-accretion AGN and better constraining the demographics of AGN in dwarf galaxies.
+
+https://arxiv.org/pdf/2401.09738.pdf  
+WALLABY Pilot Survey: An ‘Almost’ Dark Cloud near the Hydra Cluster  
+T. O’Beirne,1,2★ L. Staveley-Smith,1,2 O. I. Wong3,1,2 T. Westmeier,1,2 G. Batten,4 V. A. Kilborn,4 K. Lee-Waddell, and et al.  
+We explore the properties of an ‘almost’ dark cloud of neutral hydrogen (Hi) using data from the WALLABY survey. We discuss the relative role of tidal interactions and ram pressure stripping in the formation of the cloud and the evolution of the system. 
+
+https://arxiv.org/pdf/2401.09576.pdf  
+Not so windy after all: MUSE disentangles AGN-driven winds from merger-induced flows in rapidly-transitioning galaxies  
+Dalya Baron,1 Hagai Netzer,2 Dieter Lutz,3 Ric I. Davies,3 and J. Xavier Prochaska4  
+Post-starburst galaxies are believed to be in a rapid transition between major merger starbursts and quies- cent ellipticals, where AGN feedback is suggested as one of the processes responsible for the quenching.  post-starburst candidates with AGN and indica- tions of ionized outflows. show signatures of interaction/merger in their stellar or gas properties, with some galaxies at an early stage of interaction with companions at distances ∼50 kpc, suggesting that optical post-starburst signatures may be present well before the final starburst and coalescence.  the properties of the broad kinematic components are inconsistent with AGN-driven winds in 3 out of 5 galaxies.
+
+https://arxiv.org/pdf/2401.08765.pdf  
+A Bigger Cloud 9? New HI Observations of the RELHIC Candidate M94-Cloud 9  
+Ananthan Karunakaran, Kristine Spekkens  
+Our observations with the Robert C. Byrd Green Bank Telescope (GBT) detect greater H I emission in M94-CL9 and result in H I properties that are larger (corrected velocity width, W50,c,t = 35.7 ± 0.6 km s−1; and integrated flux, R Sdv = 0.28 ± 0.04 Jy · km s−1 ) than those found by Zhou et al. but that match those from the FAST All-Sky H I (FASHI) survey.
+![image](https://github.com/NiankunYu/ArXiv/assets/109138113/b786132e-d4a5-44d2-9481-eee523d65fca)
+
+https://arxiv.org/pdf/2401.13055.pdf  
+Investigating the Star Formation Rates of AGN Hosts Relative to the Star-Forming Main Sequence  
+Nathan Cristello, Fan Zou, W. N. Brandt, Chien-Ting J. Chen, Joel Leja, Qingling Ni, Guang Yang  
+our results indicate that less-massive AGN host-galaxies (log M⋆ ∼ 9.5 − 10.5 M⊙) generally possess enhanced SFRs compared to their normal-galaxy counterparts while the more-massive AGN host galaxies (log M⋆ ∼ 10.5 − 11.5 M⊙) lie on or below the star-forming MS.  --> different results compared with that of below
+
+https://arxiv.org/pdf/2401.08760.pdf  
+Comparative analysis of the SFR of AGN and non-AGN galaxies, as a function of stellar mass, AGN power, cosmic time and obscuration
+G. Mountrichas, V. A. Masoura, A. Corral, F. J. Carrera  
+Our analysis revealed that systems hosting AGN tend to exhibit elevated SFRs compared to non-AGN galaxies, particularly beyond a certain threshold in LX. Notably, this threshold increases as we move towards more massive galaxies. --> positive feedback
+
+https://arxiv.org/pdf/2401.07320.pdf  
+Massive Red Spiral Galaxies in SDSS-IV MaNGA Survey
+Jiantong Cui (崔健童) ,1,2 Qiusheng Gu (顾秋生) ,1,2★ and Yong Shi (施勇)  
+Massive red spiral galaxies (MRSGs) are supposed to be the possible progenitors of lenticular galaxies (S0s). blue spiral, MRSG, and S0s, evolutionary path.
+
 https://arxiv.org/pdf/2401.05976.pdf  
 The ALMaQUEST Survey XII: Dense Molecular Gas as traced by HCN and HCO+ in Green Valley Galaxies
 LIHWAI LIN,1 , ∗ HSI-AN PAN,2 SARA L. ELLISON,3 NANASE HARADA,4, 5 MARÍA J. JIMÉNEZ-DONAIRE,6, 7 K. DECKER FRENCH,8 WILLIAM M. BAKER,9, 10 BAU-CHING HSIEH,1 YUSEI KOYAMA,11, 5 CARLOS LÓPEZ-COBÁ and et al.   
