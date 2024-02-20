@@ -1,6 +1,27 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
+# 2024.02
+* https://arxiv.org/pdf/2402.03420.pdf. 
+MUSE-ALMA Haloes X: The stellar masses of gas-rich absorbing galaxies. 
+Ramona Augustin, Cline Proux, Arjun Karki, Varsha Kulkarni, Simon Weng and et al.  
+The MUSE-ALMA Haloes survey is composed of quasar fields covered with VLT/MUSE observations, comprising 32 H i absorbers at 0.2 < 𝑧 < 1.4 and 79 associated galaxies, with available or upcoming molecular gas measurements from ALMA. We use a dedicated 40-orbit HST UVIS and IR WFC3 broad-band imaging campaign to characterise the stellar content of these galaxies. We also confirm a previously reported anti-correlation between the stellar masses and CGM hydrogen column density N(H i), indicating an evolutionary trend where higher mass galaxies are less likely to host large amounts of H i gas in their immediate vicinity up to 120 kpc. 
+
+https://arxiv.org/pdf/2402.02015.pdf  
+SkyMapper Southern Survey: Data Release 4
+Christopher A. Onken, Christian Wolf, Michael S. Bessell, Seo-Won Chang and et al.
+The 6-band sky coverage extends from the South Celestial Pole to δ = +16◦, with some images reaching δ ∼ +28◦. In contrast to previous DRs, we include all good-quality images from the facility taken during that time span, not only those explicitly taken for the public Survey. From the image dataset, we produce a catalogue of nearly 13 billion detections made from ∼ 700 million unique astrophysical objects.
+
+https://arxiv.org/pdf/2402.02107.pdf
+Study of Star-formation in Dual Nuclei Galaxies using UVIT observations   
+K. Rubinur, M. Das, P. Kharb, J. Yadav, C. Mondal, P. T. Rahna 
+We have used the Ultraviolet Imaging Telescope (UVIT) aboard AstroSat to study star formation in a sample of nine dual nuclei galaxies with separations <≈ 11 kpc, which is an expected outcome of galaxy mergers. The FUV−NUV color maps show redder color in the nuclear and disk regions while bluer color is observed in the outskirts of most galaxies which can be due to embedded dust or different stellar populations. We have found some signatures of possible stellar/AGN feedback like a ring of star formation, a redder ring around blue nuclei, etc.
+
+https://arxiv.org/pdf/2402.00929.pdf  
+The role of AGN feedback on the evolution of dwarf galaxies from cosmological simulations: SMBHs suppress star formation in low-mass galaxies. 
+Elena Arjona-Galvez, Arianna Di Cintio, Robert J. J. Grand. 
+We investigate feedback from active galactic nuclei (AGNs) in low-mass dwarf galaxies using two sets of 12 cosmological magneto-hydrodynamical simulations of the formation of dwarf galaxies (AURIGA). SF is suppressed due to gas heating in the vicinity of the AGN: less HI gas is available in AGN runs, though the total amount of gas is preserved across the two settings within each galaxy. . Finally, we show that the two galaxies harbouring the largest BHs have suffered a considerable (up to ∼65 %) reduction in their central dark matter density, pinpointing the role of AGNs in determining the final dark matter mass distribution within dwarf galaxies.
+
 # 2024.01
 https://arxiv.org/pdf/2401.17553.pdf  
 Dark matter measurements combining stellar and HI kinematics: 30% 1−σ outliers with low dark matter content at 5Re  
