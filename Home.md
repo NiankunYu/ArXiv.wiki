@@ -2,6 +2,26 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.02
+https://arxiv.org/pdf/2402.09060.pdf  
+Merge and Strip -- Dwarf Galaxies in Clusters Can Be Formed by Galaxy Mergers  
+Anna Ivleva, Rhea-Silvia Remus, Lucas M. Valenzuela, Klaus Dolag  
+Using the smoothed particle hydrodynamics code Gadget-3, we perform three high-resolution hydrodynamical simulations of mergers between spiral galaxies in a cluster environment, varying the initial orbit of the infalling galaxies with respect to the cluster center.  We demonstrate that cluster environments are capable of stripping tidal dwarf galaxies from the host potential independently of the infall orbit of the merging galaxy pair, without instantly destroying the tidal dwarfs. 
+
+* https://arxiv.org/pdf/2402.07400.pdf  
+The ALMaQUEST Survey XIII: Understanding radial trends in star formation quenching via the relative roles of gas availability and star formation efficiency  
+Hsi-An Pan, Lihwai Lin, Sara L. Ellison, Mallory D. Thorp, Sebastian F. Sanchez and et al.
+ Our analysis reveals that as galaxies move away from the main sequence towards the green valley the radial profile of specific star formation rate surface density (ΣsSFR) is suppressed compared with main sequence galaxies out to a galactocentric radius of 1.5Re(∼ 7 kpc for our sample). A collective analysis of all galaxies reveals that the reduction in star formation within the central regions (R < 0.5 Re) is primarily attributable to a decrease in SFE. Conversely, in the disk regions (R > 0.5 Re), both fgas and SFE contribute to the suppression of star formation. 
+
+https://arxiv.org/pdf/2402.05165.pdf  
+The cold molecular gas in z>~6 quasar host galaxies  
+Melanie Kaasinen, Bram Venemans, Kevin Harrington, A. Leindert Boogaard, A. Romain Meyer and et al.    
+To measure the average excitation and mass of the molecular gas reservoirs in the brightest z > 6.5 QSO hosts, we combined new observations of CO(2–1) emission with existing observations of CO(6–5), CO(7–6), [C i] (2–1), [C ii] 158 μm, and dust-continuum emission. Our new CO(2–1) observations show that even at 780 Myr after the Big Bang, QSO host galaxies can already have molecular gas masses of 1010 M⊙, consistent with a picture in which these z ≳ 6 QSOs reside in massive starbursts that are coevolving with the accreting supermassive black holes. Their high gas versus dynamical masses and extremely high line excitation imply the presence of extremely dense and warm molecular gas reservoirs illuminated by strong interstellar radiation fields.
+
+https://arxiv.org/pdf/2402.05107.pdf  
+Nature of the diffuse emission sources in the H I supershell in the galaxy IC 1613  
+Anastasiya D. Yarovova, Alexei V. Moiseev, Ivan S. Gerasimov, Milica M. Vueti, and et al.
+We present a study of the nearby low-metallicity dwarf galaxy IC 1613, focusing on the search for massive stars and related feedback processes, as well as for faint supernova remnants (SNR) in late stages of evolution.
+
 * https://arxiv.org/pdf/2402.03420.pdf. 
 MUSE-ALMA Haloes X: The stellar masses of gas-rich absorbing galaxies. 
 Ramona Augustin, Cline Proux, Arjun Karki, Varsha Kulkarni, Simon Weng and et al.  
