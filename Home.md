@@ -2,6 +2,12 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.02
+
+* https://arxiv.org/pdf/2402.17004.pdf  
+The Interstellar Medium in Dwarf Irregular Galaxies  
+Deidre A. Hunter, Bruce G. Elmegreen, Suzanne C. Madden   
+Dwarf irregulars (dIrrs) are among the most common type of galaxy in the Universe. They typically have gas-rich, low surface-brightness, metal-poor, and relatively-thick disks. Here we summarize the cur- rent state of our knowledge of the interstellar medium (ISM), including atomic, molecular and ionized gas, along with their dust properties and metals. We also discuss star formation feedback, gas accretion, and mergers with other dwarfs that connect the ISM to the circumgalac- tic and intergalactic media.
+
 https://arxiv.org/pdf/2402.09060.pdf  
 Merge and Strip -- Dwarf Galaxies in Clusters Can Be Formed by Galaxy Mergers  
 Anna Ivleva, Rhea-Silvia Remus, Lucas M. Valenzuela, Klaus Dolag  
