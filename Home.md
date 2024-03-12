@@ -2,6 +2,16 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.02
+https://arxiv.org/pdf/2402.14312.pdf.  
+The Jiao Tong University Spectroscopic Telescope Project. 
+JUST Team ⋆1,2, Chengze Liu2,1, Ying Zu2,1, Fabo Feng1,2, Zhaoyu Li2, Yu Yu and et al. 
+The Jiao Tong University Spectroscopic Telescope (JUST) is a 4.4-meter f/6.0 segmented-mirror telescope dedicated to spectroscopic observations.
+ 
+https://arxiv.org/pdf/2402.13315.pdf.  
+Gas Metallicity of Ram-Pressure Stripped Galaxies at Intermediate Redshift with MUSE Data. 
+Amir H. Khoram, Bianca Poggianti, Alessia Moretti, Benedetta Vulcani, Mario Radovich, Ariel Werle, Marco Gullieuszik, Johan Richard. 
+e examine the distribution of ionized gas metallicity of RPS galaxies in the Abell 2744 (z=0.308) and Abell 370 (z=0.375) clusters observed as part of the MUSE-GTO program. We investigate spatially-resolved and global metallicities in galactic disks and stripped tails, utilizing both a theoretical calibration through a photoionization model and an empirical calibration. the metallicity in the tails reaches up to ∼ 0.6dex lower values than anywhere in the parent disks, with a few exceptions. progressive dilution of metallicity along the tails due to the mixing of intracluster medium and interstellar gas.
+
 * https://arxiv.org/pdf/2402.13749.pdf. 
 Possible origins of anomalous HI gas around MHONGOOSE galaxy, NGC 5068. 
 J. Healy, W. J. G. de Blok, F. M. Maccagni, P. Amram, L. Chemin, F. Combes, B. W. Holwerda, P. Kamphuis and et al.
