@@ -2,6 +2,35 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.02
+* https://arxiv.org/pdf/2402.13749.pdf. 
+Possible origins of anomalous HI gas around MHONGOOSE galaxy, NGC 5068. 
+J. Healy, W. J. G. de Blok, F. M. Maccagni, P. Amram, L. Chemin, F. Combes, B. W. Holwerda, P. Kamphuis and et al.
+we are able to detect low column density H i around NGC 5068 with a 3σ detection limit of NH i = 6.4 × 1017 cm−2 at 90′′ resolution over a 20 km s−1 linewidth. a regularly rotating inner disk coincident with the main star-forming disk of the galaxy, a warped outer disk of low column density gas (NH i < 9 × 1019 cm−2 ), in addition to clumps of gas on the north west side of the galaxy. The morphology and the kinematics of the anomalous gas suggest a possible extra-galactic origin. --> recent accretion
+
+* https://arxiv.org/pdf/2402.13230.pdf.  
+Chemical abundances and ionizing mechanisms in the star-forming double-ring of AM 0644-741 using MUSE data.  
+V. M. A. Gmez-Gonzlez, Y. D. Mayya, J. Zaragoza-Cardiel, G. Bruzual, S. Charlot, G. Ramos-Larios and et al.   
+179 Hii regions in the star-forming double- ring collisional galaxy AM0644-741 at 98.6 Mpc. We determined ionic abundances of He, N, O and Fe using the direct method for the brightest Hii region.  We find that the Hii regions are being photoionized by star clusters with ages ∼ 2.5 − 20 Myr and ionization potential −3.5 <log⟨U⟩< −3.0. In these diagrams, a binary population is needed to reproduce the observables considered in this work.
+
+https://arxiv.org/pdf/2402.12440.pdf
+The morphological mix of dwarf galaxies in the nearby Universe
+I. Lazar1⋆, S. Kaviraj1, A. E. Watkins1, G. Martin2,3,4, B. Bichang’a1 and R. A. Jackson5
+We use a complete, unbiased sample of 257 dwarf (108 M⊙ < M⋆ < 109.5 M⊙) galaxies at z < 0.08, in the COSMOS field, to study the morphological mix of the dwarf population in low-density environments. 43 and 45 percent of dwarfs exhibit the traditional ‘early-type’ (elliptical/S0) and ‘late-type’ (spiral) morphologies respectively, and 10% populate a ‘featureless’ class. ‘CAS’, M20, and the Gini coefficient could help to classify them.
+
+https://arxiv.org/pdf/2402.12497.pdf.  
+Pre-supernova stellar feedback in nearby starburst dwarf galaxies.   
+Lucie E. Rowland, Anna F. McLeod, Azadeh Fattahi, Francesco Belfiore, Giovanni Cresci, Leslie Hunt, and et al.  
+ We study the ionised gas properties and stellar content of individual star-forming regions across three nearby, low-metallicity (12 + log(O/H) ∼ 7.5), dwarf (M∗ ∼ 40 × 106 M⊙) starburst (log(SFR) ∼ −2.8) galaxies (J0921, KKH046, and Leo P) to investigate how massive stars influence their surroundings and how this influence changes as a function of environment. stellar feedback has less of an impact on evolved regions, with both the pressure of the ionised gas and the direct radiation pressure decreasing as a function of HII region size. these stellar feedback mechanisms are dependent on the metallicity of the HII regions.
+
+https://arxiv.org/pdf/2402.12033.pdf
+Constraining the stellar populations of ultra-diffuse galaxies in the MATLAS survey using spectral energy distribution fitting
+Maria Luisa Buzzo1,2★, Duncan A. Forbes1,2, Thomas H. Jarrett3, Francine R. Marleau4, Pierre-Alain Duc5, and  et al.
+We use spectral energy distribution (SED) fitting to place constraints on the stellar populations of 59 ultra-diffuse galaxies (UDGs) in the low-to-moderate density fields of the MATLAS survey. We find that our sample of UDGs can be separated into two main classes. Class A: Comprised of UDGs with lower stellar masses, prolonged star formation histories (SFHs), more elongated, inhabiting less dense environments, hosting fewer GCs, younger, consistent with the classical dwarf MZR, and fainter. Class B: UDGs with higher stellar masses, rapid SFHs, rounder, inhabiting the densest of our probed environments, hosting on average the most numerous GC systems, older, consistent with the high-redshift MZR (i.e., consistent with early-quenching), and brighter.
+
+https://arxiv.org/pdf/2402.11665.pdf
+Fast Outflows and Luminous He II Emission in Dwarf Galaxies with AGN
+Weizhe Liu (刘伟哲) ,1 Sylvain Veilleux,2, 3 Gabriela Canalizo,4 Todd M. Tripp and et al.
+we search for outflows traced by the blueshifted ultraviolet absorption features in three dwarf galaxies with AGN. In one object where the outflow is clearly detected in multiple species, photoionization modeling suggests that this outflow is located ∼0.5 kpc from the AGN, implying a galactic-scale impact. This outflow is much faster and possesses higher kinetic energy outflow rate than starburst-driven outflows in sources with similar star formation rates, and is likely energetic enough to provide negative feedback to its host galaxy as predicted by simulations.
 
 * https://arxiv.org/pdf/2402.17004.pdf  
 The Interstellar Medium in Dwarf Irregular Galaxies  
