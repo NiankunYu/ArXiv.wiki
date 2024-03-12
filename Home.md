@@ -1,7 +1,44 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
+# 2024.03
+https://arxiv.org/pdf/2403.03815.pdf
+GMRT observations of OHM candidates from the ALFALFA survey
+Shouzhi Wang, Zhongzu Wu, Bo Zhang, Yu. Sotnikova, T. Mufakharov, Zhiqiang Shen, Yongjun Chen, Jianfeng Wu
+We present the results of our observations using the Giant Meterwave Radio Telescope (GMRT) to investigate the radio continuum and OH line emission of 10 OHM candidates from the ALFALFA survey. we have identified two sources, AGC115713 and AGC249507, which display compact OH line emission that are spatially associated with radio continuum emission. On the contrary, no significant spectral line emission were detected in the remaining eight OHM candidates using our full GMRT dataset. 
+
+https://arxiv.org/pdf/2403.00904.pdf
+Dynamical modelling and origin of gas turbulence in z ∼ 4.5 galaxies
+F. Roman-Oliveira1, F. Rizzo2, 3, and F. Fraternali1
+we investigate the dynamics of four gas discs in galaxies at z ∼ 4.5 observed with ALMA in the [CII] 158 μm fine-structure line. Finally, we investigate the position of our galaxies in the context of local scaling relations, in particular the stellar-to-halo mass and Tully-Fisher analogue relations.
+
+https://arxiv.org/pdf/2403.01764.pdf.  
+A study of the merging dwarf galaxy VCC322.  
+Lanyue Zhang, Yinghe Zhao, Hongxin Zhang.  
+Galaxy interactions and mergers can enhance or reduce star formation, but a complete understanding of the involved processes is still lacking. We present a study on a dwarf merger remnant in the Virgo cluster, VCC322, which might form a triple system with VCC334 and VCC319. We identify a prominent long and straight tail-like substructure that has a size comparable to its host galaxy VCC322. Our finding of shock excitation of optical emission lines indicates that interaction-induced shock may contribute to the heating of cold gas and suppression of star formation.
+
+* https://arxiv.org/pdf/2403.00734.pdf
+MIGHTEE-HI: HI galaxy properties in the large scale structure environment at z~0.37 from a stacking experiment. 
+Francesco Sinigaglia, Giulia Rodighiero, Ed Elson, Alessandro Bianchetti, Mattia Vaccari, Natasha Maddox, and et al.  
+We present the first measurement of HI mass of star-forming galaxies in different large scale structure environments from a blind survey at z ∼ 0.37. In particular, we carry out a spectral line stacking analysis considering 2875 spectra of colour-selected star-forming galaxies undetected in HI at 0.23 < z < 0.49 in the COSMOS field, extracted from the MIGHTEE-HI Early Science datacubes. We report an HI excess compared to the full sample in satellite galaxies (MHI = (11.31 ± 1.22) × 109, at ∼ 10.2σ) and in filaments (MHI = (11.62 ± 0.90) × 109. Conversely, we report non-detections for the central and knot galaxies subsamples, which appear to be HI-deficient.
+
+https://arxiv.org/pdf/2403.00181.pdf
+Gas-dynamical Mass Measurements of the Supermassive Black Holes in the Early-Type Galaxies NGC 4786 and NGC 5193 from ALMA and HST Observations. 
+Kyle M. Kabasares, Jonathan H. Cohn, Aaron J. Barth, Benjamin D. Boizelle, Jared Davidson, Janelle M. Sy, and et al.  
+The central region in each galaxy contains a circumnuclear disk that exhibits orderly rotation with projected
+line-of-sight velocities of ∼270kms−1. As a result, our models do not tightly constrain the central black hole mass in either galaxy, but they prefer the presence of a central massive object (10^8 M_sun) in both galaxies.
+
 # 2024.02
+https://arxiv.org/pdf/2402.18291.pdf
+Molecular gas scaling relations for local star forming galaxies in the low-M∗ regime
+B. Hagedorn, C. Cicone, M. Sarzi, A. Saintonge, P. Severgnini, C. Vignali, S. Shen, K. Rubinur and et al.
+We derive molecular gas fractions (fmol = Mmol/M∗) and depletion times (τmol = Mmol/SFR) for 353 galaxies representative of the local star-forming population with 108.5 M⊙ < M∗ < 1010.5 M⊙ drawn from the ALLSMOG and xCOLDGASS surveys of CO(2- 1) and CO(1-0) line. group environment is unlikely to have a large systematic effect on the molecular gas content of star-forming galaxies in the local universe. emission.
+
+https://arxiv.org/pdf/2402.16957.pdf
+The outskirts of M33: Tidally induced distortions versus signatures of gas accretion
+Edvige Corbelli1 and Andreas Burkert2
+a closer passage of M33 around M31 cannot, however, be responsible for the observed morphological features. We suggest that more recent gas accretion events, possibly from a cosmic filament, might cause the misalignment of the outer disk of M33 after the rapid inner disk formation.
+
 https://arxiv.org/pdf/2402.14312.pdf.  
 The Jiao Tong University Spectroscopic Telescope Project. 
 JUST Team ⋆1,2, Chengze Liu2,1, Ying Zu2,1, Fabo Feng1,2, Zhaoyu Li2, Yu Yu and et al. 
