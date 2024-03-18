@@ -2,6 +2,36 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.03
+https://arxiv.org/pdf/2403.10491.pdf  
+Detection of ionized hydrogen and oxygen from a very luminous and young galaxy 13.4 billion years ago
+Jorge A. Zavala, Marco Castellano, Hollis B. Akins, Tom J. L. C. Bakx, Denis Burgarella, Caitlin M. Casey, Óscar A. Chávez Ortiz, and et al.  
+Here, we present the first detection of a hydrogen recombination line (Hα) and doubly-ionizedoxygen([OIII]4959,5007A ̊)atz>10us- ing the JWST Mid-Infrared Instrument, MIRI. These detections place the bright galaxy GHZ2/GLASS-z12 at z = 12.33 ± 0.02, making it the most distant astronom- ical object with direct spectroscopic detection of these lines and the brightest confirmed object at this epoch.  
+
+https://arxiv.org/pdf/2403.09957.pdf
+Suppression of Star Formation in Galaxy Pairs
+Shuai Feng, Shi-Yin Shen, Fang-Ting Yuan, Wen-Xin Zhong, Wen-Yuan Cui, Lin-Lin Li
+By comparing the star formation rate between late-type galaxies in galaxy pairs and those in the isolated environment, we detect the signal of star formation suppres- sion in galaxy pairs at dp < 100 kpc and 200 kpc < dp < 350 kpc. Based on these findings, we infer that star formation suppression in wide galaxy pairs is actually a result of galaxy conformity, while in close galaxy pairs, it stems from the influence of hot circum-galactic medium surrounding companion galaxies.
+
+https://arxiv.org/pdf/2403.09186.pdf  
+TangoSIDM Project: Is the Stellar Mass Tully-Fisher relation consistent with SIDM?  
+Camila Correa, Matthieu Schaller, Joop Schaye, Sylvia Ploeckinger, Josh Borrow, Yannick Bahe  
+The enhanced dark matter density in the central regions of galaxies causes a deviation in the slope of the Tully-Fisher relation, which significantly diverges from the observational data. In contrast, the Tully-Fisher relation derived from CDM models aligns well with observations.
+
+https://arxiv.org/pdf/2403.09174.pdf  
+Properties of a Fading AGN from SDSS-IV MaNGA  
+Hao Mo, Yan-Mei Chen, Zhi-Yun Zhang, Alexei Moiseev, Dmitry Bizyaev, Yong Shi, and et al.  
+The central region with a projected radius of ∼2.4 kpc is characterized as LINER-like line ratios while the outskirts extended to ∼15 kpc show Seyfert-like line ratios. The [O iii]𝜆5007 luminosity of the Seyfert regions is a factor of 37 (2) higher than the LINER regions without (with) dust attenuation correction, suggesting that the AGN activity decreases at least ∼8 × 103 yrs (∼2.4 kpc/light-speed) ago. The tidal feature in DESI image and star-gas misalignment suggest this galaxy is a merger remnant. Combining all these observational results as well as public available X-ray and MIR luminosities, we confirm this is a fading AGN, the merger process kick-started the central engine to quasar phase which ionized gas composed of tidal debris, and now the activity of the central black hole decreases.
+
+https://arxiv.org/pdf/2403.08717.pdf  
+A too-many dwarf galaxy satellites problem in the M83 group  
+Oliver Müller, Marcel S. Pawlowski, Yves Revaz, Aku Venhola, Marina Rejkuba, Michael Hilker, Katharina Lutz  
+By employing distancemeasurementswerecoveralistofconfirmeddwarfgalaxieswithin330kpcaroundM83downtoamagnitudeofMV =−10. We found that both the state-of-the-art hydrodynamical cosmological simulation Illustris-TNG50 and theoretical predictions agree with the number of confirmed satellites around M 83 at the bright end of the luminosity function (>108 solar masses) but underestimate it at the faint end (down to 106 solar masses) at more than 3σ and 5σ levels, respectively. This indicates a too-many satellites problem in ΛCDM for M 83.
+
+https://arxiv.org/pdf/2403.07742.pdf
+Satellite quenching and morphological transformation of galaxies in groups and clusters  
+M. Oxland, L. C. Parker, R. R. de Carvalho, V. M. Sampaio  
+We make a distinction between galaxies falling into groups (13 ≤ log (𝑀halo/𝑀⊙) < 14) and clusters (log (𝑀halo/𝑀⊙) ≥ 14), and compare to a large sample of field galaxies. Using galaxy position in projected phase space as a proxy for time since infall, we study how galaxy specific star formation rate (sSFR) and morphology, parameterized by the bulge-to-total light ratio (B/T), change over time. After controlling for stellar mass, we find clear trends of increasing quenched and elliptical fractions as functions of infall time for galaxies falling into both groups and clusters. The trends are strongest for low mass galaxies falling into clusters.  Our analysis favours quenching mechanisms that act quickly to suppress star formation, while other mechanisms that act on longer timescales transform morphology through bulge growth and disc fading.
+
 https://arxiv.org/pdf/2403.03815.pdf
 GMRT observations of OHM candidates from the ALFALFA survey
 Shouzhi Wang, Zhongzu Wu, Bo Zhang, Yu. Sotnikova, T. Mufakharov, Zhiqiang Shen, Yongjun Chen, Jianfeng Wu
