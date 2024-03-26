@@ -2,6 +2,53 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.03
+https://arxiv.org/pdf/2403.13610.pdf  
+Interstellar medium and star formation  
+S. Paron  
+This work introduces to the interstellar medium, cradle of the stars, and makes focus on the interstellar structures distributed in the different spatial scales related to the collapse of the gas that gives rise to the star formation processes.
+
+https://arxiv.org/pdf/2403.13329.pdf  
+What have we learned about the life cycle of radio galaxies from new radio surveys  
+Raffaella Morganti  
+highlighting some of the new results characterising the properties of dying/remnant and restarted radio sources and what has been learned about the life cycle of radio AGN. The comparison with the predictions from numerical simulations is also discussed. The results so far show that remnant and restarted radio AGN have a variety of properties which make these objects more complex than previously thought.
+![image](https://github.com/NiankunYu/ArXiv/assets/109138113/487bec69-ffa5-4a29-a0d0-24c275efd0ce)
+
+https://arxiv.org/pdf/2403.13751.pdf  
+The properties and kinematics of HCN emission across the closest starburst galaxy NGC 253 observed with ALMA  
+Ivana Beslic, Ashley T. Barnes, Frank Bigiel, Maria Jesus Jimenez-Donaire, Antonio Usero, Jonathan D. Henshaw, Christopher Faesi, Adam K. Leroy and et al.  
+The observations cover the inner 8.6′ of the galaxy disk at a spatial resolution of 300 pc. the denser molecular gas traced by HCN piles up in a ring-like structure at a radius of 2 kpc. The HCN emission is enhanced by 2 orders of magnitude in the central 2 kpc regions, beyond which its intensity decreases with increasing galactocentric distance. We argue that using information about spectroscopic features of molecular emission is an important aspect of understanding molec- ular properties in galaxies.
+
+https://arxiv.org/pdf/2403.12754.pdf  
+Ring nebulae around Wolf-Rayet stars in M33 as seen by SITELLE  
+Selin Tuquet, Nicole St. -Louis, Laurent Drissen, Sylvain Raaijmakers, Laurie Rousseau-Nepton, René Pierre Martin, Carmelle Robert, Philippe Amram  
+ we detect a clear association with a circumstellar bubble around 33 of 178 Wolf-Rayet (WR) stars (19\%). Our results show that the presence of bubbles does not correlate with the spectral type of the central star. The mean diameter of the WR nebulae we have found is 21 parsecs.
+
+https://arxiv.org/pdf/2403.12130.pdf  
+Almost Optically Dark Galaxies in DECaLS (I): Detection, Optical Properties and Possible Origins  
+Lin Du, Wei Du, Cheng Cheng, Ming Zhu, Haiyang Yu, Hong Wu  
+We report the discovery of eight optical counterparts of ALFALFA extragalactic objects from DECaLS, five of which are discovered for the first time. They are faint and blue, with low surface brightness, irregular morphologies, low stellar mass, and low SFR, but high HI-to-stellar mass ratios; deviate from the scaling relations between Hi and optical properties defined by the ALFALFA sample and the baryonic Tully-Fisher relation. Based on their physical properties and environments, we speculate that six of these objects may have originated from tidal processes, while the remaining two appear to have isolated origins.
+
+https://arxiv.org/pdf/2403.12927.pdf  
+Feedback and galaxy dynamics: A study of turbulence and star formation in 34 galaxies using the PHANGS survey  
+Bruce G. Elmegreen  
+The local velocity dispersion of molecular gas, sigma, increases with Sigma_SFR, but the virial parameter, alpha_vir, is about constant, suggesting the molecular gas remains self-gravitating. The correlation arises because sigma depends on the molecular surface density, Sigma_mol, and object cloud mass, M_mol, with the usual molecular cloud correlations, while Sigma_SFR increases with both of these quantities because of a nearly constant star formation efficiency for CO. These results suggest important roles for both feedback and galactic dynamics. 
+
+https://arxiv.org/pdf/2403.10593.pdf  
+Circumnuclear Multi-phase Gas in the Circinus Galaxy. VI. Detectability of Molecular Inflow and Atomic Outflow  
+Shunsuke Baba, Keiichi Wada, Takuma Izumi, [Yuki Kudoh](https://www.benty-fields.com/user_profile/21032), Kosei Matsumoto  
+we performed molecular and atomic line transfer calculations based on a physics-based 3D radiation-hydrodynamic model. These results suggest that HCN or HCO+ and [C I] lines are effective for observing pc-scale inflows and outflows, respectively. The simulation contains lots of emission lines. 
+
+https://arxiv.org/pdf/2403.11615.pdf  
+Effects of galaxy environment on merger fraction  
+W. J. Pearson, D. J. D. Santos, T. Goto, T. -C. Huang, S. J. Kim, H. Matsuhara, A. Pollo, S. C. -C. Ho and et al.  
+We identified galaxy groups and clusters in the North Ecliptic Pole using a friends-of-friends algorithm and the local density. Once identified, we determined the central galaxies, group radii, velocity dispersions, and group masses of these groups and clusters.
+the merger fraction increases as local density increases and decreases as the velocity dispersion increases, as is often found in literature. A decrease in merger fraction as the group mass increases is also found. The increasing relation between group radii and merger fraction may be a result of larger groups having smaller velocity dispersion at a larger distance from the centre or larger groups hosting smaller, infalling groups with more mergers. However, we do not find evidence of smaller groups having higher merger fractions.
+
+https://arxiv.org/pdf/2403.12130.pdf  
+Almost Optically Dark Galaxies in DECaLS (I): Detection, Optical Properties and Possible Origins  
+Lin Du, Wei Du, Cheng Cheng, Ming Zhu, Haiyang Yu, Hong Wu  
+We report the discovery of eight optical counterparts of ALFALFA extragalactic objects (without optical counterparts in SDSS) from DECaLS, five of which are discovered for the first time.  They are faint and blue (𝑔 − 𝑟 = −0.35 ∼ 0.55), with quite low surface brightness (𝜇g,peak = 24.88 ∼ 26.41 mag/arcsec2), irregular morphologies, low stellar masses (log10(𝑀∗/𝑀⊙) = 5.27 ∼ 7.15), low star formation rates (𝑆𝐹𝑅 = 0.21 ∼ 9.24 × 10−3 𝑀⊙ yr−1), and remarkably high Hi-to-stellar mass ratios (log10(𝑀Hi/𝑀∗) = 1.72 ∼ 3.22, except AGC 215415). They deviate from the scaling relations between Hi and optical properties defined by the ALFALFA sample and the baryonic Tully-Fisher relation. They agree well with the main sequence of star- forming galaxies but exhibit low star-forming efficiency. Based on their physical properties and environments, we speculate that six of these objects may have originated from tidal processes, while the remaining two appear to have isolated origins. They may have had a relatively calm evolutionary history and only begun to form stars recently.
+
 https://arxiv.org/pdf/2403.10491.pdf  
 Detection of ionized hydrogen and oxygen from a very luminous and young galaxy 13.4 billion years ago
 Jorge A. Zavala, Marco Castellano, Hollis B. Akins, Tom J. L. C. Bakx, Denis Burgarella, Caitlin M. Casey, Óscar A. Chávez Ortiz, and et al.  
