@@ -2,6 +2,11 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.03
+https://arxiv.org/pdf/2403.14751.pdf  
+GOALS-JWST: The Warm Molecular Outflows of the Merging Starburst Galaxy NGC 3256  
+Thomas Bohn, Hanae Inami, Aditya Togi, Lee Armus, Thomas S. -Y. Lai, Loreto Barcos-Munoz, Yiqing Song, and et al.  
+We detect collimated outflowing warm H2 gas originating from the southern nucleus. Within the observed region, the maximum intrinsic velocities of the outflow reach up to ∼1,000 km s−1, and extend out to a distance of 0.7 kpc. The outflow time scale is about 7×105 yr, resulting in a mass outflow rate of M ̇ warm,out = 1.3 M⊙ yr−1 and kinetic power of P warm,out ∼ 2 × 1041 erg s−1.
+
 https://arxiv.org/pdf/2403.13610.pdf  
 Interstellar medium and star formation  
 S. Paron  
