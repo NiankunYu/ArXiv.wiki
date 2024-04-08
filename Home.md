@@ -2,6 +2,7 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.04
+https://arxiv.org/pdf/2404.03300.pdf
 MusE GAs FLOw and Wind (MEGAFLOW) XI. Scaling relations between outflows and host galaxy properties
 Ilane Schroetter, Nicolas F. Bouché, Johannes Zabl, Martin Wendt, Maxime Cherrey, Ivanna Langan, Joop Schaye, Thierry Contini
 We find that Vout (η) is (anti-)correlated with SFR and SFR surface density. We extend the formalism of momentum-driven outflows of Heckman et al. to show that it applies not only to down the barrel studies but also to winds probed by background quasars, suggesting a possible universal wind formalism.
