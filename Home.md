@@ -1,7 +1,33 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
+# 2024.04
+
 # 2024.03
+https://arxiv.org/pdf/2403.19843.pdf  
+Molecular Gas and the Star Formation Process on Cloud Scales in Nearby Galaxies  
+Eva Schinnerer, Adam K. Leroy  
+
+https://arxiv.org/pdf/2403.18043.pdf  
+MUSE view of PDS 456: kpc-scale wind, extended ionized gas and close environment  
+A. Travascio, E. Piconcelli, M. Bischetti, G. Cresci, C. Feruglio, M. Perna, G. Vietri, S. Carniani  
+Our findings reveal a complex circumgalactic medium around PDS 456, extending up to a maximum projected size of ≈46 kpc. This includes a reservoir of gas with a mass of ∼ 107 − 108 M⊙, along with eight companion galaxies, and a multi-phase outflow. 
+
+https://arxiv.org/pdf/2403.16235.pdf  
+ The Next Generation Virgo Cluster Survey (NGVS). III. A Catalog of Surface Brightness Fluctuation Distances and the Three-Dimensional Distribution of Galaxies in the Virgo Cluster  
+Michele Cantiello, John P. Blakeslee, Patrick Côté, Gabriella Raimondo, Jean-Charles Cuillandre, Patrick R. Durrell, Stephen Gwyn, Nandini Hazra and et al.  
+we present a refined calibration and SBF distances for 278 galaxies extending several magnitudes fainter than in previous work. The derived distances have uncertainties of 5-12% depending on the properties of the individual galaxies.  Virgo has a famously complex structure with numerous subclusters, clouds and groups; we associate individual galaxies with the various substructures and map their three-dimensional spatial distribution. 
+
+https://arxiv.org/pdf/2403.16807.pdf  
+A serendipitous discovery of HI-rich galaxy groups with MeerKAT  
+M. Glowacki, L. Albrow, T. Reynolds, E. Elson, E. K. Mahony, J. R. Allison  
+We report the serendipitous discovery of 49 HI-rich galaxies in a 2.3-hour Open Time observation with MeerKAT. (1) )show the H I data: H I mass, intensity, and velocity maps; (2) at least three Hi-rich galaxy groups have been detected, potentially as part of a supergroup. Also galaxy interaction. 6 rotation curves with BBarolo —> mass model and dark matter halo mass; (3) cross-match the detections with PanSTARRS, WISE, and GALEX, and obtain stellar masses and star formation rates; (4) One potential OH megamaser
+
+https://arxiv.org/pdf/2403.16011.pdf  
+Uncovering the Ghostly Remains of an Extremely Diffuse Satellite in the Remote Halo of NGC\,253  
+Sakurako Okamoto, Annette M. N. Ferguson, Nobuo Arimoto, Itsuki Ogami, Rokas Zemaitis, Masashi Chiba, Mike J. Irwin, In Sung Jang and et al.  
+observation: Subaru Near-Field Cosmology Survey. The colour-magnitude diagram shows a dominant old (∼ 10 Gyr) and metal-poor ([M/H] = −1.5±0.1 dex) stellar population, as well as several candidate thermally-pulsing asymptotic giant branch stars. While unambiguous evidence of tidal disruption in these systems has not yet been demonstrated, the morphology of NGC253-SNFC-dw1 clearly shows that this is a natural path to produce such diffuse and extended galaxies.
+
 https://arxiv.org/pdf/2403.14751.pdf  
 GOALS-JWST: The Warm Molecular Outflows of the Merging Starburst Galaxy NGC 3256  
 Thomas Bohn, Hanae Inami, Aditya Togi, Lee Armus, Thomas S. -Y. Lai, Loreto Barcos-Munoz, Yiqing Song, and et al.  
