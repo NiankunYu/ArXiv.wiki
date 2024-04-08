@@ -2,12 +2,44 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.04
+MusE GAs FLOw and Wind (MEGAFLOW) XI. Scaling relations between outflows and host galaxy properties
+Ilane Schroetter, Nicolas F. Bouché, Johannes Zabl, Martin Wendt, Maxime Cherrey, Ivanna Langan, Joop Schaye, Thierry Contini
+We find that Vout (η) is (anti-)correlated with SFR and SFR surface density. We extend the formalism of momentum-driven outflows of Heckman et al. to show that it applies not only to down the barrel studies but also to winds probed by background quasars, suggesting a possible universal wind formalism.
+Under this formalism, we find a clear distinction between “strong” and “weak” outflows where “strong” outflows seem to have tighter correlations with galaxy properties (SFR or galaxy stellar mass) than “weak” outflows.
 
-# 2024.03
-https://arxiv.org/pdf/2403.19843.pdf  
+https://arxiv.org/pdf/2404.02339.pdf.  
+The Baryonic Tully-Fisher Relation I: WISE/Spitzer Photometry
+Francis Duey, James Schombert, Stacy McGaugh, Federico Lelli
+the SPARC (Spitzer Photometry and Accurate Rotation Curves) sample. We outline the behavior of SDSS g, W1 and IRAC 3.6 colors with respect to underlying SED features. We also note a previously unknown correlation between WISE colors and the central surface brightness, probably related to the low metallicity of low surface brightness dwarfs. 
+
+* https://arxiv.org/pdf/2404.02793.pdf.  
+xGASS: The scatter of the HI-halo mass relation of central galaxies.  
+Manasvee Saraf, Luca Cortese, O. Ivy Wong, Barbara Catinella, Steven Janowiecki, Jennifer A. Hardwick.  
+Our findings reveal a flat median relation at log10(𝑀HI,c/M⊙) ≈ 9.40, across 11.1 < log10(𝑀halo/M⊙) < 14.1. This flat relation stems from the statistical dominance of star-forming, disc galaxies at low 𝑀halo in combination with the increasing prevalence of passive, high stellar-concentration systems at higher 𝑀halo.
+
+https://arxiv.org/pdf/2404.01427.pdf. 
+Quantitative analysis of the molecular gas morphology in nearby disk galaxies. 
+Takashi Yamamoto, Daisuke Iono, Toshiki Saito, Nario Kuno, Sophia K. Stuber, Daizhong Liu, Thomas G. Williams. 
+We present a quantitative and statistical analysis of the molecular gas morphology in 73 nearby galaxies using high spatial resolution CO (J = 2–1) data obtained from the Atacama Large Millimeter/submillimeter Array (ALMA) by the PHANGS large program. We applied three model-independent parameters: Concentration (C), Asymmetry (A), and Clumpiness (S)
+
+* https://arxiv.org/pdf/2404.01774.pdf.  
+MHONGOOSE - A MeerKAT Nearby Galaxy HI Survey. 
+W. J. G. de Blok, J. Healy, F. M. Maccagni, the MHONGOOSE survey team. 
+The MHONGOOSE (MeerKAT H i Observations of Nearby Galactic Objects: Observing Southern Emitters) survey maps the distribution and kinematics of the neutral atomic hydrogen (H i) gas in and around 30 nearby star-forming spiral and dwarf galaxies to extremely low H i column densities. The H i column density sensitivity (3σ over 16 km s−1 ) ranges from ∼ 5 · 1017 cm−2 at 90′′ resolution to ∼ 4 · 1019 cm−2 at the highest resolution of 7′′. 
+
+https://arxiv.org/pdf/2404.01918.pdf.  
+The onset of bar formation in a massive galaxy at z∼3.8.  
+Aristeidis Amvrosiadis, Samuel Lange, James Nightingale, Qiuhan He, Carlos S. Frenk and et al.   
+We examine the morphological and kinematical properties of SPT-2147, a strongly lensed, massive, dusty, star-forming galaxy
+at 𝑧 = 3.762. Combining data from JWST, HST, and ALMA, we study the galaxy’s stellar emission, dust continuum and gas
+properties. The imaging reveals a central bar structure in the stars and gas embedded within an extended disc with a spiral
+arm-like feature.  the formation of bars in galaxies begins earlier in the history of the Universe than previously thought and can also occur in galaxies with elevated gas fractions.
+
+* https://arxiv.org/pdf/2403.19843.pdf  
 Molecular Gas and the Star Formation Process on Cloud Scales in Nearby Galaxies  
 Eva Schinnerer, Adam K. Leroy  
 
+# 2024.03
 https://arxiv.org/pdf/2403.18043.pdf  
 MUSE view of PDS 456: kpc-scale wind, extended ionized gas and close environment  
 A. Travascio, E. Piconcelli, M. Bischetti, G. Cresci, C. Feruglio, M. Perna, G. Vietri, S. Carniani  
