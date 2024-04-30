@@ -2,6 +2,44 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.04
+https://arxiv.org/pdf/2404.12616  
+MAUVE: A 6 kpc bipolar outflow launched from NGC 4383, one of the most HI-rich galaxies in the Virgo cluster  
+Adam B. Watts, Luca Cortese, Barbara Catinella, Amelia Fraser-McKelvie, Eric Emsellem, Lodovico Coccato, Jesse van de Sande, Toby H. Brown and et al.  
+ We present the first results from the new VLT/MUSE large program MAUVE (MUSE and ALMA Unveiling the Virgo Environment), which aims to understand the gas-star formation cycle within the context of the Virgo cluster environment. NGC 4383, which hosts a ∼ 6 kpc bipolar outflow fuelled by one of Virgo’s most H i-rich discs. The spectacular MUSE data reveal the clumpy structure and complex kinematics of the ionised gas in this M82-like outflow at 100 pc resolution. Using the ionised gas geometry and kinematics we constrain the opening half-angle to 𝜃 = 25 − 35◦, while the average outflow velocity is ∼ 210 km s−1.
+
+https://arxiv.org/pdf/2404.11260  
+WISDOM Project -- XXIV. Cross-checking supermassive black hole mass estimates from ALMA CO gas kinematics and SINFONI stellar kinematics in the galaxy NGC 4751  
+We present high angular resolution (0.19 arcsec or ≈ 24 pc) Atacama Large Millimeter/submillimeter Array observations of
+the 12 CO(3–2) line emission of the early-type galaxy NGC 4751, which reveal a highly-inclined regularly-rotating molecular gas disc
+with clear central Keplerian motions. Assuming a cylindrically-aligned velocity ellipsoid (JAM ) we infer 𝑀 = (2.52 ± 0.36) × 109 M , while assuming a spherically-aligned cylBH ⊙
+velocity ellipsoid (JAM ) we infer 𝑀 = (3.24 ± 0.87) × 109 M . Our derived masses are all consistent with one another.
+
+https://arxiv.org/pdf/2404.10059  
+Beyond the Rings: Polar Ring Galaxy NGC 4262 and its Globular Cluster System  
+Akhil Krishna R, Sreeja S Kartha, Blesson Mathew  
+We utilize wide and deep field observations of the CFHT as part of the NGVS to investigate the GCS of NGC4262. We presented the first optical image of NGC4262 with an optically faint ring component. The photometric analysis of the GCS displays a distinct color bimodality.
+PRGs are an intermediate phase connecting ongoing mergers and quiescent galaxies.
+
+https://arxiv.org/pdf/2404.10432  
+The evolutionary pathways of disk galaxies with different sizes  
+Hong-Chuan Ma, Min Du, Luis C. Ho, Ming-jie Sheng, Shihong Liao  
+ It is confirmed that disk galaxies inherit the angular momentum of their parent dark matter halos. More
+compact galaxies form earlier within halos possessing lower specific angular momentum through heightened star formation during
+the early phase at redshifts above 2. During the later phase, the size of extended galaxies experiences more pronounced growth by
+accreting gas with high angular momentum.
+![image](https://github.com/NiankunYu/ArXiv/assets/109138113/bd06a451-ca10-403f-a43f-acce747ab153)
+
+
+* https://arxiv.org/pdf/2404.09422  
+FEASTS Combined with Interferometry (I): Overall Properties of Diffuse HI and Implications for Gas Accretion in Nearby Galaxies  
+JING WANG (王菁),1 XUCHEN LIN (林旭辰),1 DONG YANG (杨冬),1 LISTER STAVELEY-SMITH,2, 3 FABIAN WALTER, and et al.  
+The THINGS’ observation missed HI with a median of 23% due to the short-spacing problem of interferometry and limited sensitivity. . Most of the diffuse HI is cospatial with the dense HI and has a typical column density of 1017.7– 1020.1 cm−2. Comparing with existing models, these results are consistent with a possible link between tidal interactions, the formation of diffuse HI, and gas accretion.
+
+https://arxiv.org/pdf/2404.06537  
+Exploring the nature of dark matter with the extreme galaxy AGC 114905  
+Pavel E. Mancera Piña, Giulia Golini, Ignacio Trujillo, Mireia Montes  
+AGC 114905 is a dwarf gas-rich ultra-diffuse galaxy seemingly in tension with the cold dark matter (CDM) model. We revisit the rotation curve decomposition of the galaxy, and we explore different mass models in the context of CDM, self-interacting dark matter (SIDM), fuzzy dark matter (FDM) or Modified Newtonian Dynamics (MOND). Within the uncertainties, SIDM and FDM remain feasible candidates to explain the observed kinematics of AGC 114905.
+
 https://arxiv.org/pdf/2404.03300.pdf
 MusE GAs FLOw and Wind (MEGAFLOW) XI. Scaling relations between outflows and host galaxy properties
 Ilane Schroetter, Nicolas F. Bouché, Johannes Zabl, Martin Wendt, Maxime Cherrey, Ivanna Langan, Joop Schaye, Thierry Contini
