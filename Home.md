@@ -2,6 +2,11 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.04
+https://arxiv.org/pdf/2404.14490  
+An Excess of AGNs Triggered by Galaxy Mergers in MaNGA Galaxies of Stellar Mass ∼1011 M⊙  
+Julia M. Comerford, Rebecca Nevin, James Negus, R. Scott Barrows, Michael Eracleous, Francisco Müller-Sánchez, Namrata Roy, Aaron Stemo  
+We find an excess of AGNs in mergers, relative to non-mergers, for galaxies with stellar mass ∼ 1011 M⊙, where the AGN excess is somewhat stronger in major mergers than in minor mergers. Further, when we combine minor and major mergers and sort by merger stage, we find that the highest AGN excess occurs in post-coalescence mergers in the highest mass galaxies. However, we find no evidence of a correlation between galaxy mergers and AGN luminosity or accretion rate.
+
 https://arxiv.org/pdf/2404.12616  
 MAUVE: A 6 kpc bipolar outflow launched from NGC 4383, one of the most HI-rich galaxies in the Virgo cluster  
 Adam B. Watts, Luca Cortese, Barbara Catinella, Amelia Fraser-McKelvie, Eric Emsellem, Lodovico Coccato, Jesse van de Sande, Toby H. Brown and et al.  
