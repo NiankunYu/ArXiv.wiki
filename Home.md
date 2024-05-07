@@ -2,6 +2,56 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.05
+https://arxiv.org/pdf/2405.01637.  
+The SDSS-V Local Volume Mapper (LVM): Scientific Motivation and Project Overview
+Niv Drory, Guillermo A. Blanc, Kathryn Kreckel, Sebastian F. Sanchez, Alfredo Mejia-Narvaez, Evelyn J. Johnston, Amy M. Jones and et al. 
+The LVM is an integral-field spectroscopic survey of the Milky Way, Magellanic Clouds, and of a sample of local volume galaxies, connecting resolved pc-scale individual sources of feedback to kpc-scale ionized interstellar medium (ISM) properties. The 4-year survey covers the southern Milky Way disk at spatial resolutions of 0.05 to 1 pc, the Magellanic Clouds at 10 pc resolution, and nearby large galaxies at larger scales totaling >4300 square degrees of sky, and more than 55M spectra.
+
+https://arxiv.org/pdf/2405.01910. 
+Unveiling the Bulge-Disc Structure, AGN Feedback, and Baryon Landscape in a Massive Spiral Galaxy with Mpc-Scale Radio Jets.  
+Joydeep Bagchi, Shankar Ray, Suraj Dhiwar, Pratik Dabhade, Aaron Barth, Luis C. Ho, Mohammad S. Mirakhor, and et al.  
+
+https://arxiv.org/pdf/2405.00944. 
+Repainting the colour-mass diagrams by unearthing the green mountain: dust-rich S0 galaxies in the colour-(galaxy stellar mass) diagram, and the colour-(black hole mass) relations for dust-poor versus dust-rich galaxies.  
+Alister W. Graham.  
+![image](https://github.com/NiankunYu/ArXiv/assets/109138113/fadcfe54-a8be-49e8-b7e3-395fc2fe476a)
+
+https://arxiv.org/pdf/2405.00774.  
+The NIRVANDELS Survey: the stellar and gas-phase mass-metallicity relations of star-forming galaxies at z = 3.5.  
+T. M. Stanton, F. Cullen, R. J. McLure, A. E. Shapley, K. Z. Arellano-Córdova, R. Begley, R. Amorín and et al.  
+We present determinations of the gas-phase and stellar metallicities of a sample of 65 star-forming galaxies at 𝑧 ≃ 3.5 using
+rest-frame far-ultraviolet (FUV) spectroscopy from the VANDELS survey in combination with follow-up rest-frame optical
+spectroscopy from VLT/KMOS and Keck/MOSFIRE. α -enhanced abundance ratios are ubiquitous in high-redshift star-forming galaxies, as expected for young systems whose interstellar medium is primarily enriched by core-collapse supernovae. 
+
+https://arxiv.org/pdf/2405.00107.  
+Impacts of bar-driven shear and shocks on star formation.  
+Taehyun Kim, Dimitri A. Gadotti, Miguel Querejeta, Isabel Pérez, Almudena Zurita, Justus Neumann and et al.  
+For four barred galaxies, we present H{\alpha} velocity gradient maps that highlight bar-driven shocks and shear using data from the PHANGS-MUSE and PHANGS-ALMA surveys which allow us to study bar kinematics in unprecedented detail. star formation is inhibited where bar-driven shear and shocks are strong.
+
+https://arxiv.org/pdf/2405.00115.    
+Direct Evidence of a Major Merger in the Perseus Cluster.  
+Kim HyeongHan, M. James Jee, Wonki Lee, John ZuHone, Irina Zhuravleva, Wooseok Kang, Ho Seong Hwang.  
+Although the Perseus cluster has often been regarded as an archetypical relaxed galaxy cluster, several lines of evidence including cold fronts, asymmetric plasma morphology, filamentary galaxy distribution, etc., provide a conflicting view of its dynamical state, suggesting that the cluster might have experienced a major merger. Moreover, a significant (>3σ) mass bridge is detected between the Perseus main and sub clusters, which serves as direct evidence of gravitational interaction. a ~3:1 major merger can create the cold front observed ~700 kpc east of the main cluster core and also generate the observed mass bridge through multiple core crossings. 
+
+https://arxiv.org/pdf/2405.00481.  
+Main sequence of star formation and colour bimodality considering galaxy environment.  
+Pius Privatus, Umananda Dev Goswami.  
+ the environment in which the galaxies reside influences the shape of the star formation main sequence, quenching and hence colour bimodality especially for star-forming and composite galaxies while for Seyfert and low-ionization nuclear emission-line region galaxies, there is a mild impact. 
+
+https://arxiv.org/pdf/2404.18999.  
+CO Observations of Early-mid Stage Major-mergers in MaNGA Survey.  
+Qingzheng Yu (余清正) ,1 Taotao Fang (方陶陶) ,1 Cong Kevin Xu (徐聪) ,2, 3 Shuai Feng (冯帅) ,4, 5 Siyi Feng (冯思轶) ,1 Yu Gao (高煜) ,1 Xue-Jian Jiang (蒋雪健) ,6 and Ute Lisenfeld 7, 8.  
+We present a study of the molecular gas in early-mid stage major-mergers, with a sample of 43 major-merger galaxy pairs selected from the Mapping Nearby Galaxies at Apache Point Observatory (MaNGA) survey and a control sample of 195 isolated galaxies selected from the xCOLD GASS survey. We detect significantly increased fH2 and MH2 /MH I in paired galaxies at the pericenter stage, indicating an accelerated transition from atomic gas to molecular gas due to interactions.   
+
+https://arxiv.org/pdf/2404.19473.  
+The recent star formation histories of nearby galaxies on resolved scales.  
+Maria Lomaeva, Amélie Saintonge, Ilse De Looze.  
+However, in the galaxies with higher bulge-to-total light ratios and earlier morphological type, the SFR is declining more rapidly in the interarm regions. This decline in SFR is not a result of low molecular gas surface density or a decrease in the star formation efficiency, implying that other factors are responsible for this SFR decrease.
+
+https://arxiv.org/pdf/2404.19003  
+Implications on star-formation-rate indicators from HII regions and diffuse ionised gas in the M101 Group.  
+A. E. Watkins, J. C. Mihos, P. Harding, R. Garner III.  
+We examine the connection between diffuse ionised gas (DIG), H II regions, and field O and B stars in the nearby spiral M101 and its dwarf companion NGC 5474 using ultra-deep H𝛼 narrow-band imaging and archival GALEX UV imaging. H II region leakage, not field OB stars, is the primary source of DIG in the M101 Group. Within HII regions, we find a constant SFRH𝛼/SFRFUV ratio of 0.44 to a limit of ∼ 10−5 M⊙ yr−1. This result is in tension with other studies of star formation in spiral galaxies, which typically show a declining SFRH𝛼/SFRFUV ratio at low SFR.
 
 # 2024.04
 https://arxiv.org/pdf/2404.14490  
