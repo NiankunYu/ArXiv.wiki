@@ -2,6 +2,17 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.05
+https://arxiv.org/pdf/2405.03686.  
+JWST Observations of Starbursts: Cold Clouds and Plumes Launching in the M 82 Outflow.  
+Deanne B. Fisher1,2, Alberto D. Bolatto3,4, John Chisholm5, Drummond Fielding6,7, Rebecca C. Levy8★, Elizabeth Tarantino9, Martha L. Boyer9, Serena A. Cronin3, Laura A. Lopez10,11, J.D. Smith12, and et al.   
+In this paper we study the filamentary substructure of 3.3 𝜇m PAH emission from JWST/NIRCam observations in the base of the M 82 star-burst driven wind. We identify plume-like substructure within the PAH emission with widths of ∼50 pc. Several of those plumes extend to the edge of the field-of-view, and thus are at least 200–300 pc in length. In this region of the outflow, the vast majority (∼70%) of PAH emission is associated with the plumes. Overall, our results are broadly consistent with a picture in which cold gas in galactic outflows is launched via hierarchically structured plumes, and those small scale clouds are more likely to survive the wind environment when collected into the larger plume structure.
+
+https://arxiv.org/pdf/2405.02460.  
+Asymmetric drift in MaNGA: Mass and radially-dependent stratification rates in galaxy disks
+Matthew A. Bershady,1★, Kyle B. Westfall,2 Shravan Shetty,1,3, David R. Law4, Michele Cappellari5,
+Niv Drory6, Kevin Bundy2,7, Renbin Yan8
+ The amplitude of the asymmetric drift signal is larger for the MaNGA sample than the MW, and better represented in the mean by what is observed in the disks of M31 and M33. Either typical disks have higher surface-density or, more likely, are dynamically hotter (hence thicker) than the MW.
+
 https://export.arxiv.org/pdf/2405.04374.   
 ASKAP reveals the radio tail structure of the Corkscrew Galaxy shaped by its passage through the Abell 3627 cluster.  
 Bärbel S. Koribalski,1,2★ Stefan W. Duchesne,3 Emil Lenc,1 Tiziana Venturi,4,5 Andrea
