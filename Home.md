@@ -2,6 +2,35 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.05
+https://export.arxiv.org/pdf/2405.04374.   
+ASKAP reveals the radio tail structure of the Corkscrew Galaxy shaped by its passage through the Abell 3627 cluster.  
+Bärbel S. Koribalski,1,2★ Stefan W. Duchesne,3 Emil Lenc,1 Tiziana Venturi,4,5 Andrea
+Botteon,4 Stanislav S. Shabala,6 Tessa Vernstrom, and et al.  
+ASKAP reveals the radio tail structure of the Corkscrew Galaxy shaped by its passage through the Abell 3627 cluster
+Bärbel S. Koribalski,1,2★ Stefan W. Duchesne,3 Emil Lenc,1 Tiziana Venturi,4,5 Andrea
+Botteon, and et al. 
+Here we report the discovery of intricate filamentary structure in and beyond the ∼28′ (570 kpc) long, helical radio tail of the Corkscrew Galaxy (1610–60.5, ESO 137-G007), which resides in the X-ray bright cluster Abell 3627 (𝐷 = 70 Mpc). We also report the discovery of small (∼20–30 kpc) ram-pressure stripped radio tails in four Abell 3627 cluster galaxies.
+
+https://export.arxiv.org/pdf/2405.03769.  
+Tracing satellite planes in the Sculptor group:
+II. Discovery of five faint dwarf galaxies in the DESI Legacy Survey
+David Martínez-Delgado1⋆, Michael Stein2, Marcel S. Pawlowski3, Dmitry Makarov4, Lidia Makarova4, Giuseppe Donatiello5, Dustin Lang6. 
+Five new dwarf galaxies have been discovered in the vicinity of NGC 253, that we named them Do V, Do VI, Do VII, Do VIII and DoIX. Assuming they are associated to NGC253, their total absolute V-magnitudes fall in the −7 to −9mag range, which is typical for dwarf satellites in the local Universe. With the inclusion of these additional satellites, the overall spatial distribution of the system becomes less flattened and is now broadly consistent with analogs drawn from ΛCDM expectations.
+
+https://export.arxiv.org/pdf/2405.03744.  
+Feedback mechanisms stopping the star formation in a pair of massive galaxies in the early Universe.  
+Pablo G. P ́erez-Gonza ́lez1*†, Francesco D’Eugenio2,3†, Bruno Rodr ́ıguez del Pino1, Hannah U ̈bler2,3, and et al.  
+We report the first spatially resolved spectroscopic observations of a massive, completely quiescent galaxy at z = 3.714 (Jekyll) and its neighbor- hood. Jekyll is part of a galaxy pair with a compact, dusty, massive star-forming companion (Hyde). We find large amounts of ionized and neutral gas in the intergalactic medium around the pair, yet Jekyll has remained quiescent for more than 500 Myr. After the accelerated formation and quenching of the massive central galaxy, tidally induced gas stripping additionally contributes to the star-formation regulation on subsequent satellite galaxy generations.
+
+https://export.arxiv.org/pdf/2405.03741. 
+Comprehensive view on a z ∼ 6.5 radio-loud QSO: from the radio to the optical/NIR to the X-ray band. 
+L. Ighina1, 2, 3, A. Caccianiga1, A. Moretti1, J. W. Broderick3, 4, 5, J. K. Leung6, 7, 8, 9, 10, S. Paterson3, F. Rigamonti1, 2, 11, N. Seymour3, S. Belladitta12, 13, G. Drouart3, T. J. Galvin14, 3, and N. Hurley-Walker3. 
+The work is based on newly obtained (uGMRT, ATCA, Chandra) as well as archival (GNIRS and X-Shooter) dedicated observations that
+have not been published yet. Based on the observed X-ray and radio emission, its relativistic jets are likely young and
+misaligned from our line of sight. From
+the NIR spectrum we derived the mass of the central black hole, MBH = 8.1+6.8 × 108M⊙, and the Eddington ratio, −5.6
+λEDD = 0.8+0.8, using broad emission lines as well as an accretion disc model fit to the continuum emission.
+
 https://arxiv.org/pdf/2405.01637.  
 The SDSS-V Local Volume Mapper (LVM): Scientific Motivation and Project Overview
 Niv Drory, Guillermo A. Blanc, Kathryn Kreckel, Sebastian F. Sanchez, Alfredo Mejia-Narvaez, Evelyn J. Johnston, Amy M. Jones and et al. 
