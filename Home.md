@@ -2,6 +2,21 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.05
+https://arxiv.org/pdf/2405.09098.  
+Analysis of Galaxies at the Extremes: A Kinematic Analysis of the Virgo Cluster Dwarfs VCC 9 and VCC 1448 using the Keck Cosmic Web Imager
+Jonah S. Gannon,1,2★ Duncan A Forbes,1,2 Aaron J. Romanowsky,3,4 Jean P. Brodie,1,2,4 and et al.  
+ Using the KCWI data, we spectroscopically confirm 10 GCs associated with VCC 1448 and one GC associated with VCC 9. We make two measurements of dynamical mass for VCC 1448 based on the stellar and GC velocities respectively. 
+
+https://arxiv.org/pdf/2405.05364.  
+Do spiral arms enhance star formation efficiency?   
+Miguel Querejeta1, Adam K. Leroy2, Sharon E. Meidt3, Eva Schinnerer4, Francesco Belfiore5, Eric Emsellem and et al.  
+Here, we examine arm/interarm surface density contrasts at ∼100 pc resolution in 28 spiral galaxies from the PHANGS survey. However, Σmol and ΣSFR contrasts show a significant correlation with the enhancement in Σ⋆, suggesting that the small stellar contrast largely dictates the stronger accumulation of gas and star formation.  In conclusion, the boost in the SFE of molecular gas in spiral arms is generally modest or absent, except for locations with exceptionally large stellar contrasts.
+
+https://arxiv.org/pdf/2405.06016.   
+The satellite galaxy plane of NGC 4490 in light of ΛCDM Sparsity of similarly extreme analogs and a possible role of satellite pairs.  
+Marcel S. Pawlowski1, Oliver Müller2, Salvatore Taibi1, Mariana P. Júlio1, 3, Kosuke Jamie Kanehisa1, 3, and Nick Heesters2.  
+Our measurements establish NGC 4490 as another strong example of a satellite plane in the Local Volume. This empha- sizes that planes of satellites are a more general issue faced by ΛCDM also beyond the Local Group.
+
 https://arxiv.org/pdf/2405.03686.  
 JWST Observations of Starbursts: Cold Clouds and Plumes Launching in the M 82 Outflow.  
 Deanne B. Fisher1,2, Alberto D. Bolatto3,4, John Chisholm5, Drummond Fielding6,7, Rebecca C. Levy8★, Elizabeth Tarantino9, Martha L. Boyer9, Serena A. Cronin3, Laura A. Lopez10,11, J.D. Smith12, and et al.   
