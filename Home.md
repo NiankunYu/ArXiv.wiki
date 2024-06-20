@@ -2,6 +2,37 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.06
+* https://arxiv.org/pdf/2406.12025.pdf  
+A 260 pc resolution ALMA map of HCN(1-0) in the galaxy NGC 4321.  
+Lukas Neumann, Frank Bigiel, Ashley T. Barnes, Molly J. Gallagher, Adam Leroy and et al.  
+ Spiral arms, interarm regions, and bar ends show similar HCN/CO and SFR/HCN. On the bar, there is a significantly lower SFR/HCN at a similar HCN/CO. We conclude that the centres of galaxies show the strongest environmental influence on dense gas and star formation, suggesting either that clouds couple strongly to the surrounding pressure or that HCN is tracing more of the bulk molecular gas that is less efficiently converted into stars. 
+
+https://arxiv.org/pdf/2406.08341.pdf  
+HI Imaging of a Blueberry Galaxy Suggests a Merger Origin  
+Saili Dutta, Apurba Bera, Omkar Bait, Chaitra A. Narayan, Biny Sebastian, Sravani Vaddi  
+imaging of Hi 21 cm emission from a Blueberry galaxy, J1509+3731, at redshift, z = 0.03259, using GMRT; Hi mass of MHi ≈ 3 × 10^88 M⊙ and an Hi-to-stellar mass ratio MHi/M∗ ≈ 2.4, and a high SFR and a depletion time of 0.2 Gyr . an offset of ≈ 2 kpc between the peak of the Hi 21 cm emission and the optical centre which suggests a merger event in the past.   
+
+* https://arxiv.org/pdf/2406.09685.  
+Indefinitely Flat Circular Velocities and the Baryonic Tully-Fisher Relation from Weak Lensing.  
+Tobias Mistele, Stacy McGaugh, Federico Lelli, James Schombert, Pengfei Li.  
+ The results imply circular velocity curves that remain flat for hundreds of kpc, greatly extending the classic result from 21 cm observations. Indeed, there is no clear hint of a decline out to 1 Mpc, well beyond the expected virial radii of dark matter halos. 
+![image](https://github.com/NiankunYu/ArXiv/assets/109138113/3fbbac18-3192-49ab-8b8d-2195355fdd88)
+
+https://arxiv.org/pdf/2406.09552. 
+Molecular gas excitation in the circumgalactic medium of MACS1931-26.  
+L. Ghodsi, J. Zhou, P. Andreani, C. De Breuck, A. W. S. Man, Y. Miyamoto, T. G. Bisbas and et al.  
+Using a modified large velocity gradient (LVG) model, we modelled the CO and CI emission of the CGM and BCG to extract the gas thermodynamical properties, including the kinetic temperature, the density, and the virialisation factor. Our study shows that the gas in the BCG is highly excited, comparable to the gas in local ultra luminous infrared galaxies (ULIRGs), while the CGM is likely less excited, colder, less dense, and less bound compared to the ISM of the BCG. 
+
+* https://arxiv.org/pdf/2406.11433.  
+Serendipitous Catch of a Giant Jellyfish: an Ionized Nebula around 3C 275.1 with 170 kpc Long Tails.  
+Qinyuan Zhao, Junfeng Wang, Zhenzhen Li.  
+We analyze its optical spectra taken by the MUSE on the VLT. The brighter part of this giant nebula exceeds 100 kpc, whose rotation curve does not flatten out, is very different from those of normal spiral galaxies. Our photoionization simulation and the inferred short recombination timescale both suggest that besides the quasar 3C 275.1, an extra source of ionization is necessary to keep the gas ionized at such distance from the nucleus, which could be related to RPS, tidal interaction or AGN outflow, providing new evidence of active dynamical interaction of a galaxy with the intracluster medium. 
+
+https://arxiv.org/pdf/2406.10341.pdf.  
+COSMOS-Web: The over-abundance and physical nature of "little red dots"--Implications for early galaxy and SMBH assembly.  
+Hollis B. Akins, Caitlin M. Casey, Erini Lambrides, Natalie Allen, Irham T. Andika, Malte Brinch, Jaclyn B. Champagne, Olivia Cooper and et al.  
+We present a sample of 434 ``little red dots'' (LRDs), selected from the 0.54 deg2 COSMOS-Web survey. We fit galaxy and AGN SED models to derive redshifts and physical properties; the sample spans z∼5-9 after removing brown dwarf contaminants. We consider two extreme physical scenarios: either LRDs are all AGN, and their continuum emission is dominated by the accretion disk, or they are all compact star-forming galaxies, and their continuum is dominated by stars. Nevertheless, stacking all available X-ray, mid-IR, far-IR/sub-mm, and radio data yields non-detections. Whether dominated by dusty AGN, compact star-formation, or both, the high masses/luminosities and remarkable abundance of LRDs implies a dominant mode of early galaxy/SMBH growth. 
+
 * https://arxiv.org/pdf/2406.02215
 Observation of HI around three satellite galaxies of the M31 with the FAST: Andromeda II, NGC 205, and NGC 185
 Ziming Liu1,2, Jie Wang1,2, Yingjie Jing1, Chen Xu1,2, Tiantian Liang1,2, Qingze Chen1,2, Zerui Liu1,2, Zhipeng Hou1,2 and Yougang Wang1
