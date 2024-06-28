@@ -2,6 +2,28 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.06
+https://arxiv.org/pdf/2406.17429.  
+Imaging of I Zw 18 by JWST: II. Spatially resolved star formation history. 
+Giacomo Bortolini, Göran Östlin, Nolan Habel, Alec S. Hirschauer, Olivia C. Jones, Kay Justtanont, and et al.  
+ Our results confirm that I Zw 18 is populated by stars of all ages, without any major gaps. Thus, I Zw 18 is not a truly young galaxy, but rather a system characterized by an old underlying stellar halo, in agreement with what has been found in other BCDs by similar studies. 
+
+https://arxiv.org/pdf/2406.15729.  
+ALMA follow-up of ∼ 3,000 red-Herschel galaxies: the nature of extreme submillimeter galaxies.  
+Marianela Quirós-Rojas, Alfredo Montaña, Jorge A. Zavala, Itziar Aretxaga, David H. Hughes.  
+Combining the Herschel/SPIRE and ALMA
+photometry, these galaxies are found to be extreme and massive systems with a median star formation rate of ∼ 1,500M⊙yr−1
+and molecular gas mass of 𝑀 ∼ 1011 M . The median redshift of individual sources is 𝑧 ≈ 2.8. Our results suggest a common star-formation mode for extreme galaxies across cosmic time, likely triggered by close interactions or disk-instabilities. 
+
+https://arxiv.org/pdf/2406.13496.  
+Tidal features and disc thicknesses of edge-on galaxies in the SDSS Stripe 82.  
+Maria N. Skryabina, Kyle R. Adams, Aleksandr V. Mosenkov.  
+ Overall, we detect low surface brightness structures in 94 galaxies out of 838, accounting for 11\% of the sample. Notably, the fraction of tidal structures is only 5.8\%, which is significantly lower than that obtained in modern cosmological simulations and observations. Furthermore, we find that edge-on galaxies with tidal structures tend to have a higher fraction of oval and boxy discs than galaxies without tidal features.
+
+http://arxiv.org/pdf/2406.13745   
+Formation of super-thin galaxies in Illustris-TNG  
+Jianhong Hu, Dandan Xu, Cheng Li  
+we find that present-day superthin galaxies had similar morphologies as the control sample counterparts at higher redshifts, but have developed extended flat `superthin' morphologies since z∼1. During this latter evolution stage, superthin galaxies undergo overwhelmingly higher frequency of prograde mergers (with orbit-spin angle θorb⩽40∘). 
+
 * https://arxiv.org/pdf/2406.12025.pdf  
 A 260 pc resolution ALMA map of HCN(1-0) in the galaxy NGC 4321.  
 Lukas Neumann, Frank Bigiel, Ashley T. Barnes, Molly J. Gallagher, Adam Leroy and et al.  
