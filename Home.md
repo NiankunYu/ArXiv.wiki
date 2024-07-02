@@ -1,7 +1,19 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
+# 2024.07
+
 # 2024.06
+https://arxiv.org/pdf/2406.18643.  
+Not So Round: VLA Observations of the Starless Dark Matter Halo Candidate Cloud-9.   
+Alejandro Benítez-Llambay, Rajeshwari Dutta, Michele Fumagalli, Julio F. Navarro.   
+Using VLA in D-array configuration, we present interferometric observations of Cloud-9 revealing it as a dynamically cold (W50 ≈ 12 km s−1), non-rotating, and spatially-asymmetric system, exhibiting gas compression on one side and a tail-like structure towards the other, features likely originating from ram pressure. Our observations suggest Cloud-9 is consistent with a starless ΛCDM dark matter halo if the gas is largely isothermal. Cloud-9 thus stands as the firmest starless DM halo candidate to date or the faintest galaxy known at its distance.
+
+https://arxiv.org/pdf/2406.20096.  
+Galaxy Zoo DESI: large-scale bars as a secular mechanism for triggering AGN.  
+Izzy L. Garland, Mike Walmsley, Maddie S. Silcock, Leah M. Potts, Josh Smith, Brooke D. Simmons, Chris J. Lintott and et al.  
+Using 72,940 disc galaxies in a volume-limited sample from Galaxy Zoo DESI, we analyse the active galactic nucleus (AGN) fraction in strongly barred, weakly barred, and unbarred galaxies up to 𝑧 = 0.1 over a range of stellar masses and colours. Thus, while bars are not required in order to grow a SMBH in a disc galaxy, large-scale galactic bars appear to facilitate AGN fuelling, and the presence of a strong bar makes a disc galaxy more than twice as likely to host an AGN than an unbarred galaxy at all galaxy stellar masses and colours.
+
 https://arxiv.org/pdf/2406.17429.  
 Imaging of I Zw 18 by JWST: II. Spatially resolved star formation history. 
 Giacomo Bortolini, Göran Östlin, Nolan Habel, Alec S. Hirschauer, Olivia C. Jones, Kay Justtanont, and et al.  
