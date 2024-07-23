@@ -2,6 +2,34 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.07
+https://arxiv.org/pdf/2407.01716
+PHANGS-MeerKAT and MHONGOOSE HI observations of nearby spiral galaxies: physical drivers of the molecular gas fraction, Rmol  
+Cosima Eibensteiner1,2,⋆ ⋆⋆ , Jiayi Sun (孙嘉懿)3,⋆⋆⋆ , Frank Bigiel and et al.  
+Observations: ALMA, MeerKAT, IRAC/WISE  
+The typical radius at which ΣHI reaches 1 M⊙ pc−2 is r_HI_≈ 22 kpc, corresponding to 1 − 3 times the optical radius (r_25). 
+R_molmol correlates best with the dynamical equilibrium pressure, P_DE
+At r_galg≳0.4 r_2525, atomic gas dominates over molecular gas 
+
+Spatially Coherent 3D Distributions of HI and CO in the Milky Way   
+https://arxiv.org/pdf/2407.02859   
+Laurin Söding1, Gordian Edenhofer2, 3, Torsten A. Enßlin2, 3, 6, Philipp Frank and et al.   
+ We infer the spatial distributions of HI, CO, their emission line-widths, and the Galactic velocity field in a joint Bayesian inference.
+ We confirm previous findings regarding the warping and flaring of the Galactic disc. A comparison with 3D dust maps reveals a good agreement on scales larger than approximately 400 pc.
+
+The large-scale structure around the Fornax-Eridanus Complex
+Maria Angela Raj, Petra Awad, Reynier F. Peletier, Rory Smith, Ulrike Kuchner, Rien van de Weygaert, and et al.
+https://arxiv.org/pdf/2407.03225  
+. We employ the novel machine-learning tool, 1-DREAM (1-Dimensional, Recovery, Extraction, and Analysis of Manifolds) to detect and model filaments around the Fornax cluster. We detect 27 filaments that vary in length and galaxy-number density around the Fornax-Eridanus Complex. We find that 81% of galaxies in our catalogue belong to filaments and 19% of galaxies are located outside filaments. we ascribe the observed morphological segregation in the Fornax Wall to pre-processing of galaxies within groups embedded in it.
+
+https://arxiv.org/pdf/2407.05200
+First Results from the Dragonfly Ultrawide Survey: the Largest Eleven Quenched Diffuse Dwarf Galaxies in 3100 deg2 with Spectroscopic Confirmation
+Zili Shen, William P. Bowman, Pieter van Dokkum, Roberto G. Abraham
+The Dragonfly Ultrawide Survey (DFUWS) is a new wide-field survey which will cover 10,000 deg2 of the northern sky, and it provides an ideal dataset to find these large diffuse galaxies. From 3100 deg2 of DFUWS data, we identified eleven large, low surface brightness galaxies as a pilot sample for spectroscopic follow-up. 
+
+https://arxiv.org/pdf/2407.09082
+The MeerKAT Fornax Survey. III. Ram-pressure stripping of the tidally interacting galaxy NGC 1427A in the Fornax cluster
+P. Serra, T. A. Oosterloo, P. Kamphuis, G. I. G. Jozsa, W. J. G. de Blok and et al. 
+We present MeerKAT Fornax Survey H i observations of NGC 1427A, a blue irregular galaxy with a stellar mass of ∼ 2 × 109 M⊙ located near the centre of the Fornax galaxy cluster. We confirm the presence of a broad, one-sided, starless H i tail stretching from the outer regions of the stellar body and pointing away from the cluster centre. the close match between dense H i and stars within the disturbed stellar body; the abundant kinematically-anomalous H i; and the inversion of the H i velocity gradient near the base of the H i tail. 
 
 # 2024.06
 https://arxiv.org/pdf/2406.18643.  
