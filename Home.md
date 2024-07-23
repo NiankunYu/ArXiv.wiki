@@ -2,6 +2,16 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.07
+https://arxiv.org/pdf/2407.15572   
+ FEASTS Combined with Interferometry (II): Significantly Changed HI Surface Densities and Even More Inefficient Star Formation in Galaxy Outer Disks  
+Jing Wang, Xuchen Lin, Lister Staveley-Smith, Dong Yang, Fabian Walter, Zezhong Liang and et al.  
+We update the HI surface density measurements for a subset of 17 THINGS galaxies by dealing with the short-spacing problem of the original VLA HI images.  We update the HI star formation laws in outer disks. The median relation between HI surface densities and star formation rate surface densities based on pixelwise measurements shifts downward by around 0.15 dex because the HI surface density values shift rightward, and the scatter increases significantly. 
+
+https://arxiv.org/pdf/2407.13754   
+On the consistency of rotation curves and spatially integrated HI flux profiles
+Tariq Yasin, Harry Desmond
+ Here we study the consistency of RCs and HI surface density profiles from SPARC with spatially integrated HI flux profiles from ALFALFA, by combining the resolved properties in a forward model for the flux profile. Among all SPARC galaxies the agreement between RCs and flux profiles is satisfactory within the limitations of the data—with most galaxies having an uncertainty normalised mean squared error (MSE) below 10—while no galaxy deemed symmetric has a MSE above 1.2.
+
 https://arxiv.org/pdf/2407.01716
 PHANGS-MeerKAT and MHONGOOSE HI observations of nearby spiral galaxies: physical drivers of the molecular gas fraction, Rmol  
 Cosima Eibensteiner1,2,⋆ ⋆⋆ , Jiayi Sun (孙嘉懿)3,⋆⋆⋆ , Frank Bigiel and et al.  
