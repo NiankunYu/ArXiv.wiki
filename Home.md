@@ -2,14 +2,41 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.07
-https://arxiv.org/pdf/2407.15572   
- FEASTS Combined with Interferometry (II): Significantly Changed HI Surface Densities and Even More Inefficient Star Formation in Galaxy Outer Disks  
+https://arxiv.org/pdf/2408.02669   
+SDSS-IV MaNGA: Stellar rotational support in disk galaxies vs. central surface density and stellar population age   
+Xiaohan Wang, Yifei Luo, S. M. Faber, David C. Koo, Shude Mao, Kyle B. Westfall, and et al. 
+
+https://arxiv.org/pdf/2408.00419
+The most distant HI galaxies discovered by the 500 m dish FAST   
+Hongwei Xi, Bo Peng, Lister Staveley-Smith, Bi-Qing For, Bin Liu, Ru-Rong Chen and et al.      
+With the high sensitivity of the Five-
+hundred-meter Aperture Spherical radio Telescope (FAST), we carried out a blind H i search, the FAST
+Ultra-Deep Survey (FUDS), which extends to redshifts up to 0.42 and a sensitivity of 50 μJy · beam−1.
+Here, we report the first discovery of six galaxies in Hi at z > 0.38.
+
+https://arxiv.org/pdf/2407.21160   
+Different behaviour of the gas-phase and stellar metallicity in the central part of MaNGA galaxies   
+I. A. Zinchenko, J. M. Vilchez   
+We found that the gas metallicity is on average closely aligned with the stellar metallicity in the centers of intermediate-mass galaxies. Conversely, the difference is notably larger within the center of massive galaxies. It reaches about -0.18 dex on average for the most massive galaxies, while for low-mass galaxies, the gas metallicity exhibits a slightly lower value than the stellar metallicity.
+
+https://arxiv.org/pdf/2407.21628   
+Ram-pressure stripped radio tails detected in the dynamically active environment of the Shapley Supercluster   
+P. Merluzzi, T. Venturi, G. Busarello, G. Di Gennaro, S. Giacintucci, V. Casasola, D. Krajnovic and et al.   
+We suggest that the radio continuum emission in these tails can be differently powered by (i) in situ star formation; (ii) relativistic electrons stripped from the disc; (iii) shock excitation or a combination of them. All the ram-pressure stripped galaxies are found in environments where cluster-cluster interactions occurred and/or are ongoing thus strongly supporting the thesis that cluster and group collisions and mergers may locally increase the ram pressure and trigger hydrodynamical interactions between the intracluster medium and the interstellar medium of galaxies.
+
+https://arxiv.org/pdf/2407.15572     
+ FEASTS Combined with Interferometry (II): Significantly Changed HI Surface Densities and Even More Inefficient Star Formation in Galaxy Outer Disks   
 Jing Wang, Xuchen Lin, Lister Staveley-Smith, Dong Yang, Fabian Walter, Zezhong Liang and et al.  
 We update the HI surface density measurements for a subset of 17 THINGS galaxies by dealing with the short-spacing problem of the original VLA HI images.  We update the HI star formation laws in outer disks. The median relation between HI surface densities and star formation rate surface densities based on pixelwise measurements shifts downward by around 0.15 dex because the HI surface density values shift rightward, and the scatter increases significantly. 
 
+FASHI: A blind survey of 21 cm H I absorption galaxies with FAST   
+Chuan-PengZhang,1,2 MingZhu,1,2 PengJiang,1,2 ChengCheng,3 Jin-LongXu,1,2 Nai-PingYu,1,2. Xiao-Lan Liu,1, 2 and Bo Zhang1, 2
+https://arxiv.org/pdf/2407.15467.  
+ Based on the FASHI data, we perform a blind survey of 21cm HI absorption galaxies at redshift z < 0.09 over an area of about 10000 square degrees. We detected 51 H I absorbers, including 21 previously known and 30 new ones, with 8 sources having no optical spectroscopic redshift. 
+
 https://arxiv.org/pdf/2407.13754   
-On the consistency of rotation curves and spatially integrated HI flux profiles
-Tariq Yasin, Harry Desmond
+On the consistency of rotation curves and spatially integrated HI flux profiles   
+Tariq Yasin, Harry Desmond.  
  Here we study the consistency of RCs and HI surface density profiles from SPARC with spatially integrated HI flux profiles from ALFALFA, by combining the resolved properties in a forward model for the flux profile. Among all SPARC galaxies the agreement between RCs and flux profiles is satisfactory within the limitations of the data—with most galaxies having an uncertainty normalised mean squared error (MSE) below 10—while no galaxy deemed symmetric has a MSE above 1.2.
 
 https://arxiv.org/pdf/2407.01716
