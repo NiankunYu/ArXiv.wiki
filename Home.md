@@ -1,7 +1,7 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
-# 2024.07
+# 2024.08
 https://arxiv.org/pdf/2408.02669   
 SDSS-IV MaNGA: Stellar rotational support in disk galaxies vs. central surface density and stellar population age   
 Xiaohan Wang, Yifei Luo, S. M. Faber, David C. Koo, Shude Mao, Kyle B. Westfall, and et al. 
@@ -14,6 +14,7 @@ hundred-meter Aperture Spherical radio Telescope (FAST), we carried out a blind 
 Ultra-Deep Survey (FUDS), which extends to redshifts up to 0.42 and a sensitivity of 50 μJy · beam−1.
 Here, we report the first discovery of six galaxies in Hi at z > 0.38.
 
+# 2024.07
 https://arxiv.org/pdf/2407.21160   
 Different behaviour of the gas-phase and stellar metallicity in the central part of MaNGA galaxies   
 I. A. Zinchenko, J. M. Vilchez   
