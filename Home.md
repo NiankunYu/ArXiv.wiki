@@ -2,6 +2,54 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.08
+https://arxiv.org/pdf/2408.06153   
+Status Report on the Chicago-Carnegie Hubble Program (CCHP): Three Independent Astrophysical Determinations of the Hubble Constant Using the James Webb Space Telescope  
+Wendy L. Freedman,1 Barry F. Madore,2 In Sung Jang,3, 4 Taylor J. Hoyt,5 Abigail J. Lee,3, 4, † and Kayla A. Owens3, 4  
+This program is based upon three independent methods: (1) Tip of the Red Giant Branch (TRGB) stars, (2) JAGB (J-Region Asymptotic Giant Branch) stars, and (3) Cepheids. H0 = 70 左右，符合标准宇宙学模型。
+
+https://arxiv.org/pdf/2408.05269  
+Gas-rich "ultra-diffuse" galaxies are consistent with the baryonic Tully-Fisher relation and with Milgromian dynamics  
+Federico Lelli  
+上次容昱老师讲的UDG在TFR关系上跟其他星系不一样。Federico Lelli认为是倾角测量导致的，UDG是更face-on的low surface brightness (LSB) dwarf galaxies。而且是连文章都没引用的那种批判
+
+https://arxiv.org/pdf/2408.06100  
+Blowing star formation away in AGN Hosts (BAH) -- I. First Observation of Warm Molecular Outflows with JWST MIRI  
+J. H. Costa-Souza, Rogemar A. Riffel, Gabriel L. Souza-Oliveira, Nadia L. Zakamska and et al.  
+The data reveal outflows in the inner 2 kpc, seen in low ionization (traced by the [Ar ii] 6.99 um emission) and in warm molecular gas (traced by the H2 rotational transitions), observed for the first time in an AGN host. We find a maximum mass-outflow rate of 4.90(2.04) M/yr at ~900 pc from the nucleus for the warm outflow (198 K 1000 K). These outflows can clear the entire nuclear reservoir of warm molecular gas in about 1 Myr. 
+
+https://arxiv.org/pdf/2408.03996   
+The atomic gas sequence and mass-metallicity relation from dwarfs to massive galaxies   
+D. Scholte, A. Saintonge, J. Moustakas, B. Catinella, H. Zou, B. Dey, and et al.  
+we constrain the atomic gas sequence (stellar mass vs. atomic gas fraction) and mass-metallicity relation (stellar mass vs. gas phase metallicity) from dwarf (106.5 M⊙) to massive (1011.5 M⊙) galaxies in the local Universe. DESI+ALFALFA, We find a slope change of the atomic gas sequence at a stellar mass of ∼109 M⊙. We also find that the shape and scatter of the atomic gas sequence and mass-metallicity relation are strongly linked for both dwarfs and more massive galaxies.  low mass galaxies experience significant supernova-driven gas loss, as well as with a reduction in cold gas accretion onto more massive galaxies. 
+
+https://arxiv.org/pdf/2408.04256    
+Exploring the origin of cold gas and star formation in a rare population of strongly bulge-dominated early-type Galaxies   
+Fujia Li, Enci Wang, Ming Zhu, Yingjie Peng, Jing Wang and et al.   
+We analyze the properties of a rare population, the strongly bulge-dominated early-type galaxies (referred to as sBDEs) with significant HI gas, using the databases from the FAST All Sky HI survey (FASHI) and the Arecibo Legacy Fast ALFA (ALFALFA) survey. These sBDEs tend to have extremely high HI reservoirs, which is rare in previous studies such as ATLAS3D. 70% of the selected sBDEs are classified as quiescent galaxies, even though they have a large HI reservoir. The majority of HI-rich sBDEs appear to show lower gas-phase metallicity and are located in significantly lower-density environments, suggesting an external origin for their HI gas. We find that star-forming sBDEs exhibit statistically higher star formation efficiency and slightly older stellar populations compared to normal star-forming galaxies, suggesting a recent star formation on Gyr-timescale. They also show narrower and more concentrated HI profiles compared to control star-forming galaxies, which may explain their higher star formation efficiency.  
+
+https://arxiv.org/pdf/2408.03396   
+Constraining the duration of ram pressure stripping features in the optical from the direction of jellyfish galaxy tails
+Vicente Salinas, Yara L. Jaffé, Rory Smith, Jong-Ho Shinn and et al.
+Ram pressure stripping is perhaps the most efficient mechanism for removing gas and quenching galaxies in dense environments as they move through the intergalactic medium. Extreme examples of on-going ram pressure stripping are known as jellyfish galaxies, characterized by a tail of stripped material that can be directly observed in multiple wavelengths. We find that 33% of the galaxy tails point away from the cluster center, 18% point towards the cluster center, and 49% point elsewhere. Moreover, we find stronger signatures of ram pressure stripping happening on galaxies with a tail pointing away and towards the cluster center, and larger velocity dispersion profiles for galaxies with tails pointing away. radially infalling galaxies are able to retain their tails after pericenter and continue to experience significant on-going ram pressure stripping. 
+
+https://arxiv.org/pdf/2408.03379   
+COOL-LAMPS VIII: Known wide-separation lensed quasars and their host galaxies reveal a lack of evolution in MBH/M⋆ since z∼3   
+
+https://arxiv.org/pdf/2408.03374  
+he ALMA-CRISTAL Survey: Spatial extent of [CII] line emission in star-forming galaxies at z=4−6   
+Ryota Ikeda, Ken-ichi Tadaki, Ikki Mitsuhashi, Manuel Aravena, Ilse De Looze and et al.  
+We investigate the spatial extent of the [CII] line emission in a sample of 34 galaxies at z=4−6 from the ALMA-CRISTAL Survey. By modeling the [CII] line emission in the visibility data directly, we derive the effective radius of [CII] line emission assuming exponential distribution.  We confirm that the [CII] line emission is more spatially extended than the continuum emission, with average size ratios of Re,[CII]/Re,UV=2.90 and Re,[CII]/Re,FIR=1.54, although about half of the FIR-detected sample show comparable spatial extent between [CII] line and FIR continuum emission (Re,[CII]≈Re,FIR). 
+
+https://arxiv.org/pdf/2408.03311    
+Dwarf Galaxies in the MATLAS Survey: Hubble Space Telescope Observations of the Globular Cluster Systems of 74 Ultra Diffuse Galaxies   
+Francine R. Marleau, Pierre-Alain Duc, Melina Poulain, Oliver Mueller, Sungsoon Lim and et al.   
+Ultra diffuse galaxies, characterized by their low surface brightness and large physical size, constitute a subclass of dwarf galaxies that challenge our current understanding of galaxy formation and evolution. In this paper, we probe the properties of 74 UDGs, identified in the MATLAS survey, based on a comprehensive study of their globular cluster (GC) populations. For the UDGs with sufficiently high statistics, we study 2D density maps of the GC distributions, which show a variety of appearances: symmetric, asymmetric, off-center, and elongated.
+
+https://arxiv.org/pdf/2408.02726   
+JADES Ultra-red Flattened Objects: Morphologies and Spatial Gradients in Color and Stellar Populations   
+Justus L. Gibson, Erica Nelson, Christina C. Williams and et al.  
+spatially extended galaxies (ultra-red flattened objects, or UFOs) among the optically-faint galaxy population otherwise thought to be compact. it is clear that an unexpected population of large, disky or prolate objects contributes significantly to the population of optically faint galaxies. 
+
 https://arxiv.org/pdf/2408.02669   
 SDSS-IV MaNGA: Stellar rotational support in disk galaxies vs. central surface density and stellar population age   
 Xiaohan Wang, Yifei Luo, S. M. Faber, David C. Koo, Shude Mao, Kyle B. Westfall, and et al. 
