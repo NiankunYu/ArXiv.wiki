@@ -1,7 +1,82 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
+# 2024.09
+https://arxiv.org/pdf/2409.06153  
+FAST Ultra-Deep Survey (FUDS): Data Release for FUDS0  
+Hongwei Xi, Bo Peng, Lister Staveley-Smith, Bi-Qing For, Bin Liu, Dejian Ding  
+We have used the Five-hundred-meter Aperture Spherical radio Telescope (FAST) to make a blind ultra-deep survey for neutral hydrogen (HI). We present the complete results from the first of six fields (FUDS0). We detected 128 galaxies in HI distributed over the redshift range of $0 0.38$, where no unlensed HI emission has previously been directly detected.
+
+https://arxiv.org/pdf/2409.05064  
+Environmental effects as a key factor in shaping star-forming S0 galaxies  
+Pei-BinChen(陈培彬) ,1Jun-FengWang(王俊峰) ,1⋆Yan-MeiChen(陈燕梅),2Xiao-YuXu(许啸宇) ,3,4 Tian-WenCao(曹天文) 1  
+The origins of lenticular galaxies (S0s) can be classified into two main categories: “minor mergers" in low-density envi- ronments (LDEs) and “faded spirals" in high-density environments (HDEs). We selected 71 SFS0s from the SDSS-IV MaNGA Survey, comprising 23 SFS0s in HDEs (SFS0s_HE) and 48 SFS0s in LDEs (SFS0s_LE). different environments (i.e., origins) do not have a significant impact on the global properties of SFS0s, but they do indeed affect the distribution of SF.
+
 # 2024.08
+https://arxiv.org/pdf/2408.16597  
+Deep extragalactic H i survey of the COSMOS field with FAST
+Hengxing Pan1★, Matt J. Jarvis1,2, Ming Zhu3,4, Yin-Zhe Ma5, Mario G. Santos2,6, Anastasia A. Ponomareva1,
+Ian Heywood1,7,6, Yingjie Jing4, Chen Xu4,8, Ziming Liu4,8, Yogesh Chandola9 and Yipeng Jing10,1
+Comments from Jing: The HI column density threshold estimate is incorrect and almost meaningless, because 1. at that redshift, the beam (~200 kpc)is rarely filled. 2. HI rarely has 5 km/s line width, particularly at this low resolution. Actually, two weeks ago, Xuchen reminded this first-author at the IAU symposium at his presentation, by asking him the physical scale of FAST beam at the redshift of his source. We thought he understood the question ...
+
+https://arxiv.org/pdf/2408.14497  
+Key Science Goals for the Next Generation Very Large Array (ngVLA): Update from the ngVLA Science Advisory Council (2024)   
+David J. Wilner, Brenda C. Matthews, Brett McGuire, Jennifer Bergner, Fabian Walter, Rachel Somerville, Megan DeCesar, and et al.  
+(1) Unveiling the Formation of Solar System Analogues; (2) Probing the Initial Conditions for Planetary Systems and Life with Astrochemistry; (3) Charting the Assembly, Structure, and Evolution of Galaxies from the First Billion Years to the Present; (4) Science at the Extremes: Pulsars as Laboratories for Fundamental Physics; (5) Understanding the Formation and Evolution of Stellar and Supermassive Black Holes in the Era of Multi-Messenger Astronomy. 
+
+https://arxiv.org/pdf/2408.15197  
+A Deep Dive into the NGC 741 Galaxy Group: Insights into a Spectacular Head-Tail Radio Galaxy from VLA, MeerKAT, uGMRT and LOFAR   
+K. Rajpurohit, E. O'Sullivan, G. Schellenberger, M. Brienza, J. M. Vrtilek, W. Forman, L. P. David, and et al.  
+Our new data provide an unprecedentedly detailed view of the NGC741-742 system, including the shock cone, disrupted jets from NGC742, the long (∼ 255kpc) braided southern radio tail, and eastern lobe-like structure (∼ 100kpc), and reveal, for the first time, complex radio filaments throughout the tail and lobe, and a likely vortex ring behind the shock cone. 
+
+https://arxiv.org/pdf/2408.12826  
+The FAST Core Array   
+Peng Jiang, Rurong Chen, Hengqian Gan, Jinghai Sun, Boqin Zhu, Hui Li, Weiwei Zhu, Jingwen Wu and et al.  
+The Five-hundred-meter Aperture Spherical Radio Telescope (FAST) Core Array is a proposed extension of FAST, integrating 24 secondary 40-m antennas implanted within 5 km of the FAST site. This original array design will combine the unprecedented sensitivity of FAST with a high angular resolution (4.3" at a frequency of 1.4 GHz), thereby exceeding the capabilities at similar frequencies of next-generation arrays such as the Square Kilometre Array Phase 1 or the next-generation Very Large Array. 
+
+https://arxiv.org/pdf/2408.12348  
+On the Origin of Quenched but Gas-rich Regions at Kiloparsec Scales in Nearby Galaxies  
+Tao Jing, Cheng Li  
+Quenched regions are identified from a sample of isolated disk galaxies by a single-parameter criterion Dn(4000) - log EW(Hα) > 1.6 − log 2 = 1.3, and are divided into gas-rich quenched regions (GRQRs) and gas-poor quenched regions (GPQRs) according to the surface density of cold gas (Σgas). Σ∗ is the most important property for quenching, especially for GRQRs.
+
+https://arxiv.org/pdf/2408.10160  
+Galaxy Zoo: Morphologies based on UKIDSS NIR Imaging for 71,052 Galaxies   
+Karen L. Masters, Melanie Galloway, Lucy Fortson, Chris Lintott, Mike Read, Claudia Scarlata, Brooke Simmons and et al.   
+
+https://arxiv.org/pdf/2408.09750  
+Double-peaked Narrow Emission-Line Galaxies in SDSS-IV MaNGA   
+Jiajie Qiu, Shiyin Shen, Shuai Feng, Yanmei Chen, Ruixiang Chang, Qianwen Zhao, Qi Zeng  
+Narrow emission lines in a galaxy’s spectrum that show double peaks indicate the presence of distinct gas components with different velocities, and its physical origin remains uncertain. A total of 5,420 DPSs associated with 304 double-peaked narrow emission-line galaxies (DPGs) are identified, each DPG containing a minimum of 5 DPSs and being free from overlap with other galaxies.
+
+https://arxiv.org/pdf/2408.07727  
+MeerKAT reveals a ghostly thermal radio ring towards the Galactic Centre  
+C. Bordiu, M. D. Filipovic, G. Umana, W. D. Cotton, C. Buemi, F. Bufano, F. Camilo and et al.  
+We present the serendipitous discovery of a new radio-continuum ring-like object nicknamed Kýklos (J1802–3353), with MeerKAT UHF and L-band observations. The radio ring, which resembles the recently discovered odd radio circles (ORCs), has a diameter of ∼80′′ and is located just ∼6◦ from the Galactic plane. However, Kýklos exhibits an atypical thermal radio-continuum spectrum (α = −0.1 ± 0.3), which led us to explore different possible formation scenarios. We concluded that a circumstellar shell around an evolved massive star, possibly a Wolf-Rayet, is the most convincing explanation with the present data.
+
+https://arxiv.org/pdf/2408.08026  
+JWST MIRI and NIRCam observations of NGC 891 and its circumgalactic medium  
+Jérémy Chastenet, Ilse De Looze, Monica Relaño, Daniel A. Dale, Thomas G. Williams and et al.  
+we detect dust emission out to ∼ 4 kpc from the disk, in the form of filaments, arcs, and super-bubbles. Some of these filaments can be traced back to regions with recent star formation activity, suggesting that feedback-driven galactic winds play an important role in regulating baryonic cycling.
+
+https://arxiv.org/pdf/2408.07974  
+Unveiling the Cosmic Chemistry: Revisiting the Mass-Metallicity Relation with JWST/NIRSpec at 4 < z < 10   
+Arnab Sarkar, Priyanka Chakraborty, Mark Vogelsberger, Micheal McDoland, Paul Torrey and et al.  
+Our findings align with previous observations up to z=8 for the MZR and indicate no deviation from local universe FMR up to this redshift. Beyond z=8, we observe a significant deviation ∼0.27 dex) in FMR, consistent with recent JWST findings.  factors driving high-redshift galactic metallicity trends, such as inflow, outflow, and AGN/stellar feedback
+
+https://arxiv.org/pdf/2408.07119  
+Systematically Measuring Ultra-Diffuse Galaxies. VII. The HI Survey Overview  
+Ananthan Karunakaran, Khadeejah Motiwala, Kristine Spekkens, Dennis Zaritsky, Richard L. Donnerstein, Arjun Dey  
+We present the results from the neutral hydrogen (H I) follow-up survey of 378 optically-detected UDG candidates from the Systematically Measuring Ultra-Diffuse Galaxies (SMUDGes) survey using GBT. We detect H I in 110 targets and determine 37 to be UDGs and 73 to be low surface brightness (LSB) dwarfs based on their effective radii and central surface brightnesses. i) our H I detections have on average bluer g − r colors and more irregular morphologies than our H I non-detections, ii) our H I detections populate the tail end of the star-forming main sequence from the ALFALFA catalog with marginally lower specific star formation rates, and iii) H I detections are mostly in relatively isolated (i.e. field) environments, while most non-detections have at least one nearby neighbor in projection.
+
+https://arxiv.org/pdf/2408.06626  
+The First Large Absorption Survey in HI (FLASH): II. Pilot Survey data release and first results  
+Hyein Yoon, Elaine M. Sadler, Elizabeth K. Mahony, J. N. H. S. Aditya, James R. Allison, Marcin Glowacki and et al.  
+The First Large Absorption Survey in H I (FLASH) is a large-area radio survey for neutral hydrogen in and around galaxies in the intermediate redshift range 0.4 < z < 1.0, using the 21-cm H I absorption line as a probe of cold neutral gas. The survey uses the ASKAP radio telescope and will cover 24,000 deg2 of sky over the next five years. The science goals of the survey are to explore the neutral gas content of galaxies in an unbiased way at a cosmic epoch where almost no H I data are currently available, and to investigate the role of neutral gas in AGN fuelling and feedback in galaxies at intermediate redshift.  In this paper, we describe the FLASH spectral-line and continuum data products and discuss the quality of the H I spectra and the completeness of our automated line search. Finally, we present a set of 30 new H I absorption lines that were robustly detected in the Pilot Surveys. 
+
+https://arxiv.org/pdf/2408.05296   
+Euclid preparation. Cosmic Dawn Survey: Data release 1 multiwavelength catalogues for Euclid Deep Field North and Euclid Deep Field Fornax   
+Euclid Collaboration: L. Zalesky⋆1, C. J. R. McPartland2, 3, 1, 4, 5, J. R. Weaver6, S. Toft2, 3, D. B. Sanders1, and et al.  
+
 https://arxiv.org/pdf/2408.06153   
 Status Report on the Chicago-Carnegie Hubble Program (CCHP): Three Independent Astrophysical Determinations of the Hubble Constant Using the James Webb Space Telescope  
 Wendy L. Freedman,1 Barry F. Madore,2 In Sung Jang,3, 4 Taylor J. Hoyt,5 Abigail J. Lee,3, 4, † and Kayla A. Owens3, 4  
