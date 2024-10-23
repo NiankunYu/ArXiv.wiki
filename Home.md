@@ -12,6 +12,34 @@ The redshift evolution of the MBH−M∗ scaling relation: new insights from cos
 Shashank Dattathri, Priyamvada Natarajan, Antonio J. Porras-Valverde and et al.  
 We study the co-evolution of black holes (BHs) and their host galaxies in the Astrid and Illustris- TNG300 cosmological simulations and the Dark Sage Semi-Analytic Model (SAM), focusing on the evolution of the BH mass - stellar mass (MBH −M∗) relation.  We find that it is the interplay between the star formation rate (SFR) and the black hole accretion rate (BHAR) which drives the evolution of the mean relation.
 
+https://arxiv.org/pdf/2410.13595   
+Connection between Non-Axisymmetric Structures and Neutral Gas Distribution in Disk Galaxies   
+Ze-Zhong Liang, Jing Wang, Hua Gao, Luis C. Ho, E. Athanassoula   
+a direct link between the neutral (i.e., molecular and atomic) gas distribution and the exerted torque forces over a broader radial range of galactic disks. non-axisymmetric structures exert torque forces, and trigger dissipative processes to transport gas inward, not only to build the pseudo-bulges, but also fuel the inner disk growth.
+
+https://arxiv.org/pdf/2410.13483.  
+The S4G-WISE View of Global Star Formation in the Nearby Universe.  
+M. E. Cluver, T. H. Jarrett, D. A. Dale, J. -D. T. Smith, M. J. I. Brown, W. van Kempen and et al.  
+we present source-tailored WISE mid-infrared photometry (at 3.4μm, 4.6μm, 12μm, and 23μm) of 2812 galaxies in the extended Spitzer Survey of Stellar Structure in Galaxies (S4G) sample, and characterise the mid-infrared colors and dust properties of this legacy nearby galaxy data set. the use of a W3-derived dust density metric, Σ12μm (L⊙/kpc2), to estimate the SFR deficit of low mass, low dust galaxies.
+
+https://arxiv.org/pdf/2410.12215.  
+The Milky Way atlas for linear filaments II. clump rotation versus filament orientation.  
+Xuefang Xu, Ke Wang, Qian Gou, Tapas Baug, Di Li, Chunguo Duan, Juncheng Lei.  
+Dense clumps distributed along filaments are the immediate medium for star formation. Kinematic properties of the clumps, such as velocity gradient and angular momentum, combined with filament orientation, provide important clues to the formation mechanism of filament-clump configurations and the role of filaments in star formation. the clumps’ rotational axes have no discernible correlation with the orientation of their hosting filaments. Counting only the most massive clump in each filament also finds no alignment between clump rotation and filament orientation.
+
+https://arxiv.org/pdf/2410.09931.  
+The environment as a driver of galaxy evolution with the miniJPAS survey.  
+Julio Esteban Rodríguez Martín.  
+
+https://arxiv.org/pdf/2410.09762.   
+On the Stellar Disk Vertical Scale Height of Edge-on Galaxies from S4G.  
+Notahiana Ranaivoharimina, Toky H. Randriamampandry, Jing Wang, Karín Menéndez-Delmestre, Thiago S. Gonçalves.   
+ We measure the stellar disk scale height of 46 edge-on spiral galaxies from the Spitzer Survey of Stellar Structure in Galaxies (S4G) project. two-thirds of our sample shows the presence of a thick disk suggesting that these galaxies have been accreting gaseous material from its surroundings. We found an average thick-to-thin disk scale height ratio of 2.65, which agrees with previous studies.
+
+https://arxiv.org/pdf/2410.09941.  
+AGN feeding along a one-armed spiral in NGC 4593: A study using ALMA CO(2-1) observations.  
+K. Kianfar, P. Andreani, J. A. Fernández-Ontiveros, F. Combes, L. Spinoglio, E. Hatziminaoglou, C. Ricci and et al.  
+We investigate active galactic nuclei (AGN) feeding through the molecular gas (CO(2-1) emission) properties of the local Seyfert 1 galaxy NGC 4593, using Atacama Large Millimeter Array (ALMA) observations and other multi-wavelength data. Our analysis reveals a complex interplay within NGC 4593, including a clear rotational pattern, the influence of a non- axisymmetric bar potential, and a central molecular zone (CMZ)-like ring. We observe an outflow of CO(2-1) gas along the minor axis, at a distance of ∼ 220 pc from the nucleus. 
 
 # 2024.09
 https://arxiv.org/pdf/2409.06153  
@@ -23,6 +51,30 @@ https://arxiv.org/pdf/2409.05064
 Environmental effects as a key factor in shaping star-forming S0 galaxies  
 Pei-BinChen(陈培彬) ,1Jun-FengWang(王俊峰) ,1⋆Yan-MeiChen(陈燕梅),2Xiao-YuXu(许啸宇) ,3,4 Tian-WenCao(曹天文) 1  
 The origins of lenticular galaxies (S0s) can be classified into two main categories: “minor mergers" in low-density envi- ronments (LDEs) and “faded spirals" in high-density environments (HDEs). We selected 71 SFS0s from the SDSS-IV MaNGA Survey, comprising 23 SFS0s in HDEs (SFS0s_HE) and 48 SFS0s in LDEs (SFS0s_LE). different environments (i.e., origins) do not have a significant impact on the global properties of SFS0s, but they do indeed affect the distribution of SF.
+
+https://arxiv.org/pdf/2410.06256.  
+SDSS IV MaNGA: The impact of the acquisition of gas with opposite angular momentum on the evolution of galaxies.  
+Minje Beom,1 Rene ́ A. M. Walterbos,1 and Dmitry Bizyaev2, 3.  
+We identified 303 gaseous counterrotators out of 9992 galaxies in MaNGA. gaseous counter-rotation correlates with weak rotation in the stellar component, high central con- centration of star forming regions, if present, and a higher fraction of central low ionization emission regions (cLIER) galaxies.We claim that elliptical and about half of the lenticular counterrotators, those with weak rotation in the stellar component in the outskirts and central regions, likely have a major merger origin for the gas acquisition, and the other half of lenticulars, with stronger stellar rotation, may have a minor merger or pure gas accretion origin.
+
+https://arxiv.org/pdf/2410.05397.  
+ Polycyclic Aromatic Hydrocarbon and CO(2-1) Emission at 50-150 pc Scales in 66 Nearby Galaxies.  
+Ryan Chown, Adam K. Leroy, Karin Sandstrom, Jeremy Chastenet, Jessica Sutter, Eric W. Koch and et al.   
+we find strong correlations between CO(2-1) and 3.3 μm, 7.7μm, and 11.3 μm PAH emission, estimated from JWST’s F335M, F770W, and F1130W filters.  Galaxy centers, on the other hand, show higher overall intensities and enhanced CO-to-PAH ratios compared to galaxy disks. 
+
+https://arxiv.org/pdf/2410.07038.  
+Deep HI Mapping of M 106 Group with FAST.  
+Yao Liu, Ming Zhu, Hai-Yang Yu, Rui-Lei Zhou, Jin-Long Xu, Mei Ai, Peng Jiang and et al.   
+
+https://arxiv.org/pdf/2410.05392   
+A MUSE Source-Blind Survey for Emission from the Circumgalactic Medium.  
+Huanian Zhang, Dennis Zaritsky.  
+ Our detected, resolved emis- sion line sources are cataloged and include a 30 kpc wide Hα source likely tracing the CGM of a low-mass galaxy (stellar mass ∼ 108.78±0.42 M⊙) (12) at z = 0.1723, a 60 kpc wide Ly α structure associated with a galaxy at z = 3.9076, and a 130 kpc (∼ rvir) wide [O II] feature revealing an interaction between a galaxy pair at z = 1.2480. 
+
+https://arxiv.org/pdf/2409.20311.  
+Local HI Absorption towards the Magellanic Cloud foreground using ASKAP.  
+Hiep Nguyen, N. M. McClure-Griffiths, James Dempsey, John M. Dickey, Min-Young Lee, Callum Lynn, Claire E. Murray and et al.   
+We detected strong Hi absorption along 462 lines of sight above the 3𝜎 threshold, achieving an absorption detection rate of 17%.
 
 # 2024.08
 https://arxiv.org/pdf/2408.16597  
