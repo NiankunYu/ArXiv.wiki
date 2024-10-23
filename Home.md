@@ -76,6 +76,21 @@ Local HI Absorption towards the Magellanic Cloud foreground using ASKAP.
 Hiep Nguyen, N. M. McClure-Griffiths, James Dempsey, John M. Dickey, Min-Young Lee, Callum Lynn, Claire E. Murray and et al.   
 We detected strong Hi absorption along 462 lines of sight above the 3𝜎 threshold, achieving an absorption detection rate of 17%.
 
+https://arxiv.org/pdf/2409.18825.  
+Photometry and kinematics of dwarf galaxies from the Apertif HI survey.  
+Barbara Šiljeg, Elizabeth A. K. Adams, Filippo Fraternali, Kelley M. Hess, Tom A. Oosterloo and et al.   
+We select galaxies from the Apertif H i survey, The sample consists of 24 galaxies, 22 of which are resolved in H i by at least 3 beams, and span H i mass ranges of 8.6 ≲ log(MH i/M⊙) ≲ 9.7 and stellar mass range of 8.0 ≲ log(M⋆/M⊙) ≲ 9.7 . We find misalignments between the optical and H i morphologies for some of our sample. Standard dwarfs in our sample follow the same BTFR of high-mass galaxies, whereas UDGs are slightly offset towards lower rotational velocities, in qualitative agreement with results from previous studies.
+
+https://arxiv.org/pdf/2409.17713.  
+MIGHTEE-HI: deep spectral line observations of the COSMOS field. 
+I. Heywood, A. A. Ponomareva, N. Maddox, M. J. Jarvis, B. S. Frank, E. A. K. Adams and et al.  
+We present the MIGHTEE-HI imaging products for the COSMOS field, using a total of 94.2 h on-target and a close-packed mosaic of 15 individual pointings.  The median noise in the highest spectral resolution data is 74 𝜇Jy beam−1, corresponding to a 5𝜎 HI mass limit of 108.5 M⊙ for a 300 km s−1 line at 𝑧 = 0.07. We find no evidence for line emission at the position of the 𝑧 = 0.376 HI line reported from the CHILES survey at a >94 per cent confidence level, placing a 3𝜎 upper limit of 8.1 × 109 M⊙ on 𝑀HI for this galaxy.
+
+https://arxiv.org/pdf/2409.13130
+WALLABY Pilot Survey: Public data release of ∼ 1800 H I sources and
+high-resolution cut-outs from Pilot Survey Phase 2
+C. Murugeshan,1,2 N. Deg,3 T. Westmeier,4,5 A. X. Shen,1 B. -Q. For,4,5 K. Spekkens,6,3 O. I. Wong,1,4,5 L. Staveley-Smith,4,5 B. Catinella,4,5 K. Lee-Waddell,4,1,7 H. Dénes,8 J. Rhee,4 L. Cortese,4,5 S. Goliath,9 R. Halloran,10 J. M. van der Hulst,11 P. Kamphuis,22 B. S. Koribalski,33,44 R. C. Kraan-Korteweg,55 F. Lelli,66 P. Venkataraman,77 L. Verdes-Montenegro,88 and N. Yu
+
 # 2024.08
 https://arxiv.org/pdf/2408.16597  
 Deep extragalactic H i survey of the COSMOS field with FAST
