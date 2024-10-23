@@ -1,6 +1,18 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
+# 2024.10
+https://arxiv.org/pdf/2410.14284.  
+Atomic and molecular gas as traced by [C ii] emission.  
+Benedetta Casavecchia,1 Umberto Maio,2, 3 Céline Péroux,4, 5 Benedetta Ciardi1.  
+we make use of a new set of state-of-the-art hydrodynamic simulations (ColdSIM) including time-dependent non-equilibrium chemistry, star formation, stellar evolution, metal spreading and feedback mechanisms. We are able to accurately track the evolution of H i, H ii and H2 in a cosmological context and predict the contribution of each gas phase to [C ii] luminosity. 
+
+https://arxiv.org/pdf/2410.13958.   
+The redshift evolution of the MBH−M∗ scaling relation: new insights from cosmological simulations and semi-analytic models.  
+Shashank Dattathri, Priyamvada Natarajan, Antonio J. Porras-Valverde and et al.  
+We study the co-evolution of black holes (BHs) and their host galaxies in the Astrid and Illustris- TNG300 cosmological simulations and the Dark Sage Semi-Analytic Model (SAM), focusing on the evolution of the BH mass - stellar mass (MBH −M∗) relation.  We find that it is the interplay between the star formation rate (SFR) and the black hole accretion rate (BHAR) which drives the evolution of the mean relation.
+
+
 # 2024.09
 https://arxiv.org/pdf/2409.06153  
 FAST Ultra-Deep Survey (FUDS): Data Release for FUDS0  
