@@ -2,6 +2,31 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.10
+https://arxiv.org/pdf/2410.18811.  
+A Tale of NGC 3785: The Formation of an Ultra-Diffuse Galaxy at the end of the Longest Tidal Tail.  
+Chandan Watts, Sudhanshu Barway, Omkar Bait, Yogesh Wadadekar.  
+We present the discovery of an extended and faint tail observed in the isolated environment associated with galaxy NGC 3785. This study additionally provides observational evidence supporting the formation of ultra-diffuse galaxies at the end of the tail.
+
+https://arxiv.org/pdf/2410.18078.  
+CO-CAVITY project: Molecular gas and star formation in void galaxies.  
+M. I. Rodríguez, U. Lisenfeld, S. Duarte Puertas, D. Espada, J. Domínguez-Gómez, M. Sánchez-Portal, and et al.  
+ We observed at the IRAM 30 m telescope the CO(1–0) and CO(2–1) emission of 106 void galaxies selected from the CAVITY survey. Together with data from the literature, we obtained a sample of 200 void galaxies with CO data. We found no statistically significant difference between void galaxies and the comparison sample in the molecular gas fraction as a function of stellar mass for galaxies on the star-forming main sequence (SFMS). However, for void galaxies, the SFE was found to be constant across all stellar mass bins, while there is a decreasing trend with M⋆ for the comparison sample. 
+
+https://arxiv.org/pdf/2410.15303.  
+The Massive and Distant Clusters of WISE Survey 2: Second Data Release.  
+Khunanon Thongkham ,1 Anthony H. Gonzalez ,1 Mark Brodwin ,2 Ariane Trudeau ,1 Peter Eisenhardt and et al.   
+We present the second data release of the Massive and Distant Clusters of WISE Survey 2 (MaD- CoWS2). We expand from the equatorial first data release to most of the Dark Energy Camera Legacy Survey area, covering a total area of 6498 deg2. The catalog consists of 133,036 S/N ≥ 5 galaxy cluster candidates at 0.1 ≤ z ≤ 2, including 6790 candidates at z > 1.5.
+
+* https://arxiv.org/pdf/2410.15548.  
+A Comprehensive Investigation of Environmental Influences on Galaxies in Group Environments.  
+W. Van Kempen, M. E. Cluver, T. H. Jarrett, D. J. Croton, T. S. Lambert, V. A. Kilborn, E. N. Taylor and et al.   
+we utilise a mass-complete sample of galaxies to z < 0.1 comprised of spectroscopic redshifts from prominent surveys such as the 2-degree Field Galaxy Redshift Survey and the Galaxy and Mass Assembly Survey.  the small-scale environments of galaxies influence star-forming properties even when stellar masses are kept constant. This demonstrates that galaxies do not evolve in isolation over cosmic time but are shaped by a complex interaction between their internal dynamics and external influences.
+
+https://arxiv.org/pdf/2410.16651.  
+Radial Profiles of Σ∗, ΣSFR, Gas Metallicity and Their Correlations Across the Galactic Mass-Size Plane.  
+Lin Lin, Shiyin Shen, Hassen M. Yesuf, Ye-Wei Mao, Lei Hao.  
+We analyzed the global and resolved properties of approximately 1,240 nearby star-forming galaxies from the MaNGA survey, comparing compact and extended galaxies – those with smaller and larger radii (Re), respectively – at a fixed stellar mass (M∗). extended galaxies have steeper metallicity gradients, while compact galaxies exhibit flatter slopes and higher metallicity at a given R/Re. Our results reveal that radial SFR profiles cannot be fully determined by M∗ and Σ∗ alone; other factors, such as galaxy size or angular momentum, must be considered to fully understand the observed trends.
+
 https://arxiv.org/pdf/2410.14284.  
 Atomic and molecular gas as traced by [C ii] emission.  
 Benedetta Casavecchia,1 Umberto Maio,2, 3 Céline Péroux,4, 5 Benedetta Ciardi1.  
