@@ -2,6 +2,20 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.10
+https://arxiv.org/pdf/2410.21221
+High resolution HI mapping of nearby XMP BCD galaxies
+Tom C. Scott1⋆, Elias Brinks2, Chandreyee Sengupta3, and Patricio Lagos1
+We present Very Large Array B– and C–configuration H i mapping of our sample’s four BCDs. For three of the targeted BCDs we also detect and map the H i in their nearby companions.
+
+Ionized Carbon in Galaxies: The [C II] 158 μm Line as a Total Molecular Gas Mass Tracer Revisited
+Yinghe Zhao, Jiamin Liu, Zhi-Yu Zhang, Thomas G. Bisbas
+ [C ii] is able to trace total molecular gas mass, with a small difference between (U)LIRGs and less-luminous galaxies.
+
+https://arxiv.org/pdf/2410.21147   
+On the role of non-circular motions in MaNGA galaxies I: global properties.  
+CarlosLo ́pez-Coba ́,1 LihwaiLin,1 JustusNeumann,2 andMatthewA.Bershady.  
+The non-circular motions in a sample of 1624 gas-rich disk galaxies from the MaNGA MPL-11，Hα velocity as a tracer of the disk rotation. (1) the non-circular motions are related to the stellar mass, with the low mass and late-type galaxies the most affected; (2) Non-circular motions do not influence the scatter of the stellar Tully-Fisher relation.
+
 https://arxiv.org/pdf/2410.18811.  
 A Tale of NGC 3785: The Formation of an Ultra-Diffuse Galaxy at the end of the Longest Tidal Tail.  
 Chandan Watts, Sudhanshu Barway, Omkar Bait, Yogesh Wadadekar.  
