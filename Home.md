@@ -2,7 +2,16 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.11
-https://arxiv.org/pdf/2411.03988。 
+https://arxiv.org/pdf/2411.02931.   
+A resolved, multi-wavelength study of gas-rich dwarf galaxies in the Fornax cluster using MUSE, MeerKAT, and ALMA.   
+Nikki Zabel, Alessandro Loni, Marc Sarzi, Paolo Serra, Arjun Chawla, Timothy A. Davis and et al.   
+We combine new and archival MUSE observations with data from the MeerKAT Fornax Survey and the ALMA Fornax Cluster Survey to study the ionised, atomic, and molecular gas in six gas-rich dwarf galaxies in the Fornax cluster in detail. all six gas-rich dwarf galaxies have very disturbed ISM, with all three gas phases being irregular both in terms of spatial distribution and velocity field. Most objects lie well below the Kennicutt-Schmidt relations from the literature.  dwarfs are on their first infall into the cluster, and are in the process of transitioning from star-forming to passive. A combination of tidal interactions, mergers/pre-processing, and ram pressure stripping is likely responsible for these transformations.
+
+https://arxiv.org/pdf/2411.02527.  
+The Second Case of a Major Merger Triggering a Starburst in a Green Pea Galaxy.  
+S. Purkayastha, N. Kanekar, S. Kumari, J. Rhoads, S. Malhotra, J. Pharo, T. Ghosh.  
+
+https://arxiv.org/pdf/2411.03988
 FAST drift scan survey for HI intensity mapping: simulation on hunting HI filament with pairwise stacking   
 Diyang Liu, Yichao Li, Denis Tramonte, Furen Deng, Jiaxin Wang, Yougang Wang, Xin Zhang, Xuelei Chen   
 With the TNG hydrody- namical simulations, we demonstrate the effectiveness of isolating faint filament Hi signal from the FAST Hi intensity mapping (IM) survey through pairwise stacking of galaxies, which yields an average Hi filament signal amplitude of ∼ 0.28 μK at z ≃ 0.1.
