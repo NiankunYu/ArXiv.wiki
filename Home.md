@@ -1,6 +1,27 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
+# 2024.11
+https://arxiv.org/pdf/2411.03988。 
+FAST drift scan survey for HI intensity mapping: simulation on hunting HI filament with pairwise stacking   
+Diyang Liu, Yichao Li, Denis Tramonte, Furen Deng, Jiaxin Wang, Yougang Wang, Xin Zhang, Xuelei Chen   
+With the TNG hydrody- namical simulations, we demonstrate the effectiveness of isolating faint filament Hi signal from the FAST Hi intensity mapping (IM) survey through pairwise stacking of galaxies, which yields an average Hi filament signal amplitude of ∼ 0.28 μK at z ≃ 0.1.
+
+https://arxiv.org/pdf/2411.04103
+Theoretical Diagnostics for Narrow Line Regions of Active Galactic Nuclei
+Peixin Zhu, Lisa J. Kewley, Ralph Sutherland
+This paper presents a suite of theoretical diagnostics for the gas metallicity, ionization parameter, gas pressure, and the peak energy in AGN ionizing radiation field Epeak for AGN narrow-line regions spanning the UV and optical wavelengths.
+
+https://arxiv.org/pdf/2411.04290.  
+Molecular gas mass measurements of an active, starburst galaxy at z≈2.6 using ALMA observations of the [CI], CO and dust emission.  
+Hao-Tse Huang, Allison W. S. Man, Federico Lelli, Carlos De Breuck, Laya Ghodsi, Zhi-Yu Zhang and et al.   
+We present new ALMA observations of a starburst galaxy at cosmic noon hosting a radio-loud active galactic nucleus: PKS 0529-549 at z = 2.57. Using the [C i] lines, CO (4-3), and 227 GHz dust continuum, we infer the mass of molecular gas Mmol using three independent approaches and typical assumptions in the literature. All approaches point to a massive molecular gas reservoir of about 1011 M⊙, but the exact values differ by up to a factor of 4.
+
+https://arxiv.org/pdf/2411.05074.  
+Can AGN activity be enhanced by ram pressure stripping? -- X-ray perspective.  
+Juhi Tiwari, Ming Sun, Rongxin Luo, Matteo Fossati, Chien-Ting Chen, Prathamesh Tamhane.  
+no signs of enhanced X-ray AGN activity in our sample, with most RPS galaxies (∼ 90%) showing X-ray luminosities below 1041 erg s−1 in their central point sources.
+
 # 2024.10
 https://arxiv.org/pdf/2410.21221
 High resolution HI mapping of nearby XMP BCD galaxies
