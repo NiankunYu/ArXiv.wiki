@@ -2,6 +2,21 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.11
+https://arxiv.org/pdf/2411.07977   
+What drives the HI content of central galaxies -- A comparison between hydrodynamic simulations and observations using Random Forest   
+Xiao Li, Cheng Li, Houjun Mo   
+We investigate the driving mechanisms for the Hi gas content in star-forming central galaxies at low redshift, by examining the Hi-to-stelalr mass ratio (MHI/M∗) in both the state-of-the-art hydrodynamic simulations, IllustrisTNG (TNG) and EAGLE, and the xGASS sample.  the Hi gas is regulated mainly by thermal-mode AGN feedback in TNG and by stellar feedback in EAGLE. stellar feedback plays a more dominant role than AGN feedback in driving the Hi gas content of low-redshift galaxies.
+
+https://arxiv.org/pdf/2411.07988   
+The Multi-Scale Multi-Phase Circumgalactic Medium: Observed and Simulated   
+Celine Peroux, Dylan Nelson   
+a review paper
+
+https://arxiv.org/pdf/2411.08747   
+Regression for Astronomical Data with Realistic Distributions, Errors and Non-linearity   
+Tao Jing, Cheng Li  
+We have developed a new regression technique, the maximum likelihood (ML)-based method and its variant, the KS-test based method, designed to obtain unbiased regression results from typical astronomical data. The KS-test based method exhibits remarkable robustness against deviations from underlying assumptions, complex intrinsic distributions, varying correlations between uncertainty levels and intrinsic values, inaccuracies in uncertainty estimations, outliers, and saturation effects. 
+
 https://arxiv.org/pdf/2411.02931.   
 A resolved, multi-wavelength study of gas-rich dwarf galaxies in the Fornax cluster using MUSE, MeerKAT, and ALMA.   
 Nikki Zabel, Alessandro Loni, Marc Sarzi, Paolo Serra, Arjun Chawla, Timothy A. Davis and et al.   
