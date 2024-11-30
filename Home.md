@@ -2,6 +2,44 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.11
+https://arxiv.org/pdf/2411.13016   
+HiFAST: An H I Data Calibration and Imaging Pipeline for FAST III. Standing Wave Removal   
+Chen Xu1,3, Jie Wang1,2,3, Yingjie Jing1, Fujia Li4,5, Hengqian Gan1,6, Ziming Liu1,3, Tiantian Liang and et al.   
+Thus, we developed the fast Fourier transform (FFT) filter method to eliminate these standing waves for every individual spectrum. The FFT filter can decrease the root mean square (RMS) from 3.2 to 1.15 times the theoretical estimate.
+
+https://arxiv.org/pdf/2411.11584   
+Searching for HI around MHONGOOSE Galaxies via Spectral Stacking   
+S. Veronese1, 2, W. J. G. de Blok1, 2, 3, J. Healy1, D. Kleiner1, 4, A. Marasco5, F. M. Maccagni4, P. Kamphuis6, E. Brinks7, B. W. Holwerda and et al.  
+We present the application of unconstrained spectral stacking to attempt to detect the emission from this Hi in the Circum-Galactic Medium (CGM) and Inter-Galactic Medium (IGM) of 6 nearby star forming galaxies from the MHONGOOSE sample for which full-depth observations are available. In agreement with previous studies, we found that the amount of signal detected outside the Hi disk is much smaller than implied by simulations. Furthermore, the column density limit that we achieve via stacking (∼ 1017 cm−2) suggests that direct detection of the neutral CGM/IGM component might be challenging in the future, even with the next generation of radio telescopes.
+
+https://arxiv.org/pdf/2411.09903   
+The HI Mass Function of the Local Universe: Combining Measurements from HIPASS, ALFALFA and FASHI   
+Wenlin Ma, Hong Guo, Haojie Xu, Michael G. Jones, Chuan-Peng Zhang, Ming Zhu, Jing Wang, Jie Wang and et al.  
+
+
+https://arxiv.org/pdf/2411.08958   
+Gas dynamics in an AGN-host galaxy at z≃2.6: regular rotation, non-circular motions, and mass models   
+Lingrui Lin, Federico Lelli, Carlos De Breuck, Allison Man, Zhi-Yu Zhang, Paola Santini, Antonino Marasco and et al.   
+
+https://arxiv.org/pdf/2411.06993   
+WALLABY Pilot Survey: Gas-Rich Galaxy Scaling Relations from Marginally-Resolved Kinematic Models   
+N. Deg, N. Arora, K. Spekkens, R. Halloran, B. Catinella, M. G. Jones, H. Courtois   
+Combining the results of the first and second pilot data releases, there are 236 available kinematic models. We study the neutral atomic Hydrogen (Hi) size-mass, size-velocity, mass-velocity, and angular momentum- mass scaling relations.
+
+https://arxiv.org/pdf/2411.07084   
+Revealing hidden structures in the Zone of Avoidance -- a blind MeerKAT HI Survey of the Vela Supercluster   
+Sambatriniaina H. A. Rajohnson, Renée C. Kraan-Korteweg, Bradley S. Frank, Hao Chen, Lister Staveley-Smith, Paolo Serra,  and et al.   
+
+https://arxiv.org/pdf/2411.07034   
+Investigating the intracluster medium viscosity using the tails of GASP jellyfish galaxies   
+Alessandro Ignesti, Gianfranco Brunetti, Marco Gullieuszik, Nina Akerman, Antonino Marasco, Bianca M. Poggiant and et al.  
+The velocity structure functions show a sub-linear power law scaling below 10 kpc which may result from turbulent cascading and extends to 1 kpc, below the supposed ICM dissipation scales of tens of kpc expected in a fluid described by Coulomb collisions.
+  
+https://arxiv.org/pdf/2411.06813
+ A spatially-resolved spectral analysis of giant radio galaxies with MeerKAT   
+K. K. L. Charlton, J. Delhaize, K. Thorat, I. Heywood, M. J. Jarvis, M. J. Hardcastle, Fangxia An and et al.   
+ One such galaxy MGTC J100022.85+031520.4 is reported here for the first time with a projected linear size of 1.29 Mpc at a redshift of 0.1034. Unlike the other two, it is associated with a brightest cluster galaxy (BCG), making it one of the few GRGs known to inhabit cluster environments.
+
 https://arxiv.org/pdf/2411.07977   
 What drives the HI content of central galaxies -- A comparison between hydrodynamic simulations and observations using Random Forest   
 Xiao Li, Cheng Li, Houjun Mo   
