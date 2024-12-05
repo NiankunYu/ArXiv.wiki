@@ -1,6 +1,18 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
+# 2024.12
+https://arxiv.org/pdf/2412.00204   
+MeerKAT discovery of GHz radio emission extending from Abell 3017 toward Abell 3016   
+Dan Hu, Norbert Werner, Haiguang Xu, Qian Zheng, Jean-Paul Breuer, Linhui Wu, Stefan W. Duchesne   
+The clusters Abell 3017 and Abell 3016 are located within such a large-scale filament. A prominent X-ray bridge has been detected connecting the two clusters and a potential galaxy group between them. We detected a faint radio bridge with an average surface brightness of ∼ 0.1 μJy arcsec−2 at 1280 MHz using MeerKAT. It connects Abell 3017 with a potential galaxy group and extends towards Abell 3016, aligning with the X-ray bridge. We proposed three plausible explanations for the origin of the radio bridge: (1) it is an inter-cluster radio bridge connecting the two clusters in a filament, enhanced by interactions with the embedded galaxy group; (2) it results from an interaction between Abell 3017 and the galaxy group after their primary apocentric passage, with the group currently falling back towards Abell 3017; (3) it is a cluster radio relic associated with a merger shock, appearing as a bridge due to its face-on orientation. In Abell 3017, the mini-halo is likely powered by gas sloshing, resulting from an offset merger that left the cluster’s cool core intact. Turbulence from an infalling subcluster likely contributes to the formation of the outer radio halo.
+
+
+https://arxiv.org/pdf/2412.00599  
+Self-regulated growth of galaxy sizes along the star-forming main sequence  
+Shweta Jain, Sandro Tacchella, Moein Mosleh  
+The correlation of sSFR ratio of the center and outskirts with the distance from the main sequence (MS) indicates that galaxies on the upper envelope of the MS tend to grow outside-in, building up their central regions, while those below the MS grow inside-out, with more active star formation in the outskirts. The findings suggest a self-regulating process in galaxy size growth when they evolve along the MS. 
+
 # 2024.11
 https://arxiv.org/pdf/2411.13016   
 HiFAST: An H I Data Calibration and Imaging Pipeline for FAST III. Standing Wave Removal   
