@@ -2,6 +2,22 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.12
+https://arxiv.org/pdf/2412.06988  
+Associated HI absorption and AGN feedback  
+Raffaella Morganti  
+This paper gives a brief overview of the main recent findings
+with particular focus on the AGN-driven H I outflows. Absorption has made possible the discovery of fast
+and massive H I outflows and their clumpy structure on pc scales.
+
+https://arxiv.org/pdf/2412.04541   
+EMPRESS. X. Spatially resolved mass-metallicity relation in extremely metal-poor galaxies: evidence of episodic star-formation fueled by a metal-poor gas infall   
+Kimihiko Nakajima, Masami Ouchi, Yuki Isobe, Yi Xu, Shinobu Ozaki, Tohru Nagao, Akio K. Inoue, and et al.   
+Notably, half of
+the EMPGs show a distinct metal-poor horizontal branch on the resolved mass–metallicity relation.
+This feature typically appears at the peak clump with the highest Σ⋆ and ΣSFR and is surrounded
+by a relatively metal-enriched ambient region. These findings support a scenario in which metal-poor
+gas infall fuels episodic star formation in EMPGs
+
 https://arxiv.org/pdf/2412.00204   
 MeerKAT discovery of GHz radio emission extending from Abell 3017 toward Abell 3016   
 Dan Hu, Norbert Werner, Haiguang Xu, Qian Zheng, Jean-Paul Breuer, Linhui Wu, Stefan W. Duchesne   
