@@ -2,6 +2,53 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.12
+https://arxiv.org/pdf/2412.14517  
+Toward Understanding the Evolutionary Role of Star-forming Lenticular Galaxies: New HI Detections and Comparison with Quiescent S0s and Red Spirals  
+Pei-Bin Chen, Junfeng Wang, Tian-Wen Cao, Mengting Shen, Xiaoyu Xu  
+We selected 134 star-forming S0s from the SDSS-IV MaNGA survey and found that they have steep and warped size-mass relations, similar to quiescent S0s and red spirals, indicating that they may have similar gas dissipation scenarios.
+
+https://arxiv.org/pdf/2412.13264  
+PANORAMIC: Discovery of an Ultra-Massive Grand-Design Spiral Galaxy at z∼5.2  
+Mengyuan Xiao, Christina C. Williams, Pascal A. Oesch, David Elbaz, Miroslava Dessauges-Zavadsky and et al.  
+We report the discovery of an ultra-massive grand-design red spiral galaxy, named Zhúlóng (Torch Dragon), at zphot = 5.2+0.3
+−0.2 in the JWST PANORAMIC survey, identified as the most distant bulge+disk galaxy with spiral arms known to date.
+
+* https://arxiv.org/pdf/2412.10579   
+The Circumgalactic Medium   
+Hsiao-Wen Chen, Fakhri S. Zahedy  
+review.
+ 
+https://arxiv.org/pdf/2412.10506   
+Dense gas scaling relations at kiloparsec scale across nearby galaxies with the ALMA ALMOND and IRAM 30-m EMPIRE surveys   
+Lukas Neumann, Maria J. Jimenez-Donaire, Adam K. Leroy, Frank Bigiel, Antonio Usero and et al.  
+We measured HCN/CO, a line ratio sensitive to the physical density distribution, and the star formation rate to
+HCN ratio (SFR/HCN), a proxy for the dense gas star formation efficiency, as a function of molecular gas surface density, stellar mass surface density, and dynamical equilibrium pressure across 31 galaxies (a factor of > 3 more compared to the previously largest such study, EMPIRE). HCN/CO increases (slope of ≈0.5 and scatter of ≈0.2 dex) and SFR/HCN decreases (slope of ≈−0.6 and scatter of ≈0.4 dex) with increasing molecular gas surface density, stellar mass surface density, and pressure.
+
+https://arxiv.org/pdf/2412.10060  
+Identification of ram pressure stripping features in galaxies using
+citizen science
+Jacob P. Crossett,1, 2⋆, Yara L. Jaﬀé,1, 2, Sean L. McGee,3, Rory Smith,4, Callum Bellhouse,5 , Daniela Bettoni,5, Benedetta Vulcani,5 , Kshitija Kelkar,1, 6, and Ana C. C. Lourenço1, 7
+We compile a sample of over 200 known ram pressure stripped galaxies from existing literature, with morphological classifications obtained from Galaxy Zoo. We compare these galaxies with magnitude and redshift-matched comparison cluster and field galaxies. Additionally, we create a sample of SDSS cluster galaxies, with morphological classifications similar to known ram pressure stripped galaxies, and compare the fraction of potential new RPS candidates against control samples.
+
+https://arxiv.org/pdf/2412.09855   
+CO-CHANGES II: spatially resolved IRAM 30M CO line observations of 23 nearby edge-on spiral galaxies  
+Yan Jiang, Jiang-Tao Li, Qing-Hua Tan, Li Ji, Joel N. Bregman, Q. Daniel Wang, Jian-Fa Wang and et al.  
+We conduct IRAM 30m observations of 23 nearby spiral galaxies as part of the CHANG-ES (Continuum Halos in
+Nearby Galaxies – an EVLA Survey) project to investigate the distribution of molecular gas and the Kennicutt–Schmidt
+SF law in these galaxies. Our sample shows a weak correlation between molecular and atomic gas, but
+a strong correlation between the molecular-to-atomic gas mass ratio (MH2 /MHI) and stellar mass.
+
+https://arxiv.org/pdf/2412.08173  
+CRAFTS for HI cosmology: I. data analysis and preliminary results  
+Wenxiu Yang, Laura Wolz, Yichao Li, Wenkai Hu, Steven Cunnington, Keith Grainge, Furen Deng and et al.  
+We produce calibrated TOD with frequency
+resolution of 30 kHz and time resolution of 1 s and the map data-cube with frequency resolution of 30kHz and
+spatial resolution of 2.95 arcmin2. We carefully examine the pointing errors, noise overflow, RFI contamination
+and their effect on the data quality. The resulting noise level is∼5.7 mJy for the calibrated TOD and 1.6 mJy for
+the map, which is consistent with the theoretical predictions within 5% at RFI-free channels. We also
+measure the HI emission of 90 galaxies with redshift z <0.07 and compare with HI-MaNGA spectra from the
+Green Bank Telescope (GBT), yielding an overall relative error of the HI integral flux of 16.7%.
+
 https://arxiv.org/pdf/2412.06988  
 Associated HI absorption and AGN feedback  
 Raffaella Morganti  
