@@ -2,6 +2,10 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2024.12
+https://arxiv.org/pdf/2412.14502  
+Radio Galaxy Zoo Data Release 1: 100,185 radio source classifications from the FIRST and ATLAS surveys  
+O. Ivy Wong, A. F. Garon, M. J. Alger, L. Rudnick, S. S. Shabala, K. W. Willett, J. K. Banfield  
+
 https://arxiv.org/pdf/2412.14517  
 Toward Understanding the Evolutionary Role of Star-forming Lenticular Galaxies: New HI Detections and Comparison with Quiescent S0s and Red Spirals  
 Pei-Bin Chen, Junfeng Wang, Tian-Wen Cao, Mengting Shen, Xiaoyu Xu  
