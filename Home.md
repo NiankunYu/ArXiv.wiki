@@ -1,6 +1,32 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
+# 2025.01
+https://arxiv.org/pdf/2501.03328.  
+Clumps as multiscale structures in cosmic noon galaxies.  
+Boris S Kalita, Tomoko L Suzuki, Daichi Kashino, John D Silverman, Emanuele Daddi, Luis C Ho, Xuheng Ding and et al.  
+westudyasampleof32massive(>1010.5 M⊙)main-sequencegalaxies
+at 𝑧spec∼1.5 with∼0.3 kpc resolution. We create composite morphological models consisting of bulge, disk, and clumps to
+fully ‘deconstruct’ the galaxy images. 
+
+https://arxiv.org/pdf/2501.02076.  
+Revisiting the Group-Dominant Elliptical NGC 5044 in the Radio Band: Continuum Emission and Detection of HI Absorption.  
+Kamlesh Rajpurohit, Tirna Deb, Konstantinos Kolokythas, Kshitij Thorat, Ewan O'Sullivan, Gerrit Schellenberger, Laurence P. David and et al.  
+Our new continuum images reveal diffuse, steep spectrum (α1.56 GHz 0.99 GHz =−1.53 ±0.6) radio emission extending about 25 kpc around the unresolved radio core. We also find the first direct evidence of neutral atomic gas in NGC 5044, in the form of a 3.8σsignificant two-component H I absorption line seen against the emission of the active nucleus. We also constrain the spin temperature to Tspin ≤950 K, indicating that the detected H I is in the cold neutral phase.
+
+https://arxiv.org/pdf/2501.01613.  
+Fire and Ice in the Whirlpool: Spatially Resolved Scaling Relations between X-ray Emitting Hot Gas and Cold Molecular Gas in M51.  
+Chunyi Zhang, Junfeng Wang, Tian-Wen Cao.  
+A sharp radial decrease is present in the hot gas surface brightness profile within the inner 2 kpc of M51. For the entire galaxy, a twofold correlation is revealed in the Lgas 0.5−2 keV−LIR diagram, where Lgas 0.5−2 keV sharply increases with LIR in the center but varies more slowly in the disk. We demonstrate that the core-collapse supernovae (SNe) are the primary source of energy for heating gas in the galactic center of M51, leading to the observed steep relation.
+
+https://arxiv.org/pdf/2501.01289.  
+FEASTS: Radial Distribution of HI surface densities down to 0.01M⊙pc−2 of 35 Nearby Galaxies.  
+JING WANG (王菁 ),1 DONG YANG (杨冬 ),1 XUCHEN LIN (林旭辰 ),1 QIFENG HUANG (黄齐丰 ),1 ZHIJIE QU (屈稚杰 ) and et al.   
+We present the HI surface density (ΣHI) radial distributions based on total-power HI images obtained by FAST
+in the FEASTS program, for 35 galaxies with inclinations lower than 72°. We derive the HI radius R001, which
+is the radius for the 0.01 M⊙pc−2 (∼1018.1 cm−2) iso-density level. We derive a new R001-MHI
+relation, which has a scatter of 0.02 dex, and similar slope of∼0.5 as the previously known R1-MHI relation.
+
 # 2024.12
 https://arxiv.org/pdf/2412.14502  
 Radio Galaxy Zoo Data Release 1: 100,185 radio source classifications from the FIRST and ATLAS surveys  
