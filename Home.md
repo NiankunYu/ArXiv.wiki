@@ -2,6 +2,45 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2025.01
+https://arxiv.org/pdf/2502.00110   
+New constraints on the evolution of the MHI-M* scaling relation combining CHILES and MIGHTEE-HI data   
+Alessandro Bianchetti, Francesco Sinigaglia, Giulia Rodighiero, Ed Elson, Mattia Vaccari, D. J. Pisano and et al.   
+We combine spectra from the two surveys, estimate HI masses, and derive the scaling
+relation log10 MHI = (0.32 ±0.04) log10 M⋆ + (6.65 ±0.36). Our findings indicate that galaxies at
+z≈0.36 are HI richer than those at z≈0, but HI poorer than those at z≈1, with a slope consistent
+across redshift, suggesting that stellar mass does not significantly affect HI exchange mechanisms.
+  
+https://arxiv.org/pdf/2501.17038   
+EZOA: Nançay HI follow-up observations in the Zone of Avoidance   
+A. C. Schröder, W. van Driel, R. C. Kraan-Korteweg, C. Belleval   
+The new NRT observations are on average almost three
+times as sensitive as those from EBHIS. Of the 99 observed sources, we confirmed 72, while three yielded inconclusive results. 
+
+https://arxiv.org/pdf/2501.10919   
+The Baryonic Tully-Fisher Relation II: Stellar Mass Models   
+Francis Duey, James Schombert, Stacy McGaugh, Federico Lelli   
+We conclude that the greatest uncertainties (around 0.1 dex in Υ∗) occur for the bluest
+galaxies with the strongest variation in recent star formation. For high mass galaxies,
+the greatest uncertainty arises from the proper treatment of bulge/disk separation in
+which to apply different Υ∗ relations appropriate for those differing underlying stellar
+populations.
+
+https://arxiv.org/pdf/2501.09953   
+Elliptical (E) and ellicular (ES) galaxies in the M_bh-M_*,sph diagram, and a merger-driven explanation for the origin of ES galaxies, anti-truncated stellar discs in lenticular galaxies, and the Sersicification of E galaxy light profiles
+Alister W. Graham   
+![image](https://github.com/user-attachments/assets/1adea7d5-5c6f-4886-9b0f-c710bbe0733d)
+
+https://arxiv.org/pdf/2501.09547   
+WALLABY Pilot Survey & ASymba: Comparing HI Detection Asymmetries to the SIMBA Simulation   
+Mathieu Perron-Cormier, Nathan Deg, Kristine Spekkens, Mark L. A. Richardson, Marcin Glowacki, Kyle A. Oman and et al.  
+We find that the incidence of high A3D
+detections is higher in WALLABY than in the SIMBA mocks, but that difference is not statistically
+significant (p-value = 0.05). 
+
+https://arxiv.org/pdf/2501.07836   
+The FAST Ursa Major cluster HI survey (FUMaS): catalog and HI mass function   
+Haiyang Yu, Ming Zhu, Chuan-Peng Zhang, Peng Jiang, Jin-Long Xu   
+
 https://arxiv.org/pdf/2501.07286   
 Comparison of Global HI and Hα Line Profiles in MaNGA Galaxy Pairs with FAST   
 Gaoxiang Jin, Y. Sophia Dai, Cheng Cheng, Cong Kevin Xu, Jia-Sheng Huang, Lihwai Lin   
