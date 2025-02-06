@@ -2,6 +2,31 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2025.01
+https://arxiv.org/pdf/2501.07286   
+Comparison of Global HI and Hα Line Profiles in MaNGA Galaxy Pairs with FAST   
+Gaoxiang Jin, Y. Sophia Dai, Cheng Cheng, Cong Kevin Xu, Jia-Sheng Huang, Lihwai Lin   
+We present case studies comparing the global H I and Hα emission line profiles of six galaxy pairs. The
+six pairs are selected to have different nuclear activities, with two hosting an active galactic nucleus, and in
+different merging stages—two of each from pre-merging, merging, and post-merger stages. The Hα spectra tend to show multiple components in the pre-merger phase, and single component line profiles in the post-merger systems, while all H I spectra show single component line profiles regardless of merger stages. 
+
+https://arxiv.org/pdf/2501.07418   
+MeerKAT HI imaging of the jellyfish galaxy ESO 137-001   
+M. Ramatsoku, P. Serra, M. Sun, O. M. Smirnov, S. Makhathini   
+about 2/3 of the surviving H I is found at larger radius than expected for a normal H I disc and forms∼40 kpc tail coincident with the tail detected at other wavelengths. CO is also quite extended in the stripped tail. This suggests that ESO 137-001 is at its current
+stage of ram pressure interaction characterised by an efficient H I stripping, rather than an enhanced conversion of H I to H2, which
+was recently observed in some other jellyfish galaxies.
+
+https://arxiv.org/pdf/2501.05288.  
+Revealing the hidden cosmic feast: A z=4.3 galaxy group hosting two optically dark, efficiently star-forming galaxies.  
+Malte Brinch, Shuowen Jin, Raphael Gobat, Nikolaj B. Sillassen, Hiddo Algera, Steven Gillman, Thomas R. Greve and et al.  
+We present the confirmation of a compact galaxy group candidate, CGG-z4, at z = 4.3 in the COSMOS field. This structure was
+identified by two spectroscopically confirmed z = 4.3 Ks-dropout galaxies with ALMA 870 µm and 3 mm continuum detections. We model an integrated spectral energy distribution by combining the FIR-to-radio photometry of this group and estimate a total star formation rate of∼2000 M⊙yr−1, making it one of the most star-forming groups known at z >4.
+
+https://arxiv.org/pdf/2501.05354.  
+An ESO-SKAO Synergistic Approach to Galaxy Formation and Evolution Studies.  
+Isabella Prandoni, Mark Sargent, Elizabeth A. K. Adams, Barbara Catinella, Michele Cirasuolo, Eric Emsellem and et al.  
+![image](https://github.com/user-attachments/assets/22a06048-4b33-43c8-8579-fbde1733d463)
+
 https://arxiv.org/pdf/2501.03328.  
 Clumps as multiscale structures in cosmic noon galaxies.  
 Boris S Kalita, Tomoko L Suzuki, Daichi Kashino, John D Silverman, Emanuele Daddi, Luis C Ho, Xuheng Ding and et al.  
