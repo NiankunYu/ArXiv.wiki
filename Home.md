@@ -1,7 +1,7 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
-# 2025.01
+# 2025.02
 https://arxiv.org/pdf/2502.00110   
 New constraints on the evolution of the MHI-M* scaling relation combining CHILES and MIGHTEE-HI data   
 Alessandro Bianchetti, Francesco Sinigaglia, Giulia Rodighiero, Ed Elson, Mattia Vaccari, D. J. Pisano and et al.   
@@ -9,7 +9,8 @@ We combine spectra from the two surveys, estimate HI masses, and derive the scal
 relation log10 MHI = (0.32 ±0.04) log10 M⋆ + (6.65 ±0.36). Our findings indicate that galaxies at
 z≈0.36 are HI richer than those at z≈0, but HI poorer than those at z≈1, with a slope consistent
 across redshift, suggesting that stellar mass does not significantly affect HI exchange mechanisms.
-  
+
+# 2025.01  
 https://arxiv.org/pdf/2501.17038   
 EZOA: Nançay HI follow-up observations in the Zone of Avoidance   
 A. C. Schröder, W. van Driel, R. C. Kraan-Korteweg, C. Belleval   
