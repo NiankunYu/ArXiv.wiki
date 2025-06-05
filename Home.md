@@ -2,6 +2,43 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2025.02
+https://arxiv.org/pdf/2502.16926   
+FEASTS Combined with Interferometry (IV): Mapping HI Emission to a limit of NHI=1017.7cm−2 in Seven Edge-on Galaxies   
+Dong Yang, Jing Wang, Zhijie Qu, Zezhong Liang, Xuchen Lin, Simon Weng and et al. 
+The extraplanar H i accounts for 5% to 20% of the total H i mass
+and extends to 20-50 kpc at 𝑁H i =1018 cm−2. We find a tight positive correlation between vertical extensions
+of the extraplanar H i and total H i mass 𝑀H i. 
+
+https://arxiv.org/pdf/2502.10672  
+FEASTS Combined with Interferometry. III. The Low Column Density H i Around M51 and Possibility of Turbulent-mixing
+Gas Accretion
+Xuchen Lin, Jing Wang, Lister Staveley-Smith, Suoqing Ji, Dong Yang and et al.
+
+https://arxiv.org/pdf/2502.09691  
+MeerKAT view of Hickson Compact Groups: I. Data description and release  
+R. Ianjamasimanana1, L. Verdes-Montenegro1, A. Sorgho1, K. M. Hess2,3,1, M. G. Jones4, J. M. Cannon and et al.   
+We observed three phase 2 and three phase 3 HCGs with MeerKAT, which reveals much more extended tidal features in phase 2 and some new
+high surface brightness features in phase 3 groups. The difference between phase 2 and phase 3 groups is still substantial, supporting previous finding that the transition between the two phases must be abrupt.
+
+https://arxiv.org/pdf/2502.09722  
+The Bullseye: HST, Keck/KCWI, and Dragonfly Characterization of a Giant Nine-Ringed Galaxy
+Imad Pasha, Pieter G. van Dokkum, Qing Liu, William P. Bowman, Steven R. Janssens and et al.  
+We report the discovery and multiwavelength followup of LEDA 1313424 ("Bullseye"), a collisional ring galaxy (CRG) with nine readily-identified rings -- the most so far reported for a CRG.
+
+https://arxiv.org/pdf/2502.08218  
+FEASTS: The fate of gas and star formation in interacting galaxies  
+Shun Wang,1 JingWang,1★ KarenLee-Waddell,2,3,4 Dong Yang,1 XuchenLin,1 and Lister Staveley-Smith  
+For primary galaxies,Hi and total neutral gas deficiency correlate with more Hi piling at two ends of the system outside Hi disks but not with the expansio nor clumpiness of Hi. while gas removal likely dominates the tidal effects on secondary galaxies, primary galaxies experience more complexsituation thatare possiblyrelatedto gasdepletionand accretion happening at different interaction stages.
+
+https://arxiv.org/pdf/2502.05304  
+Redefining 𝑸 for multi-component discs of stars and gas  
+Kit George,1★ RalphSchönrich1  
+
+https://arxiv.org/pdf/2502.06402  
+Recent Developments on the H i Gas of Low-Redshift Galaxies Seen by the 21 cm Emission Lines  
+Jing Wang (王菁)1, ∗ and Xuchen Lin (林旭辰)2  
+This review discusses the major development of the 21 cm emission-line Hi observations and studies in the past few years, including its scaling relations with other galaxy properties, its kinematics and structures, its role in environmental studies, and its constraints on hydrodynamical simulations.
+
 https://arxiv.org/pdf/2502.00110   
 New constraints on the evolution of the MHI-M* scaling relation combining CHILES and MIGHTEE-HI data   
 Alessandro Bianchetti, Francesco Sinigaglia, Giulia Rodighiero, Ed Elson, Mattia Vaccari, D. J. Pisano and et al.   
