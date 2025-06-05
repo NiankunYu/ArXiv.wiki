@@ -1,6 +1,148 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
+# 2025.06
+https://arxiv.org/pdf/2506.01620  
+Exploring the potential for kinematically colder Hi component as a tracer
+forstar-forming gas in nearby galaxies
+Hye-Jin Park, Andrew J. Battisti, Antoine Marchal, Luca Cortese, Emily Wisnioski and et al. 
+Using a velocity dispersion threshold of 6 km s−1, we classify the kinematically distinct components into narrow (colder) and broad
+(warmer). he critical role of cold Hi in regulating star formation across different
+galactic environments and emphasise the need for high-resolution Hi observations to further unravel the connection between
+atomic-to-moleculargasconversion andgalaxy evolution.
+
+# 2025.05
+https://arxiv.org/pdf/2505.20669  
+Mapping the Star Formation and H i Gas Properties of Galaxies Along Large-scale Structures
+Around the Virgo Cluster  
+Hyein Yoon, O. Ivy Wong, Aeree Chung, Shan Huang  
+H i gas properties are less influenced by the environment than star formation properties in low-density
+regions, possibly due to gas replenishment through accretion.
+
+https://arxiv.org/pdf/2505.20407  
+Neutral gas phase distribution from HI morphology: phase separation with scattering spectra and
+variational autoencoder  
+Our work illustrates and quantifies a
+clear physical connection between the H I morphology and H I phase structure, and unlocks a new
+avenue for improving future phase separation techniques by making use of both H I spectral and
+spatial information to decompose H I in 3D position-position-velocity (PPV) space. These results
+are consistent with a physical picture where processes that drive H I phase transitions also shape the
+morphology of H I gas, imprinting a sparse, filamentary CNM that forms out of a diffuse, extended
+WNM.
+
+https://arxiv.org/pdf/2505.13961  
+WALLABY pilot survey: Spatially resolved gas scaling relations within the stellar discs of nearby galaxies  
+Seona Lee,1,2 Barbara Catinella,1,2 Tobias Westmeier,1,2 Luca Cortese,1,2 Jing Wang,3 Kristine Spekkens, and et al.  
+ suggesting a closer connection between inner HI reservoirs and star
+formation. This study underscores the value of (at least marginally) resolved HI surveys of statistical samples for advancing our understanding of the gas-star formation cycle in galaxies.
+
+https://arxiv.org/pdf/2505.09782  
+Virgo Filaments V: Disrupting the Baryon Cycle in the NGC 5364 Galaxy Group  
+Rose A. Finn, Gregory Rudnick, Pascale Jablonka, Mpati Ramatsoku, Gautam Nagaraj, Benedetta Vulcani and et al.  
+ These galaxies exhibit peculiar morphologies, including strong distortions in
+the stars and the gas, truncated H I and Hα disks, H I tails, extraplanar Hα emission, and off-center
+Hα emission. These signatures are suggestive of environmental processing such as tidal interactions,
+ram pressure stripping, and starvation.
+
+https://arxiv.org/pdf/2505.05890  
+Discovery of the Polar Ring Galaxies with deep learning  
+D. V. Dobrycheva, O. O. Hetmantsev, I. B. Vavilova, A. Shportko, O. Gugnin, O. V. Kompaniiets  
+
+WALLABY pilot survey: properties of HI-selected dark sources and low surface brightness galaxies  
+T. O'Beirne, L. Staveley-Smith, V. A. Kilborn, O. I. Wong, T. Westmeier, M. E. Cluver and et al. 
+We find that 17 per cent (315) of the detections are optically low surface brightness galaxies (LSBGs; mean g-band surface brightness
+within 1 Re of > 23 mag arcsec−2) and 3 per cent (55) are optically ‘dark’. 
+
+https://arxiv.org/pdf/2505.03158  
+FAST Reveals the Extended HI Halo and Accretion Signatures of NGC2683  
+Qian Jiao, Ming Zhu, Bernd Vollmer, Mei Ai, Haiyang Yu, Qinghua Tan, Cheng Cheng, Yang Gao  
+
+# 2025.04
+https://arxiv.org/pdf/2504.20857  
+MIGHTEE-HI: The radial acceleration relation with resolved stellarmass measurements  
+Andreea Varasteanu1★,MattJ.Jarvis1,2,Anastasia A. Ponomareva1,3,HarryDesmond and et al.  
+
+https://arxiv.org/pdf/2504.08069  
+Relationships between PAHs, Small Dust Grains, H2, and HI in Local Group Dwarf Galaxies NGC 6822 and WLM Using JWST, ALMA, and the VLA  
+Ryan Chown, Adam K. Leroy, Alberto D. Bolatto, Jérémy Chastenet, Simon C. O. Glover, and et al. 
+
+# 2025.03
+https://arxiv.org/pdf/2503.21294  
+The Molecular and Atomic Hydrogen Gas Content of the Boötes Void galaxy CG 910  
+Ekta Sharma 1,2,3, Prerana Biswas 3, Mousumi Das 3, and Benjamin Winkel  
+We present CO (1–0) observations of the H2 gas disk in CG 910, which lies in the Boötes void, which is one of the largest
+nearby voids and is at relatively low redshifts (z∼0.04−0.05). CG 910 has a regularly rotating but massive molecular gas disk, which is more massive than the HI disk. 
+
+https://arxiv.org/pdf/2503.12857  
+FAST Ultra-Deep Survey (FUDS): the star formation histories of FUDS0 galaxies  
+Hongwei Xi, Lister Staveley-Smith, Bo Peng, Bi-Qing For, Bin Liu, Dejian Ding  
+We present the ultraviolet, optical and infrared counterparts of 128 galaxies detected in neutral
+hydrogen (H i) in the FAST Ultra-Deep Survey (FUDS) field 0 (FUDS0). H i mass upper limits are also
+calculated for 134 non-detections in the field.
+
+https://arxiv.org/pdf/2503.11173  
+Extractionof Hi gas with bulk motions in the disk of galaxies
+Se-HeonOh1★ andJingWang
+
+https://arxiv.org/pdf/2503.09680  
+The Complete Spitzer Survey of Stellar Structure in Galaxies (CS4G)  
+P. M. Sánchez-Alarcón1,2,⋆⋆ , H. Salo3, J. H. Knapen1,2, S. Comerón2,1, J. Román and et al.  
+The Spitzer Survey of Stellar Structure in Galaxies (S4G), together with its Early Type Galaxy (ETG) extension, stand as the most
+extensive dataset of deep, uniform mid-infrared (mid-IR; 3.6 and 4.5 µm) imaging for a sample of 2817 nearby (d < 40 Mpc) galaxies.
+
+https://arxiv.org/pdf/2503.08999  
+FAST Discovery of A Gas-rich and Ultra-faint Dwarf Galaxy: KK153   
+Jin-Long Xu, Ming Zhu, Nai-Ping Yu, Chuan-Peng Zhang, Xiao-Lan Liu, Mei Ai, Peng Jiang  
+
+https://arxiv.org/pdf/2503.05999  
+MeerKAT view of Hickson Compact Groups: II. Hi deficiency in the core and surrounding regions  
+A.Sorgho1,L.Verdes-Montenegro1,R.Ianjamasimanana1,K.M.Hess2, 3, 1,M.G.Jones  
+late-phaseHCGgalaxiesaremoreevolvedthan their large-scale environments.
+
+https://arxiv.org/pdf/2503.06968  
+MaNGA DynPop – VII. A Unified Bulge-Disk-Halo Model for Explaining Diversity in Circular Velocity Curves of 6000
+Spiral and Early-Type Galaxies  
+[Kai Zhu](https://www.benty-fields.com/user_profile/4404), Michele Cappellari, Shude Mao, Shengdong Lu and et al.  
+We derive circular velocity curves (CVCs) from stellar dynamical models for∼6,000 nearby galaxies in the
+final data release of the SDSS-IV MaNGA survey with integral-field spectroscopy, exploring connections be-
+tween the inner gravitational potential (traced by CVC amplitude/shape) and galaxy properties.
+
+https://arxiv.org/pdf/2503.05171  
+FORMATION OF THE DARK-MATTER DEFICIENT S0 GALAXY NGC 4111 UNDER THE TIDAL INTERACTIONS
+MEI AI1,2, MING ZHU1,2, NAI-PING YU1,2, JIN-LONG XU and et al.  
+we identified a rotating gas disk associated with NGC 4111 from the HI complex. The obtained dark matter-to-stellar mass ratio of NGC4111 is 3.1±0.7
+
+https://arxiv.org/pdf/2503.05262  
+The MeerKAT Fornax Survey V. H i kinematics and Fornax cluster membership of the dwarf galaxy ESO 358-60.  
+P. Kamphuis1, P. Serra2, D. Kleiner3, R.-J. Dettmar1, and G. I. G. Józsa
+
+https://arxiv.org/pdf/2503.03818   
+HI within and around observed and simulated galaxy discs: Comparing MeerKAT observations with mock data from TNG50 and FIRE-2  
+A. Marasco1, W. J. G. de Blok2,3,4, F. M. Maccagni5, F. Fraternali4, K. A. Oman6,7,8, T. Oosterloo and et al. 
+
+https://arxiv.org/pdf/2503.03483  
+Uncovering Extraplanar Gas in UGCA 250 with the Ultra-deep MHONGOOSE Survey  
+Sushma Kurapati1,2★,D.J.Pisano1,W.J.G. de Blok2,1,3,PeterKamphuis4,NikkiZabel and et al. 
+These data reveal 9 additional detections within the field of view along with UGCA250. a thick disc with a scale height of∼3±1 kpc and an Hi mass of about 15% of the total Hi mass.
+
+* https://arxiv.org/pdf/2503.03709   
+Connecting the dots: Tracing the evolutionary pathway of Polar Ring Galaxies in the cases of NGC 3718, NGC 2685, and NGC 4262  
+Krishna R. Akhil, Sreeja S Kartha , Ujjwal Krishnan, Blesson Mathew, Robin Thomas, Shankar Ray, and Ashish
+Devaraj  
+
+https://arxiv.org/pdf/2503.03066  
+LOW REDSHIFT POST-STARBURST GALAXIES HOST ABUNDANT HI RESERVOIRS  
+Sara L. Ellison1, Qifeng Huang2,3, Dong Yang2,3, Jing Wang and et al.  
+Here, we present new Five hundred metre Aperture Spherical Telescope (FAST) 21cm observations of 44 PSBs, leading to 42 detections or sensitive upper limits of HI, which we combine with 26 archival measurements, for a total sample of 68 PSB M(HI)
+measurements. Compared with galaxies in the green valley, about two thirds of PSBs have gas fractions within the expected range, with the remaining third up to a factor of 10 more gas-rich
+
+https://arxiv.org/pdf/2503.02746  
+Early-Type Galaxies: Elliptical and S0 Galaxies, or Fast and Slow Rotators  
+Michele Cappellari,  
+slow rotators undergo early intense star formation followed by rapid quenching via their dark halos and
+supermassive black holes, and later evolve through dry mergers during hierarchical cluster assembly; fast rotators, on the other hand,
+develop more gradually through gas accretion and minor merger
+
 # 2025.02
 https://arxiv.org/pdf/2502.16926   
 FEASTS Combined with Interferometry (IV): Mapping HI Emission to a limit of NHI=1017.7cm−2 in Seven Edge-on Galaxies   
