@@ -2,6 +2,18 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2025.06
+https://arxiv.org/pdf/2506.04101  
+Investigating the HI distribution and kinematics of ESO444-G084 and [KKS2000]23: New insights from the MHONGOOSE survey.  
+Brenda Namumba, Roger Ianjamasimanana, Bärbel Koribalski, Albert Bosma, Evangelia Athanassoula and et al.  
+3D kinematic modeling tools PyFAT and TiRiFiC, Mass modeling, We further analyze disk stability using spatially resolved maps of the Toomre Q parameterandΣgas/Σcrit,linkingthesewithrecentstarformationtracedbyH𝛼andFUVemission.
+
+https://arxiv.org/pdf/2506.03678.  
+Searching for Dark Galaxies with HI detection from the Arecibo Legacy Fast ALFA (ALFALFA) survey.  
+Minseong Kwon, Ho Seong Hwang, Brian R. Kent, Ilsang Yoon, Gain Lee, Hyein Yoon.  
+we identify 142 dark galaxy candidates and analyze their physical properties by comparing with luminous galaxies. We find that
+the dark galaxy candidates generally have smaller dynamical masses, higher H i-to-dynamical mass
+ratios, and are located in less dense regions when compared to luminous galaxies
+
 https://arxiv.org/pdf/2506.01620  
 Exploring the potential for kinematically colder Hi component as a tracer
 forstar-forming gas in nearby galaxies
