@@ -2,6 +2,61 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2025.06
+https://arxiv.org/pdf/2506.14117  
+JWST Reveals a Likely Jellyfish Galaxy at z=1.156  
+Ian D. Roberts, Michael L. Balogh, Visal Sok, Adam Muzzin, Michael J. Hudson, Pascale Jablonka
+ 
+https://arxiv.org/pdf/2506.11269  
+Discovery of an H i 21 cm absorption system at z=2.327 with CHIME
+The CHIME Collaboration, Mandana Amiri ,1 Arnab Chakraborty , and et al.  
+We report the detection of a new H i absorption system associated with the radio source
+NVSS J164725+375218 at a redshift of z = 2.327, identified through a blind survey conducted by
+the Canadian Hydrogen Intensity Mapping Experiment (CHIME). This marks the fifth detection of
+an associated system at z>2.
+
+https://arxiv.org/pdf/2506.11935  
+MIGHTEE-HI: The direct detection of neutral hydrogen in galaxies at z>0.25  
+Matt J. Jarvis, [Madalina N. Tudorache](https://www.benty-fields.com/user_profile/7643), I. Heywood, Anastasia A. Ponomareva, and et al.   
+We detect 11 galaxies at z > 0.25, forming the first sample of z > 0.25 detections with an
+interferometer, with the highest redshift detection at z = 0.3841. We make the
+first-ever measurement of the baryonic Tully-Fisher relation (bTFr) with Hi at z > 0.25 and find consistency with
+the local bTFr, but with tentative evidence of a flattening in the relation at these redshifts for higher-mass objects.
+
+https://arxiv.org/pdf/2506.11792  
+The Karl G. Jansky Very Large Array Local Group L-band Survey (LGLBS)  
+Eric W. Koch, Adam K. Leroy, Erik W. Rosolowsky, Laura Chomiuk, Julianne J. Dalcanton and et al.  
+We present the Local Group L-Band Survey (LGLBS), a Karl G. Jansky Very Large Array (VLA)
+survey producing the highest quality 21-cm and 1−2 GHz radio continuum images to date for the
+six VLA-accessible, star-forming, Local Group galaxies. angular resolutions of <5′′
+(10−20 pc) for the 21-cm line with < 1020 cm−2 column density sensitivity, and even sharper views
+(< 2′′; 5−10 pc) of the continuum. 
+
+https://arxiv.org/pdf/2506.10058  
+The Cosmic Owl: Twin Active Collisional Ring Galaxies with Starburst Merging Front at z= 1.14  
+Mingyu Li ,1 Bjorn H. C. Emonts ,2 Zheng Cai and et al.  
+Deep imaging and spectroscopy from JWST, ALMA, and VLA reveal a complex system of twin collisional ring
+galaxies, exhibiting a nearly identical morphology. 
+
+https://arxiv.org/pdf/2506.09143  
+Beyond Traditional Diagnostics: Identifying Active Galactic Nuclei with Spectral Energy Distribution Fitting in DESI Data  
+M. Siudek, M. Mezcua, C. Circosta, C. Maraston, J. Moustakas, H. Zou, and et al.  
+SED fitting identifies∼ 70% of narrow/broad-line AGN and 87% of WISE-selected AGN. 
+
+https://arxiv.org/pdf/2506.09962  
+ Theoretical Three-Dimensional Diagram to Separate Star Formation, Active Galactic Nuclei, and
+Shocks in Galaxies
+Peixin Zhu, 1, 2, 3 Lisa J. Kewley, 1, 2, 3 Ralph S. Sutherland, 1 and Kathryn Grasha
+Here, we propose a theoretical three-dimensional (3D) diagram. This theoretical 3D diagram overcomes the limitations of previous methods
+and can simultaneously separate star formation, AGNs, and shocks in active galaxies. Take the velocity dispersion as the extra axis.
+
+https://arxiv.org/pdf/2506.09125  
+Constraining resolved extragalactic R21 variation with well calibrated ALMA observations
+Jakob den Brok , 1 Elias K. Oakes , 2 Adam K. Leroy , 3, 4 Eric W. Koch and et al.  
+CO(1-0) and CO(2-1) are commonly used as bulk molecular gas tracers. The CO line ratios (espe-
+cially CO(2-1)/CO(1-0) – R21) vary within and among galaxies. We find that the galaxy-to-galaxy scatter
+is 0.05 dex. Within individual galaxies, R21 has a typical mean value of∼0.64 and 0.1 dex variation, with an increase to∼0.75 towards galactic centers. Our findings suggest that, for studies covering main sequence galaxy samples, assuming a fixed
+R21=0.64 does not significantly bias kpc-scale molecular gas mass estimates from CO(2-1). 
+
 https://arxiv.org/pdf/2506.04101  
 Investigating the HI distribution and kinematics of ESO444-G084 and [KKS2000]23: New insights from the MHONGOOSE survey.  
 Brenda Namumba, Roger Ianjamasimanana, Bärbel Koribalski, Albert Bosma, Evangelia Athanassoula and et al.  
