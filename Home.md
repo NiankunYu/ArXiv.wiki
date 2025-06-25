@@ -2,6 +2,23 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2025.06
+https://arxiv.org/pdf/2506.16573   
+Project AMIGA: The Inner Circumgalactic Medium of Andromeda from Thick Disk to Halo  
+Nicolas Lehner, J. Christopher Howk, Lucy Collins, Sameer, Bart P. Wakker, Ramona Augustin,  and et al.  
+We present results from
+Project AMIGA Insider, mapping Andromeda’s (M31) inner CGM within 0.25 Rvir (∼75 kpc) using
+11 QSO sightlines, bringing our total sample to 54 sightlines from the disk to 2Rvir. We find no significant azimuthal dependence for any observed ions, suggesting M31’s CGM is shaped by radial processes (e.g., cooling flows, precipitation)
+rather than disk-aligned outflows. We estimate the total metal mass in M31’s cool (Si II, Si III, Si IV)
+CGM within Rvir to be (1.9 ±0.3stat ±0.7sys) ×107 M⊙, leading to a cool gas mass of approximately
+6 ×109 (Z/0.3 Z⊙)−1 M⊙.
+
+https://arxiv.org/pdf/2506.16090
+Identifying Ring Galaxies in DESI Legacy Imaging Surveys Using Machine Learning Methods
+Aina Zhang, Xiaoming Kong, Bowen Liu, Nan Li, Yude Bu, Zhenping Yi, Meng Liu
+We experimented with various model combinations applied to the datasets of
+the DESI Legacy Imaging Surveys DR9, processing a total of 573,668 images with redshifts ranging
+from z spec = 0.01-0.20 and magr <17.5. successfully identifying a total of 8052 newly discovered ring galaxies.
+
 https://arxiv.org/pdf/2506.14117  
 JWST Reveals a Likely Jellyfish Galaxy at z=1.156  
 Ian D. Roberts, Michael L. Balogh, Visal Sok, Adam Muzzin, Michael J. Hudson, Pascale Jablonka
