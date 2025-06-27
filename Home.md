@@ -2,6 +2,27 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2025.06
+https://arxiv.org/pdf/2506.21321  
+An Hα Cloud in the HI Tail: Recent Star Formation in the Outskirts of NGC 4258 Revealed by Nanshan 1-m Telescope  
+Cheng Cheng, Jia-Sheng Huang, Peng Wei, Ali Esamdin, Guojie Feng, Zhi-Xiang Zhang and et al.  
+The Hα image shows ongoing star formation not only inside the galaxy but also in an HI cloud in the eastern HI tail, which
+is roughly 16 kpc away from the main galaxy.
+
+https://arxiv.org/pdf/2506.20211  
+Hybrid Morphology Radio Sources from the MeerKAT Absorption Line Survey (MALS): Radio, Mid-infrared and Environmental Characteristics
+Souvik Manik, Shobha Kumari, Netai Bhukta, Sabyasachi Pal, Sushanta K. Mondal
+Notably, nine out of the thirty-six sources are situated near the
+centers of galaxy clusters, including one with giant radio jets that extend over 811 kpc. Our analysis reveals that the majority of Hy-
+MoRSs are high-excitation radio galaxies (HERGs), hosted by actively star-forming galaxies that exhibit elevated star formation rates.
+
+https://arxiv.org/pdf/2506.20448  
+The changing impact of radio jets as they evolve: The view from the cold gas  
+Tom Oosterloo, Raffaella Morganti, Clive Tadhunter, Aneta Siemiginowska, Ewan O'Sullivan, Giuseppina Fabbiano  
+We present ALMA CO(1-0) and CO(3-2) observations of a powerful young radio galaxy, PKS 0023−26, that is hosted by a far-infrared
+bright galaxy. The galaxy has a luminous optical active galactic nucleus (AGN) and a very extended distribution of molecular gas. We
+used these observations (together with available ALMA CO(2-1) data) to trace the impact of the active nucleus across the extent of
+the radio emission and beyond on scales of a few kiloparsec (kpc). 
+
 https://arxiv.org/pdf/2506.16573   
 Project AMIGA: The Inner Circumgalactic Medium of Andromeda from Thick Disk to Halo  
 Nicolas Lehner, J. Christopher Howk, Lucy Collins, Sameer, Bart P. Wakker, Ramona Augustin,  and et al.  
