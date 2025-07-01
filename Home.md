@@ -2,6 +2,12 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2025.06
+https://arxiv.org/pdf/2506.23232  
+Unveiling the Nature and Fate of the Almost-Dark Cloud AGC 226178 through HI Mapping  
+Yu-Zhu Sun, Hong-Xin Zhang, Elias Brinks, Rory Smith, Fujia Li, Minsu Kim, Se-Heon Oh, and et al.  
+We conclude that AGC 226178 is a free-floating Hi cloud of unknown origin. The system appears to be in the process of
+disintegration. It is likely located well outside the Virgo cluster.
+
 https://arxiv.org/pdf/2506.21321  
 An Hα Cloud in the HI Tail: Recent Star Formation in the Outskirts of NGC 4258 Revealed by Nanshan 1-m Telescope  
 Cheng Cheng, Jia-Sheng Huang, Peng Wei, Ali Esamdin, Guojie Feng, Zhi-Xiang Zhang and et al.  
