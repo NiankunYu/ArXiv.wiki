@@ -2,6 +2,23 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2025.06
+https://arxiv.org/pdf/2507.02527   
+A Virgo Environmental Survey Tracing Ionised Gas Emission (VESTIGE). XIX. The discovery of a spectacular 230 kpc Halpha tail following NGC 4569 in the Virgo cluster    
+M. Sun, H. Le, B. Epinat, A. Boselli, R. Luo, K. Hosogi, N. Pichette and et al.   
+
+https://arxiv.org/pdf/2507.01158.  
+Star formation drivers across the M33 disk.   
+Edvige Corbelli1, Bruce Elmegreen2, Sara Ellison3, and Simone Bianchi1.  
+The gas hydrostatic pressure, Phy, which balances the local weight, is the main driver of the star formation rate surface density,
+ΣS FR, throughout the whole star-forming disk of M33.  
+
+https://arxiv.org/pdf/2507.01085.  
+LIGHTS. A robust technique to identify galaxy edges.  
+Giulia Golini 1,2, Ignacio Trujillo 1,2, Dennis Zaritsky 3, Mireia Montes and et al.   
+This offers a robust quantitative alternative to traditional edge-detection methods when
+deep imaging is available. Our technique incorporates Wiener-Hunt deconvolution to remove the effect of the Point Spread Function
+(PSF) by the galaxy itself. 
+
 https://arxiv.org/pdf/2506.23232  
 Unveiling the Nature and Fate of the Almost-Dark Cloud AGC 226178 through HI Mapping  
 Yu-Zhu Sun, Hong-Xin Zhang, Elias Brinks, Rory Smith, Fujia Li, Minsu Kim, Se-Heon Oh, and et al.  
