@@ -2,6 +2,17 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2025.06
+https://arxiv.org/pdf/2507.08633  
+Metal-THINGS: gas metallicity gradients in nearby galaxies  
+Guillermo Valé, Maritza A. Lara-López, Mabel Valerdi, Igor Zinchenko, Shane P. O'Sullivan, Leonid S. Pilyugin and et al.  
+Our results highlight a strong connection between gas content, stellar mass, and metallicity gradients. The breaks at
+log(M⋆/M⊙)≃9.5 and fg,H I ≃0.75 mark shifts in chemical enrichment behaviour, with low-mass galaxies showing greater sensitivity
+to gas processes. Overall, this points to gas accretion and removal as key drivers of chemical evolution in low-mass systems.
+
+https://arxiv.org/pdf/2507.04618   
+Introduction to the China Space Station Telescope (CSST)   
+CSST Collaboration, Yan Gong, Haitao Miao, Hu Zhan, Zhao-Yu Li, Jinyi Shangguan, Haining Li, Chao Liu et al.  
+
 https://arxiv.org/pdf/2507.02527   
 A Virgo Environmental Survey Tracing Ionised Gas Emission (VESTIGE). XIX. The discovery of a spectacular 230 kpc Halpha tail following NGC 4569 in the Virgo cluster    
 M. Sun, H. Le, B. Epinat, A. Boselli, R. Luo, K. Hosogi, N. Pichette and et al.   
