@@ -1,7 +1,12 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
-# 2025.06
+# 2025.07
+https://arxiv.org/pdf/2507.06406
+The EDGE-CALIFA survey: Star formation relationships for galaxies at different stages of their evolution   
+D. Colombo, V. Kalinova, Z. Bazzi, S. F. Sanchez, A. D. Bolatto, T. Wong, V. Villanueva, E. Rosolowsky and et al.  
+We also noticed that the relations between Mmol and the stellar mass (M∗) become increasingly shallow with the quenching stages; however, the relations between the star formation rate and Mmol steepen when moving from star-forming to retired systems. 
+
 https://arxiv.org/pdf/2507.08633  
 Metal-THINGS: gas metallicity gradients in nearby galaxies  
 Guillermo Valé, Maritza A. Lara-López, Mabel Valerdi, Igor Zinchenko, Shane P. O'Sullivan, Leonid S. Pilyugin and et al.  
@@ -30,6 +35,7 @@ This offers a robust quantitative alternative to traditional edge-detection meth
 deep imaging is available. Our technique incorporates Wiener-Hunt deconvolution to remove the effect of the Point Spread Function
 (PSF) by the galaxy itself. 
 
+# 2025.06
 https://arxiv.org/pdf/2506.23232  
 Unveiling the Nature and Fate of the Almost-Dark Cloud AGC 226178 through HI Mapping  
 Yu-Zhu Sun, Hong-Xin Zhang, Elias Brinks, Rory Smith, Fujia Li, Minsu Kim, Se-Heon Oh, and et al.  
