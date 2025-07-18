@@ -2,7 +2,13 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2025.07
-https://arxiv.org/pdf/2507.06406
+https://arxiv.org/pdf/2507.10549  
+Investigating Galactic Fountains in M101, Insights from Ionized, UV emission and Neutral Gas  
+Aashiya Anitha Shaji1, Françoise Combes1,2, Anne-Laure Melchior1, and Anaëlle Hallé1  
+Following Bagetakos et al. (2011) and Pokhrel et al. (2020), we
+forgo automated H i-hole detection in favor of visual inspection
+
+https://arxiv.org/pdf/2507.06406  
 The EDGE-CALIFA survey: Star formation relationships for galaxies at different stages of their evolution   
 D. Colombo, V. Kalinova, Z. Bazzi, S. F. Sanchez, A. D. Bolatto, T. Wong, V. Villanueva, E. Rosolowsky and et al.  
 We also noticed that the relations between Mmol and the stellar mass (M∗) become increasingly shallow with the quenching stages; however, the relations between the star formation rate and Mmol steepen when moving from star-forming to retired systems. 
