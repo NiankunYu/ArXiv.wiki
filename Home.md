@@ -2,6 +2,17 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2025.07
+https://arxiv.org/pdf/2507.15699  
+A MeerKAT study of a neutral hydrogen rich grouping of galaxies with megaparsec-scale filamentary-like structure  
+G. Lawrie, R. P. Deane, R. Davè   
+
+https://arxiv.org/pdf/2507.13498  
+ALMA FACTS III. High-Resolution CO(2-1)/CO(1-0) Maps of Twelve Nearby Galaxies  
+Amanda M Lee, Jin Koda, Fumi Egusa, Akihiko Hirota, Shinya Komugi, Fumiya Maeda, Tsuyoshi Sawada  
+We present early results from a high-resolution analysis (∼100-200pc) of the CO(2-1)/CO(1-0) line
+ratio in twelve nearby galaxies. The barred spiral galaxies follow a general trend: R21 is high in the
+center, low along the bar, increases at the bar ends, and then declines in the outer parts of the disk.
+
 https://arxiv.org/pdf/2507.10549  
 Investigating Galactic Fountains in M101, Insights from Ionized, UV emission and Neutral Gas  
 Aashiya Anitha Shaji1, Françoise Combes1,2, Anne-Laure Melchior1, and Anaëlle Hallé1  
