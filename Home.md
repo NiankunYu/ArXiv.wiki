@@ -2,6 +2,20 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2025.07
+https://arxiv.org/pdf/2507.19357  
+NGC 6860, Mrk 915 and MCG -01-24-012. I. Spatial anti-correlation between cold molecular and ionized gas distributions in Seyfert galaxies   
+Bruno Dall'Agnol de Oliveira, Thaisa Storchi-Bergmann, Neil Nagar, Santiago Garcia-Burillo and et al.   
+This indicates that CO molecules might be partially dissociated by AGN radiation or that there is a deficit of cold molecular
+gasonnuclearscalesdrivenbyionizedgasoutflows/jets.
+
+https://arxiv.org/pdf/2507.18109  
+The MeerKAT Fornax Survey: removal of HI gas from galaxies in the Fornax cluster  
+F. M. Maccagni, P. Serra  
+We present a sample of galaxies with long, one-sided, star-less HI tails (of which only
+one was previously known) radially oriented within the cluster. The properties of these tails represent the
+first conclusive evidence that ram pressure is a key force shaping the distribution of HI in the Fornax clus-
+ter.
+
 https://arxiv.org/pdf/2507.15699  
 A MeerKAT study of a neutral hydrogen rich grouping of galaxies with megaparsec-scale filamentary-like structure  
 G. Lawrie, R. P. Deane, R. Davè   
