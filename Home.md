@@ -2,6 +2,18 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2025.07
+https://arxiv.org/pdf/2507.21213  
+The CHIMERA Survey: The first CO detection in Leo T, the lowest mass known galaxy still hosting cold molecular gas   
+Vicente Villanueva, MatÃ­as BlaÃ±a, Alberto D. Bolatto, MÃ³nica Rubio, Elizabeth Tarantino and et al.   
+We report the first CO detection in Leo T, representing the most extreme observation of carbon monoxide molecules in the lowest
+stellar mass gas-rich dwarf galaxy (M⋆∼105 M⊙) known to date. We identified three compact molecular clouds (< 13 pc) with estimated upper limit virial masses of Mmol∼5×103 M⊙each and a total of 1.4±0.4×104 M⊙, corresponding to∼3% of the total gas mass.
+
+https://arxiv.org/pdf/2507.21249  
+Quenching Through Tidal Gas Removal: Molecular Gas and Star Formation in Tidal Tails of z ~ 0.7 Post-Starburst Galaxies   
+Vincenzo R. D'Onofrio, Justin S. Spilker, Rachel Bezanson, Robert Feldmann, Andy D. Goulding, Jenny E. Greene   and et al.   
+ALMA CO(2–1) observations show that both galaxies removed
+∼50% of their molecular gas into extended tidal tails, spanning up to 65 kpc, following recent mergers.
+
 https://arxiv.org/pdf/2507.19357  
 NGC 6860, Mrk 915 and MCG -01-24-012. I. Spatial anti-correlation between cold molecular and ionized gas distributions in Seyfert galaxies   
 Bruno Dall'Agnol de Oliveira, Thaisa Storchi-Bergmann, Neil Nagar, Santiago Garcia-Burillo and et al.   
