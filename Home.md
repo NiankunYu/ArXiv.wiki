@@ -2,6 +2,52 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2026.01
+https://arxiv.org/pdf/2601.15274  
+The baryonic mass-size relation of galaxies. II. Implications for the evolutionary paths between star-forming and passive galaxies  
+Zichen Hua1,2,3, Federico Lelli1, Enrico Di Teodoro4,1, Stacy McGaugh5, James Schombert6  
+
+https://arxiv.org/pdf/2601.14542  
+New techniques to investigate the AGN-SF connection with integral field spectroscopy
+Aman Chopra,1 Henry R. M. Zovaro,1 and Rebecca L. Davies2
+
+https://arxiv.org/pdf/2601.12513  
+Not so-dark: High resolution H i imaging of J0139+4328 and identification of an optical counterpart  
+Barbara Šiljeg1,2, Elizabeth A. K. Adams1,2, Tom A. Oosterloo1,2, Filippo Fraternali2, Kelley M. Hess3,1, Jin-Long Xu4,5,6, and Ming Zhu4,5,6  
+
+https://arxiv.org/pdf/2601.12315  
+The MAGPI Survey: co-evolution of baryons and dark matter in star-forming disk-like galaxies at 0.1 ≲ z ≲ 0.85  
+Gauri Sharma, 1,2,3,4,5,∗ Andrew J. Battisti,6,7,8 Emily Wisnioski and et al.  
+Our sample consists of 266 rotation-supported, main-sequence galaxies. Low stellar mass galaxies (Mstar <109.5 M⊙) are strongly DM dominated across all radii, with average ⟨fDM⟩∼0.85, while high-mass (Mstar > 1010.5 M⊙) systems exhibit relatively low DM frac-
+tions in their inner regions (⟨fDM⟩∼0.47). A tight inverse correlation between fDM and baryon mass surface density (Σbar), with intrinsic scatter of∼0.11 dex. This is consistent with an inside-out baryon assembly scenario.
+
+https://arxiv.org/pdf/2601.11997  
+Euclid: Early Release Observations – The extended stellar component of the IC10 dwarf galaxy⋆  
+F. Annibali, A. M. N. Ferguson, P. M. Sanchez-Alarcon, P. Dimauro, L. K. Hunt, R. Pascale, M. Bellazzini, A. Lançon, et al.  
+The origin of the outer stellar component is unclear. It may be accreted, even possibly associated with the counter-rotating H i gas in the outer regions of IC 10, or it may represent an ancient ‘in-situ’ stellar halo. We tentatively detect two symmetric stellar overdensities at the edge of our imagery. These roughly align with the direction of IC 10’s orbit around M31, suggesting that they may be signatures of tidal stripping.   
+
+https://arxiv.org/pdf/2601.13728  
+A jet-gas interaction beyond the host galaxy: detection of a neutral hydrogen outflow at cosmic noon  
+Renzhi Su1, Stephen J. Curran2, James R. Allison3, Marcin Glowacki4,5,6, Minfeng Gu1, Vanessa Moss7, Yongjun Chen1,8, Zhongzu Wu9, and Zheng Zheng10  
+We present upgraded Giant Metrewave Radio Telescope (uGMRT) observations of 0731+438, an FR II radio galaxy at a redshift
+of 2.429 with two lobes separated by 82 kpc. A blueshifted, faint and broad Hi 21 cm absorption line with velocity full width at
+half maximum (FWHM)∼600 km s−1 is detected against the southern radio lobe that is 47 kpc from radio core, indicating a neutral
+hydrogen outflow associated with jet-gas interaction beyond the host galaxy. The high redshift, large outflow
+radii, substantial mass outflow rate and energy outflow rate of the neutral hydrogen outflow in 0731+438 expand the known parameter
+space of such outflows. 
+
+https://arxiv.org/pdf/2601.11127  
+Molecular gas and star formation in central rings across nearby galaxies  
+Damian R. Gleis1, Sophia K. Stuber1,2, Eva Schinnerer1, Justus Neumann1, Sharon E. Meidt3, Miguel Querejeta4, and et al.  
+We utilize 1 ′′(≲100 pc) resolution CO(2-1) observations from the PHANGS-ALMA survey, visually identify 20 central rings and
+determine their properties. For 14 of these rings, MUSE observations tracing star formation rate (SFR) surface density are available. the similarities between the MW CMZ and PHANGS central rings in relative parameters (molecular gas and SFR fraction, depletion time) suggest that the processes of gas inflow and star formation are similar for central rings across nearby galaxies.
+
+https://arxiv.org/pdf/2601.11011  
+CHILES XI: Resolved HI morphologies and the evolution of the H2 / HI ratio over the last five billion years  
+J. Blue Bird,1, 2, ∗ N. Luber,2 H. B. Gim,3 J.H. van Gorkom,2 D.J. Pisano,4 Min S. Yun,5 E. Momjian,1 K. M. Hess,6, 7 D. Lucero,8 J. Donovan Meyer,9 and A. Chung10  
+We present the neutral gas morphology of four galaxies from z = 0.22 to 0.47 obtained with the COSMOS
+HI Large Extragalactic Survey (CHILES). The HI is resolved at the highest redshift with the 7.5 ′′beam of
+CHILES and 43 kpc linear scale, with all four galaxies having extended HI. the results show the mean
+H2 / HI ratio at the highest redshift is 10.3 ± 3.4 larger than the mean H2 / HI ratio in the local Universe.
 
 
 # 2025.07
