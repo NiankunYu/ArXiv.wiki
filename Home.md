@@ -49,6 +49,36 @@ HI Large Extragalactic Survey (CHILES). The HI is resolved at the highest redshi
 CHILES and 43 kpc linear scale, with all four galaxies having extended HI. the results show the mean
 H2 / HI ratio at the highest redshift is 10.3 ± 3.4 larger than the mean H2 / HI ratio in the local Universe.
 
+https://arxiv.org/pdf/2601.08980  
+Spatially Resolved Star Formation relations in local LIRGs along the complete merger sequence  
+M. Sánchez-García1,2, T. Díaz-Santos1,2,3, L. Barcos-Muñoz4,5, A. S. Evans4,5, Y. Song6,7, M. Pereira-Santaella and et al.  
+We investigate the properties of the interstellar medium (ISM) at giant molecular cloud (GMC) scales (∼100 pc) in a sample of 27 nearby luminous infrared galaxies (LIRGs) spanning all interacting stages along the merger sequence; i.e., from isolated systems to late-stage mergers. We find that isolated galaxies and systems in early stages of interaction exhibit lower amounts of gas and star formation. As the merger progresses, however, the amount of gas in the central kiloparsecs of the galaxy undergoing the merger increases, along with the SFR, and the slope of the KS relation becomes steeper, indicating an increase in the SF efficiency of the molecular gas clumps. Clumps in late-stage mergers are predominantly located at small distances from the nucleus, confirming that most of the activity is concentrated in the central regions. 
+
+https://arxiv.org/pdf/2601.09225  
+The ALMaQUEST Survey XVII: Unveiling Multiple Quenching Pathways in Green Valley Galaxies via Molecular Gas and Quenching Timescale Analyses
+Lihwai Lin, Po-Feng Wu, Mallory D. Thorp, Asa F. L. Bluck, Hsi-An Pan, Sara L. Ellison, Kate Rowlands, Justin Atsushi Otter and et al. 
+By comparing the fraction of re-gions with negative ∆fgas and ∆SFE, we classify 35.7±13.2% (57.1±17.9%) of GV galaxies as fgas-driven,
+39.3±14.0% (39.3±14.0%) as SFE-driven, and 25.0±10.6% (3.6±3.6%) as mixed mode when adopting a fixed (variable) CO-to-H2 conversion factor (αCO). These results indicate that GVs undergo quenching through mul-tiple pathways. 
+
+https://arxiv.org/pdf/2601.08633  
+MUSE-ALMA Haloes XIII Molecular gas in z∼ 0.5 H i –selected galaxies  
+Victoria Bollo1⋆, Céline Péroux1,2, Martin Zwaan1, Jianhang Chen3, Varsha P. Kulkarni4, Capucine Barfety and et al.  
+
+https://arxiv.org/pdf/2601.08027  
+Investigating quenching in Recently Quenched Elliptical galaxies with HI studies  
+Deepak K. Deo,1 Daniel H. McIntosh,1 Sravani Vaddi,2 Kameswara B. Mantha,3 Ruta Kale,4 Alfonso G. Franco,5 and Paul Rulis1  
+Contrary to conventional quenching models emphasizing gas depletion, RQEs retain substantial HI reservoirs (fgas ≥17%), suggesting that quenching is not primarily driven by gas exhaustion.
+
+* https://arxiv.org/pdf/2601.02579  
+COUGS-DESI: A Catalog of Unusual Galaxies with Polar Structures in the DESI Legacy Imaging Surveys  
+Seneca K. H. Bahr1, Aleksandr V. Mosenkov1, Jacob A. Guerrette1, Isaac H. Jensen1, Jonah X. George2,Thea E. Spigarelli1, Ryan P. Smith3, Brandon T. Burton1, Kevan W. Beckstead1, Jonah D. Seguine1, and Harrison K. Casper1  
+The resulting Catalog of Unusual Galaxies with polar Structures in the DESI Legacy Imaging Surveys (COUGS-DESI) con-
+tains 2,989 PSG candidates, including 342 previously known objects.
+
+https://arxiv.org/pdf/2512.24924  
+Discovery of a galaxy associated with the HI cloud FAST  
+Ana Mitrašinović, Marko Grozdanović, Ana Lalović, Milena Jovanović, Michal Bilek, Nataša Pavlov, Alexei V. Moiseev, Dmitry V. Oparin  
+* Comments: it seems that all these H I dark galaxies have low surface brightness optical counterpart.
 
 # 2025.07
 https://arxiv.org/pdf/2507.21213  
@@ -4638,22 +4668,4 @@ https://arxiv.org/pdf/2207.09428.pdf
 Panic! At the Disks: First Rest-frame Optical Observations of Galaxy Structure at z > 3 with JWST in the SMACS 0723 Field
 Leonardo Ferreira,1 Nathan Adams,2 Christopher J. Conselice, et al.
  at z > 1.5 disk galaxies dominate the overall fraction of morphologies, with a factor of ∼ 10 relative higher number of disk galaxies than seen by the Hubble Space Telescope at these redshifts.
-★★ https://arxiv.org/pdf/2207.07487.pdf
-SDSS-IV MaNGA: Global Properties of Kinematically Misaligned Galaxies
-Yuren Zhou,1,2,3 Yanmei Chen,1,2,3★ Yong Shi,1,2,3 Dmitry Bizyaev,4,5 Hong Guo,6
-Min Bao,1,2,3 Haitong Xu,1,2,3 Xiaoling Yu,1,2,3 and Joel R. Brownstein
-We select 456 gas-star kinematically misaligned galaxies from the internal Product Launch-10 of MaNGA survey, including 74 star-forming (SF), 136 green-valley (GV) and 206 quiescent (QS) galaxies. We compare the global parameters including gas kinematic asymmetry 𝑉asym, H i detection rate and mass fraction of molecular gas, effective radius 𝑅𝑒, Sérsic index 𝑛 as well as spin parameter 𝜆𝑅𝑒 between misaligned galaxies and their control samples.  The SF and GV misaligned galaxies are more asymmetric in gas velocity fields than their controls.
-
-https://arxiv.org/pdf/2207.07129.pdf
-Monochromatic globular clusters as a critical test of formation models for the dark matter deficient galaxies NGC 1052-DF2 and NGC 1052-DF4
-PIETER VAN DOKKUM,1 ZILI SHEN,1 AARON J. ROMANOWSKY et al.
-It was recently proposed that the dark matter-deficient ultra-diffuse galaxies DF2 and DF4 in the NGC 1052
-group could be the products of a “bullet dwarf” collision between two gas-rich progenitor galaxies. the clusters are extremely homogeneous--> the galaxies continued to self-enrich after the formation of the globular clusters.
-
-https://arxiv.org/pdf/2207.06698.pdf
-Gas dynamics and star formation in NGC 6822
-Hye-Jin Park∗∗   ,1 Se-Heon Oh   ,1 , ∗ Jing Wang   ,2, 3 Yun Zheng,2, 3 Hong-Xin Zhang   ,4, 5 and
- W. J. G. de Blok
-We present Hi gas kinematics and star formation activities of NGC 6822, a dwarf galaxy located in the Local Group at a distance of ∼ 490 kpc. We classify the decomposed Hi gas components of NGC 6822 into cool-bulk, warm-bulk, cool-non-bulk and warm- non-bulk motions with respect to their centroid velocities and velocity dispersions. (Gaussian fitting and line width). the cool-bulk component is likely to better follow the linear extension of the K-S law for molecular hydrogen (H2) at low gas surface densities where Hi is not saturated.
-
-★★ 
+★★ https://arxiv.org/pdf/22
