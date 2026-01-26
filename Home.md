@@ -118,7 +118,22 @@ H. W. Edler, M. Hoeft, S. Bhagat, A. Basu, A. Drabent, K. Rajpurohit, M. Sun, an
 We investigate a complex of three galaxies – UGC 6697, CGCG 097-073, and CGCG 097-079 – that are currently undergoing
 extreme RPS, as is evident from their multiwavelength-detected tails. all three tails are significantly more extended than in previous radio studies, with lengths of ≥70 kpc. For UGC 6697, we detected a tail of 300 kpc, making it the longest known RPS tail of a star-forming galaxy at any wavelength. direct evidence of a cluster merger shock impacting the evolution of member galaxies.
 
+https://arxiv.org/pdf/2512.09174  
+TiNy Titans HI: Discovering Satellites via HI Gas in an Isolated, Compact Group of Dwarf Galaxies  
+Sabrina Stierwalt, Nicholas Luber, Zelie Goldberg Little, George C. Privon, Gurtina Besla, Kelsey E. Johnson et al.  
+A Voronoi tessellation reveals the group resides in a tendril outside the intersection of two filaments. These intermediate density environments within large scale structure provide the conditions needed for groups of star forming, gas-rich dwarf galaxies to form and eventually merge.
 
+https://arxiv.org/pdf/2512.09519  
+CASCADE: Filamentary accretion flows in Cygnus X DR20  
+M. Sawczuck1, H. Beuther1, S. Suri1,2, F. Wyrowski3, K.M. Menten3⋆, J.M. Winters4, L. Bouscasse4, N. Schneider5 ,T. Csengeri6, C. Gieser1,7, S. Li1, D. Semenov1, I. Skretas3, M.R.A. Wells1  
+
+https://arxiv.org/pdf/2512.08644  
+HI-detected Dwarf Galaxies in the FASHI Survey: Insights from Single- and Double-Peaked Emission-Line Samples  
+Cheng Cheng, Jia-Sheng Huang, Wei Du, Hong-Xin Zhang, Chuan-Peng Zhang, Ming Zhu, Gustavo Orellana  
+By classifying the galaxies according to their H i spectral-line profiles, we show that the double-peaked sources conform closely to
+the Tully–Fisher relation, whereas the single-peaked sources follow the Faber-Jackson relation but with large scatter.
+
+  
 # 2025.11
 
 # 2025.10
