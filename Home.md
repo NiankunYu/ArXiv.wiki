@@ -80,6 +80,53 @@ Discovery of a galaxy associated with the HI cloud FAST
 Ana Mitrašinović, Marko Grozdanović, Ana Lalović, Milena Jovanović, Michal Bilek, Nataša Pavlov, Alexei V. Moiseev, Dmitry V. Oparin  
 * Comments: it seems that all these H I dark galaxies have low surface brightness optical counterpart.
 
+# 2025.12
+https://arxiv.org/pdf/2512.21780  
+The rotation curve of the Milky Way measured by Classical Cepheids from Gaia DR3  
+QikangFeng1,2,Yang Huang3,4★,HuaweiZhang1,2 †,Jifeng Liu4,3  
+A slowing decreasing rotation curve at 6-18 kpc. 
+
+https://arxiv.org/pdf/2512.21303  
+Bar Formation in Disc Galaxies: Internal Kinematics and Environmental Influencein MaNGAGalaxies.  
+ErikAquino-Ortíz1 ★,BernardoCervantes-Sodi1 and KarolChim-Ramirez1  
+At fixed total stellar mass, barred galaxies exhibit: (i) higher stellar mass, and (ii) lower angular momentum, both in their inner regions than their unbarred counterparts. We find a bimodal dependence of the bar fraction on tidal interactions produced by the nearest neighbour. Specifically, the bar fraction peaks in the most isolated galaxies, where bars form unequivocally through internal secular processes, decreases at intermediate interaction strengths, and rises again in the strong interaction regime, likely reflecting the role of dense environments in sustaining or triggering bars.
+
+https://arxiv.org/pdf/2512.20379  
+The impact of selection criteria on the properties of green valley galaxies  
+Beatrice Nyiransengiyumva1, 2,⋆, Mirjana Povi´c3, 4, 1, Pheneas Nkundabakura2, Tom Mutabazi1 , and Antoine Mahoro5, 6  
+Using the SDSS optical and GALEX ultraviolet data at redshift z < 0.1, we selected the eight most commonly used criteria
+based on colours (without and with Gaussian fittings), specific star formation rate, and star formation rate vs. stellar mass. We then
+studied the properties of the green valley galaxies (e.g., their stellar mass, star formation rate, specific star formation rate, intrinsic brightness, morphological and spectroscopic types) for each selection criterion. the colour-based criteria are the most sensitive to galaxy properties
+
+https://arxiv.org/pdf/2512.16290  
+The dominant role of dark matter halo in quenching central galaxies  
+Dingyi Zhao1,2 and Yingjie Peng2*  
+Using these improved halo masses, we find direct observational evidence that halo mass is the dominant factor in quenching central galaxies, with a clear threshold at Mh ∼ 1012.1M⊙. 
+
+https://arxiv.org/pdf/2512.15991  
+ASKAP discovery of a 30 kpc bipolar outflow from the edge-on disk of the nearby spiral galaxy ESO 130-G012  
+Bärbel S. Koribalski,1,2 Roland M. Crocker,3 Ildar Khabibullin,4,5 Anna Ivleva,4 Klaus Dolag,4,5 Umberto Maio,6,7 Ralf-Jürgen Dettmar,8 Jacco Th. van Loon,9 and Stanislav Shabala10  
+
+https://arxiv.org/pdf/2512.14874  
+GA-NIFS: the highest-redshift ring galaxy candidate from a head-on collision  
+Michele Perna, Santiago Arribas, Luca Costantin, Pablo G. Pérez-González, Carlota Prieto-Jiménez, Bruno Rogríguez Del Pino et al.  
+Here, we present the discovery and detailed analysis of GS18660, the most distant ring galaxy known to date, at z = 3.076, identified in JWST/NIRSpec integral field spectrograph (IFS)  observations as part of the GA-NIFS programme. a rotating disk component with an additional radial expansion velocity of∼ 200 km s−1 
+
+https://arxiv.org/pdf/2512.15660  
+The longest known tails of ram-pressure stripped star-forming galaxies are caused by an ICM shock in Abell 1367  
+H. W. Edler, M. Hoeft, S. Bhagat, A. Basu, A. Drabent, K. Rajpurohit, M. Sun, and et al.  
+We investigate a complex of three galaxies – UGC 6697, CGCG 097-073, and CGCG 097-079 – that are currently undergoing
+extreme RPS, as is evident from their multiwavelength-detected tails. all three tails are significantly more extended than in previous radio studies, with lengths of ≥70 kpc. For UGC 6697, we detected a tail of 300 kpc, making it the longest known RPS tail of a star-forming galaxy at any wavelength. direct evidence of a cluster merger shock impacting the evolution of member galaxies.
+
+
+# 2025.11
+
+# 2025.10
+
+# 2025.09
+
+# 2025.08
+
 # 2025.07
 https://arxiv.org/pdf/2507.21213  
 The CHIMERA Survey: The first CO detection in Leo T, the lowest mass known galaxy still hosting cold molecular gas   
@@ -156,55 +203,6 @@ Giulia Golini 1,2, Ignacio Trujillo 1,2, Dennis Zaritsky 3, Mireia Montes and et
 This offers a robust quantitative alternative to traditional edge-detection methods when
 deep imaging is available. Our technique incorporates Wiener-Hunt deconvolution to remove the effect of the Point Spread Function
 (PSF) by the galaxy itself. 
-
-# 2025.12
-https://arxiv.org/pdf/2512.21780  
-The rotation curve of the Milky Way measured by Classical Cepheids from Gaia DR3  
-QikangFeng1,2,Yang Huang3,4★,HuaweiZhang1,2 †,Jifeng Liu4,3  
-A slowing decreasing rotation curve at 6-18 kpc. 
-
-https://arxiv.org/pdf/2512.21303  
-Bar Formation in Disc Galaxies: Internal Kinematics and Environmental Influencein MaNGAGalaxies.  
-ErikAquino-Ortíz1 ★,BernardoCervantes-Sodi1 and KarolChim-Ramirez1  
-At fixed total stellar mass, barred galaxies exhibit: (i) higher stellar mass, and (ii) lower angular momentum, both in their inner regions than their unbarred counterparts. We find a bimodal dependence of the bar fraction on tidal interactions produced by the nearest neighbour. Specifically, the bar fraction peaks in the most isolated galaxies, where bars form unequivocally through internal secular processes, decreases at intermediate interaction strengths, and rises again in the strong interaction regime, likely reflecting the role of dense environments in sustaining or triggering bars.
-
-https://arxiv.org/pdf/2512.20379  
-The impact of selection criteria on the properties of green valley galaxies  
-Beatrice Nyiransengiyumva1, 2,⋆, Mirjana Povi´c3, 4, 1, Pheneas Nkundabakura2, Tom Mutabazi1 , and Antoine Mahoro5, 6  
-Using the SDSS optical and GALEX ultraviolet data at redshift z < 0.1, we selected the eight most commonly used criteria
-based on colours (without and with Gaussian fittings), specific star formation rate, and star formation rate vs. stellar mass. We then
-studied the properties of the green valley galaxies (e.g., their stellar mass, star formation rate, specific star formation rate, intrinsic brightness, morphological and spectroscopic types) for each selection criterion. the colour-based criteria are the most sensitive to galaxy properties
-
-https://arxiv.org/pdf/2512.16290  
-The dominant role of dark matter halo in quenching central galaxies  
-Dingyi Zhao1,2 and Yingjie Peng2*  
-Using these improved halo masses, we find direct observational evidence that halo mass is the dominant factor in quenching central galaxies, with a clear threshold at Mh ∼ 1012.1M⊙. 
-
-https://arxiv.org/pdf/2512.15991  
-ASKAP discovery of a 30 kpc bipolar outflow from the edge-on disk of the nearby spiral galaxy ESO 130-G012  
-Bärbel S. Koribalski,1,2 Roland M. Crocker,3 Ildar Khabibullin,4,5 Anna Ivleva,4 Klaus Dolag,4,5 Umberto Maio,6,7 Ralf-Jürgen Dettmar,8 Jacco Th. van Loon,9 and Stanislav Shabala10  
-
-https://arxiv.org/pdf/2512.14874  
-GA-NIFS: the highest-redshift ring galaxy candidate from a head-on collision  
-Michele Perna, Santiago Arribas, Luca Costantin, Pablo G. Pérez-González, Carlota Prieto-Jiménez, Bruno Rogríguez Del Pino et al.  
-Here, we present the discovery and detailed analysis of GS18660, the most distant ring galaxy known to date, at z = 3.076, identified in JWST/NIRSpec integral field spectrograph (IFS)  observations as part of the GA-NIFS programme. a rotating disk component with an additional radial expansion velocity of∼ 200 km s−1 
-
-https://arxiv.org/pdf/2512.15660  
-The longest known tails of ram-pressure stripped star-forming galaxies are caused by an ICM shock in Abell 1367  
-H. W. Edler, M. Hoeft, S. Bhagat, A. Basu, A. Drabent, K. Rajpurohit, M. Sun, and et al.  
-We investigate a complex of three galaxies – UGC 6697, CGCG 097-073, and CGCG 097-079 – that are currently undergoing
-extreme RPS, as is evident from their multiwavelength-detected tails. all three tails are significantly more extended than in previous radio studies, with lengths of ≥70 kpc. For UGC 6697, we detected a tail of 300 kpc, making it the longest known RPS tail of a star-forming galaxy at any wavelength. direct evidence of a cluster merger shock impacting the evolution of member galaxies.
-
-
-# 2025.11
-
-# 2025.10
-
-# 2025.09
-
-# 2025.08
-
-# 2025.07
 
 # 2025.06
 https://arxiv.org/pdf/2506.23232  
@@ -4638,48 +4636,4 @@ We perform spectral stacking of 9023 spectra of star-forming galaxies undetected
 
 ★★ https://arxiv.org/pdf/2208.03842.pdf
 The cold gas and dust properties of red star-forming galaxies
-Ryan Chown,1,2★ Laura Parker,1 Christine D. Wilson, et al.
-we compare the molecular gas, total cold gas, and dust properties of red misfits against those of their blue counterparts (“blue actives”) taking non-detections into account using a survival analysis technique. red misfits as a population are likely quenching due to a shortage in gas supply.
-
-https://arxiv.org/pdf/2208.01936.pdf
-Beyond galaxy bimodality: the complex interplay between kinematic morphology and star formation in the local Universe
-A. Fraser-McKelvie 1, 2 and L. Cortese
-We measure the integrated stellar line-of-sight velocity to velocity dispersion ratio (V/σ) for 4574 galaxies in the stellar mass range 9.75 < logM⋆[M⊙] < 11.75. We show that at fixed stellar mass, the distribution of V/σ is not bimodal, and that a simple separation between fast and slow rotators is over-simplistic.
-
-https://arxiv.org/pdf/2208.01301.pdf
-The Star-forming Main Sequence of the Host Galaxies of Low-redshift Quasars
-MING-YANG ZHUANG (庄明阳)   1, 2 AND LUIS C. HO
-We investigate the star-forming main sequence of the host galaxies of a large, well-defined sample of 453 redshift ∼ 0.3 quasars with previously available star formation rates by deriving stellar masses from modeling their broad-band (grizy) spectral energy distribution. The vast majority (∼ 90%) of the quasars have star formation rates that place them on or above the galaxy star-forming main sequence, with more rapidly accreting AGNs displaced further above the main sequence.
-
-https://arxiv.org/pdf/2208.01664.pdf
-SDSS-IV MaNGA: The MaNGA Dwarf Galaxy Sample Presentation
-M. Cano-D ́ıaz   ,1 H.M. Herna ́ndez-Toledo et al.
-
-# 2022.07
-https://arxiv.org/pdf/2207.14320.pdf
-Massive Early-Type Galaxies in the HSC-SSP: Flux Fraction of Tidal Features and Merger Rates
-Qifeng Huang, Lulu Fan
-we measure the flux fraction of tidal features (ftidal) in 2649 ETGs with stellar mass M∗>1011M⊙ and redshift 0.05<z<0.15 using automated techniques. merger rate and time scale.
-
-https://arxiv.org/pdf/2207.12491.pdf
-A Gradual Decline of Star Formation since Cluster In-fall:
-New Kinematic Insights into Environmental Quenching at 0.3 < z < 1.1
-Keunho J. Kim,1 Matthew B. Bayliss,1 Allison G. Noble et al.
-environmental quenching effects spanning a large range in cosmic time (∼ 5.2 Gyr, z = 0.26–1.13) and demonstrate the power of using a kinematically-derived in-fall time proxy.
-
-https://arxiv.org/pdf/2207.12428.pdf
-BAT AGN Spectroscopic Survey XXI: The Data Release 2 Overview
-Michael J. Koss,1, 2 Benny Trakhtenbrot,3 Claudio Ricci et al.
-The BAT AGN Spectroscopic Survey (BASS) is designed to provide a highly complete census of the key physical parameters of the supermassive black holes (SMBHs) that power local active galactic nuclei (AGN) (𝑧 􏰁 0.3), including their bolometric luminosity (𝐿bol), black hole mass (𝑀BH), accretion rates (𝐿bol/𝐿Edd), line-of-sight gas obscuration (𝑁H), and the distinctive properties of their host galaxies (e.g., star formation rates, masses, and gas fractions).
-
-https://arxiv.org/pdf/2207.13351.pdf
-Redshift Evolution of the Feedback / Cooling Equilibrium in the Core of 48 SPT Galaxy Clusters: A Joint Chandra – SPT – ATCA analysis
-F. Ruppin,1, 2 M. McDonald,1 J. Hlavacek-Larrondo et al.
-
-https://arxiv.org/pdf/2207.13724.pdf
-Dense Gas and Star Formation in Nearby Infrared Bright Galaxies: APEX survey of HCN and HCO+ J=2→1
-JingZhou,1,2 Zhi-YuZhang,1,2 YuGao,3,4 JunzhiWang,5,6 YongShi,1,2 QiushengGu,1,2 ChentaoYang,7,8 Tao Wang,1, 2 and Qing-Hua Tan4
-Both Galactic and extragalactic studies on star formation suggest that stars form directly from dense molecular gas. To trace such high volume density gas of 17 nearby infrared-bright galaxies with the APEX 12-m telescope. 
-
-https://arxiv.org/pdf/2207.13113.pdf
-Early results from GLASS-JWST. IV: Spatially res
+Ryan Chown,1,2
