@@ -2,6 +2,28 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2026.01
+https://arxiv.org/pdf/2601.16439  
+Star formation outside galaxies undergoing gravitational and hydrodynamic interactions: dust attenuation and the star formation rate  
+Geethika Santhosh1, Rakhi R1, Koshy George2, B. M. Poggianti3, Smitha Subramanian4, and Indulekha Kavila5  
+It is seen that dust attenuation and dust-corrected SFR densities of the knots in the ram-pressure stripped tails of JO201 and JW100 are comparable to those in the collisional ring of the NGC 5291 system and the tidal tails of the NGC 7252 system.
+
+https://arxiv.org/pdf/2601.16408   
+Unveiling a Thin Filament of the Cosmic Web in the Ursa Major Supergroup  
+Jin-LongXu1,2★,MingZhu1,2,PengJiang1,2, Nai-PingYu1,2,Chuan-PengZhang1,2, Xiao-LanLiu1,2,MeiAi1,2,Yin-Jie Jing1,Jie Wang1  
+This filament consists of sixteen various types of galaxies and five starlessgasclumps,spanningalengthofapproximately0.9Mpc.Notably,itisextremelythin,withathicknesscomparabletothe
+diameter of a galaxy. A cold gas accretion flow.
+
+https://arxiv.org/pdf/2601.16566  
+Simulations of multi-phase gas in and around galaxies  
+Max Gronke1,2† and Evan Schneider3†  
+Review.  
+
+https://arxiv.org/pdf/2601.19011  
+High resolution observations of 'dark' neutral hydrogen clouds in the Virgo cluster with the Very Large Array   
+Robert Minchin, Rhys Taylor, Emmanuel Momjian, Boris Deshev, Vojtěch Partík   
+We have observed six ‘dark’ neutral hydrogen (H i) clouds with VLA. We detected compact H i emission in two of the sources. In
+a further two sources, we detected low column-density extended H i emission, consistent with these being dispersing clouds from ram-pressure stripping or tidal interactions. The final two sources were not detected with the VLA.
+
 https://arxiv.org/pdf/2601.15274  
 The baryonic mass-size relation of galaxies. II. Implications for the evolutionary paths between star-forming and passive galaxies  
 Zichen Hua1,2,3, Federico Lelli1, Enrico Di Teodoro4,1, Stacy McGaugh5, James Schombert6  
@@ -4640,15 +4662,4 @@ For a sample of 4378 nearby spiral and S0 galaxies, Yu & Ho (2020) used Fourier 
 
 https://arxiv.org/pdf/2208.06426.pdf
 The ALMaQUEST Survey X: What powers merger induced star formation?
-Mallory D. Thorp1★, Sara L. Ellison1, Hsi-An Pan2, Lihwai Lin3, David R. Patton4, Asa F. L. Bluck5,6,
-Dan Walters1, Jillian M. Scudder7
-Galaxy mergers are known to trigger both extended and central star formation. This work presents spatially resolved measurements of CO emission collected with the Atacama Large Millimetre Array (ALMA) for 20 merging galaxies (either pairs or post-mergers) selected from the Mapping Nearby Galaxies at Apache Point Observatory (MaNGA) survey. merger-induced star formation can be driven by a variety of mechanisms, both within a galaxy and between different mergers, regardless of interaction stage.
-
-★★ https://arxiv.org/pdf/2208.01121.pdf
-MIGHTEE-HI: Evolution of HI scaling relations of star-forming galaxies at z < 0.5∗
-Francesco Sinigaglia   ,1, 2, 3, 4 Giulia Rodighiero ,1, 2 Ed Elson et al.
-We perform spectral stacking of 9023 spectra of star-forming galaxies undetected in HI at 0.23 < z < 0.49. We stack galaxies in bins of galaxy properties (M∗, SFR, and sSFR, with sSFR ≡ M∗/SFR), obtaining 􏰀 5σ detections in most cases. low-M∗ galaxies have experienced a strong HI depletion during the last ∼ 4 Gyr, while massive galaxies have undergone a significant HI replenishment through some accretion mechanism, possibly minor mergers.
-
-★★ https://arxiv.org/pdf/2208.03842.pdf
-The cold gas and dust properties of red star-forming galaxies
-Ryan Chown,1,2
+Mallory D. Thorp1★, Sara L. Ellison1, Hsi-An Pan2, Lihwai Lin3, David R. Patton4, Asa F. L. Bluck5,
