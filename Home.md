@@ -157,6 +157,66 @@ the Tully–Fisher relation, whereas the single-peaked sources follow the Faber-
 
   
 # 2025.11
+https://arxiv.org/pdf/2511.21187  
+Molecular Gas and Star Formation in Dwarf Galaxies Observed by the Atacama Large Millimeter/submillimeter Array  
+Kijeong Yim, Soo-Chang Rey  
+despite their lower mass and metallicity, star formation in dwarf galaxies is governed by the same fundamental physical processes
+as in larger systems.  
+
+https://arxiv.org/pdf/2511.18227  
+Tracing Quenching in Nearby Galaxies Through Inner Surface Mass Density and Cold Gas Content  
+Evangela E. Shread, Trevor J. Weiss, Jerome J. Fang, Cameron Law  
+We utilize a sample of 341 galaxies with HI data and 201 galaxies with H2 data from the xGASS and xCOLDGASS surveys. While we observe that a decline in both fHI and fH2 is associated with increasing Σ1, we find that fH2 shows a sharper decline above a threshold value of ∆Σ1 = 0. In addition, the fraction of galaxies with AGN activity (Seyferts and LINERs) increases with ∆Σ1, with the greatest increase occurring between 0 ≲ ∆Σ1 ≲ 0.2 dex. 
+
+https://arxiv.org/pdf/2511.16892  
+CO Multi-line Imaging of Nearby Galaxies (COMING). XI. Azimuthally averaged star formation rate and stellar mass relation with molecular gas amount
+Ayumi Kajikawa, Kazuo Sorai, Kana Morokuma-Matsui, Tsutomu T. Takeuchi, Dragan Salak, Nario Kuno, Kazuyuki Muraoka, Yusuke Miyamoto and et al.  
+We categorized these galaxies into three groups based on the
+deviation of each global SFR from the star-forming main sequence (MS), ∆MS: upper MS (UMS), MS, and lower MS (LMS). UMS galaxies tend
+to be less massive or barred spiral galaxies, exhibiting molecular gas fraction (fgas ) comparable to those of MS galaxies but higher star formation efficiency (SFE). In contrast, the LMS galaxies tend to be massive or active galaxies hosting an active galactic nucleus (AGN).  
+
+https://arxiv.org/pdf/2511.17307  
+Deep Investigation of Neutral Gas Origins (DINGO): Options for robust Deep Spectral Line Imaging in the SKA-Era  
+Jonghwan Rhee, Richard Dodson, Alexander Williamson, Martin Meyer, Kristóf Rozgony, Pascal J. Elahi, Matthew Whiting, Daniel Mitchell and et al.  
+We present an alternative uv-grid stacking method and compare its scientific outcomes with both the traditional approach. our uv-grid stacking method recovers 99% of the true Hi flux.  
+
+
+https://arxiv.org/pdf/2511.15795  
+The MeerKAT Fornax Survey VI. The collapse of the galaxy HI Mass Function in Fornax   
+D. Kleiner, P. Serra, A. Loni, S. H. A. Rajohnson, F. M. Maccagni, W. J. G. de Blok, P. Kamphuis, R. C. Kraan-Korteweg and et al.  
+The measured low-mass slope is α =−1.31 ±0.13, with a characteristic knee mass of log(M∗/M⊙)= 10.52 ±1.89. The low-mass slope matches the slope in the field, while the knee is defined by a single galaxy and is unconstrained. Below log(MHI/M⊙)= 7, there is a sharp departure from a Schechter function, and we report the first robust measurement of the collapse of a HiMF.  
+
+https://arxiv.org/pdf/2511.09518  
+Warped Disk Galaxies: Statistical Properties from DESI Legacy Imaging Surveys DR8  
+Yiheng Wang, Han Qu, Jiafeng Lu, Huiyuan Wang, Enci Wang, Xi Kang  
+Our results provide the largest warp catalog to date, consisting of 23996 warped edge-on disk galaxies, and reveal statistical trends between warp occurrence and galaxy properties.  
+
+https://arxiv.org/pdf/2511.07544  
+Warm and cold molecular gas in the cluster center of MACS 1931-26 with JWST and ALMA  
+L. Ghodsi, L. Kuhn, A. W. S. Man, P. Andreani, C. De Breuck, A. Togi, K. Dasyra, M. Lehnert and et al.  
+We perform one of the first spatially resolved studies of warm (>100 K) and cold (10–100 K) molecular gas in the circumgalactic medium (CGM), focusing on the brightest cluster galaxy (BCG) of a cool-core galaxy cluster, MACS1931-26 at z=0.35. Analysis of the mid-infrared pure H2 rotational lines H2 S(1), H2 S(5), and H2 S(9) indicate warm gas temperatures of 515.6 ±0.8 K and 535.2 ±1.9 K in the BCG and tail regions, respectively. the dissipation of the kinetic energy of the H2 emitting gas is sufficient to lead to the formation of the CO gas. 
+
+https://arxiv.org/pdf/2511.05068  
+NGC 6860, Mrk 915, and MCG -01-24-012. II. Inflowing and outflowing cold molecular gas and the connection with ionized gas in Seyfert galaxies   
+Bruno Dall'Agnol de Oliveira, Thaisa Storchi-Bergmann, Neil Nagar, Santiago Garcia-Burillo, Rogemar A. Riffel, Dominika Wylezalek and et al.  
+We present a study of the cold molecular gas kinematics in the inner∼4–7kpc (projected sizes) of three nearby Seyfert galaxies,
+withAGNluminositiesof∼1044 erg s−1,usingobservationsoftheCO(2–1)emissionline,obtainedwiththeAtacamaLargeMillime-
+ter/submillimeter Array (ALMA) at∼0.5–0.8′′ (∼150–400pc) spatial resolutions. the mass inflow rates are larger than the accretion rate needed to produce the observed luminosities, suggesting that only a
+fraction of the inflowing gas ends up feeding the central black holes. 
+
+https://arxiv.org/pdf/2511.03793  
+Hot accretion onto spiral galaxies: the origin of extended and warped HI discs  
+Sriram Sankar, Jonathan Stern, Chris Power, Barbara Catinella, Drummond Fielding, Claude-André Faucher-Giguère, Imran Sultan and et al.  
+Usingidealizedhydrodynamicsimulations, we demonstrate that the central regions of hot galaxy atmospheres continuously condense into cool (∼104 K) discs, while being replenished by an inflow from larger scales.
+
+* Euclid: Quick Data Release (Q1)
+
+https://arxiv.org/pdf/2511.01715  
+Neutral Atomic Hydrogen in a Star-forming Galaxy 7 Billion Years Ago  
+Graham Lawrie, Roger Deane, Tariq Blecher, Danail Obreschkow, Ian Heywood, Shilpa Ranchod   
+Here we report a detection of H i 21 cm emission
+from the Dragon Arc, a gravitationally lensed main-sequence star-forming galaxy at z = 0.725, observed 6.6 billion years in the past with the MeerKAT radio telescope. The inferred intrinsic H i mass, MHI = 10^9.66+0.16 −0.19 M⊙, and velocity
+width of 205+66−48 km s−1 are consistent with expectations from scaling rela-tions for local star-forming galaxies
 
 # 2025.10
 
@@ -4648,18 +4708,4 @@ We derive single S ́ersic fits and bulge-disk decompositions for 13096 galaxies
 ★★ https://arxiv.org/pdf/2208.05348.pdf
 First release of Apertif imaging survey data
 Elizabeth A. K. Adams1, 2, B. Adebahr3, W. J. G. de Blok et al.
-We release all raw observational data from the first year of survey observations, for a total of 221 observations of 160 independent target fields, covering approximately one thousand square degrees of sky. 
-
-https://arxiv.org/pdf/2208.05534.pdf
-Warped Disk Galaxies. I. Linking U-type Warps in Groups/Clusters to Jellyfish Galaxies
-Woong-Bae G. Zee∗   ,1, 2 Suk-Jin Yoon∗   ,1, 2 Jun-Sung Moon   ,1, 2 Sung-Ho An   ,1, 2 Sanjaya Paudel   ,1, 2 and Kiyun Yun3
-Warped disk galaxies are classified into two morphologies: S- and U-types. we investigate whether both types are governed by the same mechanisms using the most extensive sample of ∼8000 nearby (0.02<z<0.06) massive (M∗/M⊙ >109) edge-on disks from SDSS. S-type -- tidal force. Indeed, U-types are more common in groups/clusters than in fields and they have stellar mass, gas fraction, sSFR enhancement and phase-space distribution closely analogous to RPS- induced jellyfish galaxies in clusters. 
-
-https://arxiv.org/pdf/2208.05995.pdf
-The Effect of Environment on Galaxy Spiral Arms, Bars, Concentration, and Quenching
-Beverly J. Smith,1 Mark L. Giroux,1 and Curtis Struck2
-For a sample of 4378 nearby spiral and S0 galaxies, Yu & Ho (2020) used Fourier analysis of Sloan Digital Sky Survey images to show that the strengths of the spiral arms and the pitch angles of the arms are inversely correlated with central concentration. When concentration is held fixed, both arm strength and pitch angle are correlated with sSFR, but f3 is not. Inconsistent results with Yu & Ho (2020).
-
-https://arxiv.org/pdf/2208.06426.pdf
-The ALMaQUEST Survey X: What powers merger induced star formation?
-Mallory D. Thorp1★, Sara L. Ellison1, Hsi-An Pan2, Lihwai Lin3, David R. Patton4, Asa F. L. Bluck5,
+We release all raw observation
