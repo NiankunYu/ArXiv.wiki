@@ -2,6 +2,37 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2026.02
+https://arxiv.org/pdf/2602.14873  
+Reduction of bar fraction in paired galaxies in the SDSS  
+Linlin Li, Shuai Feng, Shiyin Shen, Qi'an Deng, Ying Zu, Wenyuan Cui  
+Compared to isolated galaxies, close pairs exhibit a significantly reduced bar fraction at
+projected separations within 25 h−1 kpc. This reduction is driven almost entirely by systems showing
+clear merger or disturbance signatures, indicating that tidal interactions suppress bars.
+
+https://arxiv.org/pdf/2602.12324  
+What Suppresses Star Formation in Bulge-Dominated Early-Type Galaxies?
+Lori E. Porter, S. M. R. Jeffreson, Greg L. Bryan, Lars Hernquist
+in the suppressed galaxy, strong Coriolis forces driven by elevated galactic shear may inhibit gravitational
+collapse. This is caused by the galaxy’s high central compactness, providing a physical mechanism for
+the suppression of star formation that does not require the removal of molecular gas.
+
+https://arxiv.org/pdf/2602.04959  
+The GMRT archive atomic gas survey -- III. Comparative Study of Dark Matter Halos in Nearby Galaxies  
+Sougata Sarkar, Prerana Biswas, Veselina Kalinova, Nirupam Roy, Narendra Nath Patra, Sushma Kurapati  
+We investigate this problem by comparing
+four dark matter halo profiles: NFW (cuspy), Einasto (intermediate), Burkert (cored), and pseudo-isothermal (pISO) (cored)
+in a pilot sample of 11 galaxies from the GMRT archive atomic gas survey (GARCIA). NFW fits the inner regions best, while all profiles converge in the outskirts.
+
+https://arxiv.org/pdf/2602.03088   
+The SAMI Galaxy Survey: Quenching of Star Formation in Clusters III. Ram-Pressure-Affected Galaxy Populations  
+Oğuzhan Çakır, Matt S. Owers, Luca Cortese, Mina Pak, Gabriella Quattropani, Stefania Barsanti, Julia J. Bryant, and et al.  
+using spatially resolved spectroscopic data from the SAMI Galaxy Survey, we identify galaxies undergoing or recently affected by RPS
+in eight nearby clusters (0.029 < z < 0.058), through a visual classification scheme based on the ionised gas (Hα +[NII]λ6584) morphologies, split into "unperturbed", "asymmetric", and "truncated".
+
+https://arxiv.org/pdf/2602.00236  
+Kinematics of HI Envelopes Associated with Molecular Clouds  
+Thummim Mekuria, Nia Imara
+
 https://arxiv.org/pdf/2601.22222  
 Insights into the Physical Nature of Polar Ring Galaxies from H I Observations  
 Niankun Yu, Han Zheng, Chao-Wei Tsai, Pei Zuo, Luis C. Ho, Amelie Saintonge, Zheng Zheng, Nathan Deg and et al.  
@@ -4635,7 +4666,4 @@ https://arxiv.org/pdf/2208.12858.pdf
 Molecular Fraction in the Galactic Center: The Central Molecular and HI Zones
 Yoshiaki Sofue⋆
 
-★★: https://arxiv.org/pdf/2208.12943.pdf
-Unveiling the nature of polar-ring galaxies from deep imaging
-Aleksandr V. Mosenkov1,2, Vladimir P. Reshetnikov2,3, Maria N. Skryabina3 and Zacory Shakespear1
-In this paper, we study a sample of polar-ring galaxies (PRGs) based on opt
+★★: https://arxiv.org/pdf/2208.129
