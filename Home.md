@@ -2,6 +2,25 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 # 2026.02
+https://arxiv.org/pdf/2603.04044  
+Properties of Galaxies with Counter-rotating Stellar Disks in the MaNGA Survey  
+Min Bao, Zhenyu Tang, Yanmei Chen, Yong Shi, Qiusheng Gu  
+
+https://arxiv.org/pdf/2603.02670  
+FEASTS and MHONGOOSE: HI Column Density Distribution at z=0 for NHI>10^17.8cm−2  
+Jing Wang, Xuchen Lin, Ze-Zhong Liang, W. J. G. De Blok, Hong Guo, Zhijie Qu, Céline Péroux, and et al.  
+100 times greater sensitivity.
+
+https://arxiv.org/pdf/2602.15976  
+Early Results from the Coma Legacy IFU Survey (CLIFS): Ram Pressure Induced Shocks and Ionization in Jellyfish Tails  
+Lauren M. Foster, Ian D. Roberts, Laura C. Parker, Timothy A. Davis, Alessandro Ignesti, Sean McGee, Nikki Zabel and et al.  
+We find evidence for diffuse ionized gas excited by RPS-driven shocks in the tails, as indicated by: (1) LINER-like tail emission with the [O I]/Hα BPT diagnostic; (2) enhanced [O II]/Hα ratios in the tails relative to the disks; and (3) similarly elevated emission line velocities and velocity dispersions in the tails with respect to the disks. These results demonstrate that ram-pressure–driven shocks dominate the ionized emission in jellyfish galaxy tails.
+
+https://arxiv.org/pdf/2602.15792  
+WISDOM Project - XXVII. Giant molecular clouds of the lenticular galaxy NGC 1387: similarities with spiral galaxy clouds  
+Fu-Heng Liang, Martin Bureau, Lijie Liu, Pandora Dominiak, Woorak Choi, Timothy A. Davis and et al.  
+We identify 1285 individual GMCs and measure the fundamental properties (radius, velocity dispersion and molecular gas mass) of each with a modified version of the CPROPStoo package. ETGs have more diversified GMC propertiesthanpreviouslythought.
+
 https://arxiv.org/pdf/2602.14873  
 Reduction of bar fraction in paired galaxies in the SDSS  
 Linlin Li, Shuai Feng, Shiyin Shen, Qi'an Deng, Ying Zu, Wenyuan Cui  
@@ -4643,27 +4662,4 @@ M. M. Lo ́pez-Guti ́errez,1⋆ H. Bravo-Alfaro et al.
 We study the impact of local environment on the transformation of spiral galaxies in three nearby (z < 0.08) Abell clusters: A85/A496/A2670. HI, VLA --> ram-pressure plays an important role in stripping and transforming late-types. Phase-space diagrams and our search for substructures helped to trace the dynamical stage of the three systems. 
 
 https://arxiv.org/pdf/2208.14950.pdf
-The EDGE-CALIFA survey: The role of spiral arms and bars in driving central molecular gas concentrations
-Si-Yue Yu1 ⋆, Veselina Kalinova, et al.
-study the dependence of the concentration of CO luminosity (CCO) and molecular gas (Cmol) and the star formation rate (CSFR ) in the central ∼ 2 kpc on the strength of non-axisymmetric disk structure using a sample of 57 disk galaxies selected from the EDGE-CALIFA survey. the disk structure, either spirals or bars, can transport gas to the central regions, with higher inflow rates corresponding to stronger structure, and consequently boost central star formation. 
-
-https://arxiv.org/pdf/2208.14974.pdf
-Full spectrum fitting with photometry in ppxf: non-parametric star formation history, metallicity and the quenching boundary from 3200 LEGA-C galaxies at redshift z ≈ 0.8
-Michele Cappellari⋆
-
-# 2022.08
-★★: https://arxiv.org/pdf/2208.13917.pdf
-Star Formation Suppression by Tidal Removal of Cold Molecular Gas from an Intermediate-Redshift Massive Post-starburst Galaxy
-Justin S. Spilker,1 Katherine A. Suess,2, 3  et al.
-We present the discovery of vast molecular tidal features extending up to 64 kpc outside of a massive z = 0.646 post-starburst galaxy that recently concluded its primary star-forming episode. The tidal tails contain (1.2 ± 0.1) × 1010 M⊙ of molecular gas, 47 ± 5% of the total cold gas reservoir of the system. We infer that the cold gas was stripped from the host galaxies during the merger, which is most likely responsible for triggering the initial burst phase and the subsequent suppression of star formation. 
-
-https://arxiv.org/pdf/2208.14112.pdf
-The Carnegie-Irvine Galaxy Survey. X. Bulges in Stellar Mass-based Scaling Relations
-Hua Gao (高桦)   ,1,2,3 Luis C. Ho   ,1,4 and Zhao-Yu Li 
-We measure optical colors for the bulges of 312 disk galaxies from the Carnegie-Irvine Galaxy Sur- vey and convert their previously available R-band structural parameters to stellar mass parameters (Sigma_*, Sigma_1). ultra-dense bulges : probably relics of spheroids assembled in the early Universe.
-
-https://arxiv.org/pdf/2208.12858.pdf
-Molecular Fraction in the Galactic Center: The Central Molecular and HI Zones
-Yoshiaki Sofue⋆
-
-★★: https://arxiv.org/pdf/2208.129
+The EDGE-CALIFA survey: The role of s
