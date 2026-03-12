@@ -338,8 +338,30 @@ Gas-rich dwarf galaxy multiples in the Apertif HI survey
 B. Šiljeg, E. A. K. Adams, F. Fraternali, K. M. Hess, A. Marasco, H. Dénes, J. Garrido, and et al.  
 Our parent dwarf sample consists of 2481 gas-rich galaxies with stellar masses 10^6 < M_* / M_Sun < 5*10^9, for which we identify close companions based on projected separation (r_p) and systemic velocity difference (Del_V_sys).  In the stellar mass regime of 2*10^8 < M_* / M_Sun < 5*10^9, we find a three times higher frequency (11.6%) of dwarf companions than previously determined from optical spectroscopic studies, highlighting the power of HI for finding dwarf multiples. Furthermore, we find evidence for an increase in star formation rates (SFRs) of close dwarf galaxy pairs of galaxies with similar stellar masses.
 
-
 # 2025.08
+https://arxiv.org/pdf/2508.20276  
+HI gas in the rejuvenated radio galaxy PKS 2014-55  
+Leon Mtshweni   
+We present new high-spectral-resolution MeerKAT observations of HI absorption against the central region of the restarted, giant, X-shaped radio galaxy PKS2014-55, which exhibits morphological evidence of three distinct cycles of activity. These HI observations support the correlation between the occurrence of HI absorption and the rejuvenation of radio activity via possible galaxy-galaxy interactions.
+
+https://arxiv.org/pdf/2508.18517  
+Physical properties of gas departing from circular rotation at 50 pc scales using the PHANGS-MUSE galaxies  
+Carlos López-Cobá, Lihwai Lin, Irene Cruz González, Sebastián F. Sánchez, Hsi-An Pan, J. K. Barrera-Ballesteros, Bau-Ching Hsieh  
+We developed a new tool for 3D kinematic modelling of data cubes and applied it to the PHANGS-MUSE Hα spectral lines to recover the underlying circular, noncircular motions, as well as the intrinsic velocity dispersion in these objects. The PHANGS-MUSE galaxies exhibit rotation supported disks with Vrot/σintrin ratios ≳ 5. We found that the velocity dispersion and the strength of ionization correlate with the amplitude of noncircular motions, suggesting that the underlying dynamics of the warm gas are closely tied to its physical properties.
+
+https://arxiv.org/pdf/2508.10982  
+The extended molecular gas of the Circinus galaxy and NGC 1097 as seen by APEX  
+Akhil Lasrado, Claudia Cicone, Axel Weiss  
+We detect notable features in both galaxies beyond the well-studied central regions: in the Circinus galaxy we detect molecular gas embedded in a bar-like structure, whose kinematic signature is also evident in the major axis PV diagram, and in NGC 1097, we observe tidal molecular gas involved in the interaction of NGC 1097 with the companion galaxy NGC 1097A. The clear detection of such molecular gas structures shows promise in conducting large-scale molecular gas studies toward nearby galaxies with APEX and, in the future, the Atacama Large Aperture Submillimeter Telescope (AtLAST).
+
+https://arxiv.org/pdf/2508.08841  
+Multi-resolution kinematic modelling of nearby galaxies: a demonstration using MHONGOOSE observations  
+B. R. Makinson, K. A. Oman, A. M. Swinbank  
+
+https://arxiv.org/pdf/2508.01425  
+HI asymmetries of galaxies in the Ursa Major and Perseus-Pisces environments  
+P. V. Bilimogga, E. Busekool, M. A. W. Verheijen, J. M. van der Hulst  
+The PP volume hosts a higher fraction of galaxies with asymmetric global HI profiles (33%) compared to UMa (9%). Likewise, 46% of PP galaxies have morphological HI asymmetries above 0.5 at a threshold of 15 x 10^19 cm^-2, compared to 13% in UMa. In both volumes, stellar and HI morphological asymmetries are uncorrelated. Global profile and morphological asymmetries are also found to be uncorrelated, consistent with previous results.
 
 # 2025.07
 https://arxiv.org/pdf/2507.21213  
@@ -4623,57 +4645,4 @@ we compare the spatially resolved star formation activity of 22 H I-selected UDG
 * https://arxiv.org/pdf/2209.05497.pdf
 The edges of galaxies: tracing the limits of star formation
 Nushkia Chamba,1⋆ Ignacio Trujillo2, 3 and Johan H. Knapen2, 3
-we define the edge of a galaxy as the outermost radial location associated with a significant drop in either past or ongoing in-situ star formation. We explore ∼1000 low-inclination galaxies with a wide range in morphology (dwarfs to ellipticals) and stellar mass (107 M⊙ < M⋆ < 1012 M⊙ ). We find this characteristic feature at the following mean stellar mass density which varies with galaxy morphology: 2.9 ± 0.10 M⊙/pc2 for ellipticals, 1.1 ± 0.04 M⊙/pc2 for spirals and 0.6 ± 0.03 M⊙/pc2 for present-day star forming dwarfs. 
-
-https://arxiv.org/pdf/2209.05525.pdf
-The SAMI – Fornax Dwarfs Survey II: The Stellar Mass Fundamental Plane and the Dark Matter fraction of Dwarf Galaxies
-Kelley M. Hess1, 2, 3⋆, Ralf Kotulla4, Hao Chen et al.
-
-https://arxiv.org/pdf/2209.06009.pdf
-Ultrafaint Dwarf Galaxy Candidates in the M81 Group: Signatures of Group Accretion
-Eric F. Bell et al.
-
-https://arxiv.org/pdf/2209.05886.pdf
-Deepest far ultraviolet view of a central field in the Coma cluster by AstroSat UVIT
-Smriti Mahajan1*, Kulinder Pal Singh et al. 
-galaxies with unusual FUV morphology which are likely to be galaxies experiencing ram-pressure stripping in the cluster. All the distorted sources are likely to have fallen into the cluster recently, and hence have not virialised yet. 
-
-https://arxiv.org/pdf/2209.04466.pdf
-GOALS-JWST: NIRCam and MIRI Imaging of the Circumnuclear Starburst Ring in NGC 7469
-Thomas Bohn,1 Hanae Inami, et al.
-NGC 7469 is a nearby, z = 0.016317, luminous infrared galaxy (LIRG) that hosts both a Seyfert Type-1.5 nucleus and a circumnuclear starburst ring with a radius of ∼0.5 kpc. The addition of these young regions confirm the age bimodality seen in the star-forming regions of the ring. These results illustrate the effectiveness of JWST in identifying and characterizing previously hidden star formation in the densest star-forming environments around AGN.
-
-https://arxiv.org/pdf/2209.06741.pdf
-GOALS-JWST: Tracing AGN Feedback on the Star-Forming ISM in NGC 7469
-Thomas S.-Y. Lai (賴劭愉)   ,1 Lee Armus et al.
-We take advantage of the high spatial/spectral resolution of JWST/MIRI to isolate the star-forming regions surrounding the central active nucleus and study the properties of the dust and warm molecular gas on ∼ 100 pc scales. However, the bulk of the dust and molecular gas in the ring appears unaffected by the ionizing radiation or the outflowing wind from the AGN.
-
-https://arxiv.org/pdf/2209.06219.pdf
-AGN Selection and Demographics in GOODS-S/HUDF from X-ray to Radio
-JIANWEI LYU (吕建伟 ),1 STACEY ALBERTS,1 GEORGE H. RIEKE,1 AND WIPHU RUJOPAKARN2, 
- a robust analysis of the source optical-to-mid-IR SEDs featuring (semi-)empirical AGN and galaxy dust emission models and Baysian fitting techniques, ultra-deep VLA 3 and 6 GHz observations, and an integrated analysis of various AGN selection techniques, including X-ray properties, UV-to-MIR SED analysis, optical spectral features, mid-IR colors, ra- dio loudness and spectral slope, and AGN variability. In total, we report ∼900 AGNs over the ∼170 arcmin2 3D-HST GOODS-S footprint, which has doubled the AGN number identified in the previous X-ray sample with ∼26% of our sample undetected in the deepest Chandra image. 
-
-https://arxiv.org/pdf/2209.03987.pdf
-A Catalog of Quasar Properties from Sloan Digital Sky Survey Data Release 16
-Qiaoya Wu1, 2 and Yue Shen1, 3
-We present a catalog of continuum and emission line properties for 750,414 broad-line quasars from optical spectroscopy. These quasars cover broad ranges in redshift (0.1 􏰀 z 􏰀 6) and luminosity (44 􏰀 log(Lbol/erg s−1) 􏰀 48) .single-epoch virial black hole masses and bolometric luminosities.
-
-★: https://arxiv.org/pdf/2209.04390.pdf
-SFR estimations from z = 0 to z = 0.9
-A comparison of SFR calibrators for star-forming galaxies
-M. Figueira1, 2, A. Pollo et al.
- The far and near UV (FUV and NUV, respectively), u-band and 24-μm bands, as well as LTIR, are found to be good SFR tracers up to z ∼ 0.9 with a strong dependence on the attenuation prescription used for the bluest bands (scatter of SFR of 0.26, 0.14, 0.15, 0.23, and 0.24 dex for VIPERS, and 0.25, 0.24, 0.09, 0.12, and 0.12 dex for GSWLC). 
-
-★: https://arxiv.org/pdf/2209.00390.pdf
-GLOBAL HI PROPERTIES OF GALAXIES VIA SUPER-PROFILE ANALYSIS
-Minsu Kim 1 and Se-Heon Oh
-We present a new method which constructs an Hi super-profile of a galaxy which is based on profile decomposition analysis. 
-As a practical test, we apply our new method to 64 high-resolution H i data cubes of nearby galaxies in the local Universe which are taken from THINGS and LITTLE THINGS.
-
-★★: https://arxiv.org/pdf/2209.00290.pdf
-The SAMI Galaxy Survey: Using concentrated star-formation and stellar population ages to understand environmental quenching
-Di Wang (王迪),1,2★ Scott M. Croom,1,2 Julia J. Bryant, et al.
-we separate
-our sample into regular galaxies (𝐶-index≥ −0.2) and galaxies with centrally concentrated star-formation (SF-concentrated;
-𝐶-index<−0.2). Our environments cover ungrouped galaxies, low-mass groups (𝑀 ≤ 1012.5𝑀 ), high-mass groups (𝑀 in the range 200 ⊙ 200
-1012.5−14𝑀⊙) and clusters (𝑀200>1014𝑀⊙). while ‘o
+we define the edge of a galaxy as the outermost radial location associated with
