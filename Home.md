@@ -1,6 +1,23 @@
 Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
+
+# 2026.03  
+https://arxiv.org/pdf/2603.09207  
+HI Observations of Giant Low Surface Brightness Galaxies  
+Philip Lah, Nikhil Arora, Ivan Yu. Katko, Joseph D. Gelfand, Anna S. Saburova, Igor V. Chilingarian, Ivan Gerasimov, Damir Gasymov  
+Giant low surface brightness galaxies (gLSBs) are galaxies with extremely extended, faint, optical disks over 50 kpc in radius and have high total masses which can reach 10^12 solar masses. We present neutral atomic hydrogen (HI) observations of 19 gLSBs identified with the Hyper Suprime-Cam Subaru Strategic Program survey. Although most have high HI masses, they are generally lower than expected based on their large optical sizes, and we do identify some gLSBs with unusually low gas content. The HI spectra of these galaxies show evidence for a rotational disk, though these disks are more asymmetric than other galaxies with comparable mass. the result of a recent merger.
+
+https://arxiv.org/pdf/2603.06913  
+Imaging the disk-halo interface of NGC 891: a 2.7 kpc-thick molecular gas disk  
+D. Jiménez-López, S. García-Burillo, M. Querejeta, A. Usero, P. Tarrío  
+Our analysis is based on new CO(2-1) observations of NGC 891 obtained with the IRAM 30m telescope. We mapped two 6 kpc × 6 kpc regions on the northeastern side and the area surrounding the galactic center. The vertical extent of the molecular gas is best described by a two-component Gaussian fit, consisting of a bright thin disk component (deconvolved FWHM ≃ 360 pc) and a fainter thick disk component (deconvolved FWHM ≃ 1.1 kpc). Statistically significant CO(2-1) emission is detected up to 1.3-1.4 kpc above the disk midplane. We estimate that the thick molecular disk component contains up to 27% of the total molecular gas mass of the galaxy. Our results demonstrate that SF-driven feedback in a non-starburst galaxy can lift significant amounts of molecular gas to large vertical distances. 
+
+https://arxiv.org/pdf/2603.06474  
+WALLABY pilot survey: Blinded by the light -- discovery of a fourth member in the ESO 179-013 system  
+Rayssa Guimarães Silva, Marco Grossi, Denise R. Gonçalves, Edvige Corbelli, Barbara Catinella, Nathan Deg, and et al.  
+The HI data reveal for the first time an extended HI envelope around the whole system, the neutral gas counterpart of the star-forming ring and gas bridges among members, suggesting a more complex interaction history than the previously proposed collisional ring scenario. ESO 179-013 thus provides a rare opportunity to study hierarchical assembly and gas dynamics in underdense environments and demonstrates the power of blind HI surveys in identifying faint members of low-mass compact groups.
+
 # 2026.02
 https://arxiv.org/pdf/2603.04044  
 Properties of Galaxies with Counter-rotating Stellar Disks in the MaNGA Survey  
@@ -4644,22 +4661,4 @@ Xiaojing Lin   ,1 Zheng Cai   ,1 Siwei Zou et al.
 https://arxiv.org/pdf/2209.03380.pdf
 Physics of ULIRGs with MUSE and ALMA: PUMA IV.
 No tight relation between cold molecular outflow rates and AGN luminosities
-I. Lamperti1,⋆ M. Pereira-Santaella1, M. Perna et al.
-
-https://arxiv.org/pdf/2209.03490.pdf
-Evolution of Galaxy Types and HI Gas in Hickson Compact Groups
-Yao Liu1,2,3 and Ming Zhu1,2
-40 galaxy groups with HI data available from literature. the sequential acquisition of neighbors from surrounding larger-scale structures has affected the morphology transition and star formation efficiency in compact groups.
-
-https://arxiv.org/pdf/2209.01389.pdf
-Cloud-scale Radio Surveys of Star Formation and Feedback in Triangulum Galaxy M 33: VLA Observations
-F. S. Tabatabaei,1,2,3,4⋆ W. Cotton
-We present a multi-band radio continuum survey of the local group galaxy M 33 down to ≃30pc linear resolution observed with VLA. Separating the thermal and nonthermal emission components, the correlation between different phases of the interstellar medium and the impact of massive star formation are also investigated.  Massive star formation amplifies the magnetic field and increases the number of high-energy cosmic ray electrons, which can help the onset of winds and outflows.
-
-https://arxiv.org/pdf/2209.00764.pdf
-Environmental cluster effects and galaxy evolution: The Hi properties of the Abell clusters A85/A496/A2670
-M. M. Lo ́pez-Guti ́errez,1⋆ H. Bravo-Alfaro et al.
-We study the impact of local environment on the transformation of spiral galaxies in three nearby (z < 0.08) Abell clusters: A85/A496/A2670. HI, VLA --> ram-pressure plays an important role in stripping and transforming late-types. Phase-space diagrams and our search for substructures helped to trace the dynamical stage of the three systems. 
-
-https://arxiv.org/pdf/2208.14950.pdf
-The EDGE-CALIFA survey: The role of s
+I. La
