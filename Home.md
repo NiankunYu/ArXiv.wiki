@@ -291,8 +291,53 @@ from the Dragon Arc, a gravitationally lensed main-sequence star-forming galaxy 
 width of 205+66−48 km s−1 are consistent with expectations from scaling rela-tions for local star-forming galaxies
 
 # 2025.10
+https://arxiv.org/pdf/2510.25216  
+Exploring the Origin of Rejuvenating Gas from MaNGA Nearby Galaxies  
+Ting-Xuan Li, Po-Feng Wu  
+From the MaNGA IFU survey, we use stellar absorption features Dn4000 and HδA to identify regions that started the rejuvenation within the last ∼200~Myr. We demonstrate that, for the majority of RJGs, the rejuvenating gas is originally in the galaxy rather than accreted gas. The evidence includes: (1) gas metallicities consistent with the mass-metallicity relation of SF galaxies; (2) metallicity gradients that are not flattened, arguing against radial inflows; (3) gas velocities in rejuvenating regions consistent with their surroundings, and (4) high H\Romannum{1} gas fractions comparable to SF galaxies, indicating a pre-existing reservoir. Furthermore, we find no evidence that the rejuvenating events are triggered by tidal interactions with neighbors. 
+
+https://arxiv.org/pdf/2510.19466  
+WALLABY: an untargeted search for H I-bearing ultra-diffuse galaxies uncovers the first known ultra-diffuse galaxy pair  
+T. O'Beirne, V. A. Kilborn, M. E. Cluver, O. I. Wong, N. Deg, K. Spekkens, N. Arora, and et al.  
+We identified a core sample of 10 UDGs defined by μg,0≥24 mag arcsec−2 and Re≥1.5 kpc, and a broader sample including 12 additional faint diffuse galaxies (μg,0≥23.7 mag arcsec−2 and Re≥1.3 kpc). 
+
+https://arxiv.org/pdf/2510.07966  
+CHILES X: Molecular and atomic gas at intermediate redshift  
+Kelley M. Hess, John Hibbard, Jennifer Donovan Meyer, Hansung B. Gim, Nicholas M. Luber, Min S. Yun, and et al.  
+We present ALMA CO observations of 14 H i-detected galaxies from the COSMOS H i Large Extragalactic Survey (CHILES) found
+in a cosmic over-density at z∼ 0.12. This is the largest collection of spatially resolved CO + H i observations beyond the local
+Universe (z > 0.05) to date. The 14 H i detections show a range of morphologies, but the H i reservoir
+is always more extended than the CO. 
 
 # 2025.09
+https://arxiv.org/pdf/2509.22180  
+Detection of HI filament: Pair Stacking vs. Filament Stacking  
+Yuxi Meng, Jie Wang, Yingjie Jing, Hongxiang Chen, Zerui Liu  
+We assessed two stacking methods--pair stacking and filament stacking--using the EAGLE and IllustrisTNG simulations.  Conversely, HI detection via filament stacking appears more viable. The column density exceeds 1017cm−2 even when all halos are masked, and it is nearly 10 times higher than what is achieved with pair stacking. 
+
+https://arxiv.org/pdf/2509.18728  
+The inside-out quenching of the MHONGOOSE galaxy NGC 1371  
+S. Veronese, W. J. G. de Blok, F. Fraternali, F. M. Maccagni, J. Healy, D. Kleiner, T. A. Oosterloo, R. Morganti  
+We found the neutral atomic hydrogen (HI) mostly distributed in a regularly rotating disc with a hole ∼5 kpc wide around the galactic centre. The continuum observations reveal, within the HI hole, emission from one of the lowest luminosity AGN known to date and from two unique ∼10-kpc wide bipolar bubbles never observed before in this galaxy. The properties of the bubbles suggest that they may result from the impact of the low-power radio jet propagating within the gaseous disk instead of perpendicular to it. We found indication for jet-induced ionised outflows within the HI hole but no molecular gas (upper limit of MH2<2×105 M⊙) is detected. 
+
+https://arxiv.org/pdf/2509.17848  
+WALLABY Pilot Survey: the extensive interaction of NGC 4532 and DDO 137 with the Virgo cluster
+L. Staveley-Smith, K. Bekki, A. Boselli, L. Cortese, N. Deg, B. -Q. For, K. Lee-Waddell, and et al.  
+
+https://arxiv.org/pdf/2509.14038  
+A Pearl in the Shell: an ultra-compact dwarf within the tidal debris surrounding spiral galaxy NGC 7531  
+David Martínez-Delgado, Aaron J. Romanowsky, Yimeng Tang and et al.  
+N-body simulations reproduce the tidal features, requiring a near radial orbit of the progenitor with two pericentric passages. The first passage coincides with the measured star formation enhancement ~1 Gyr ago. Our findings agree with predictions about the NSC to UCD formation pathway via tidal stripping, and further confirm the presence of these objects outside of our Milky Way.
+
+https://arxiv.org/pdf/2509.11891  
+The impact of external gas accretion on the distribution of HI gas in galaxies  
+Qianhan Zhang, Min Bao, Yanmei Chen, Niankun Yu, Yong Shi, Luis C. Ho    
+
+https://arxiv.org/pdf/2509.09426  
+Gas-rich dwarf galaxy multiples in the Apertif HI survey  
+B. Šiljeg, E. A. K. Adams, F. Fraternali, K. M. Hess, A. Marasco, H. Dénes, J. Garrido, and et al.  
+Our parent dwarf sample consists of 2481 gas-rich galaxies with stellar masses 10^6 < M_* / M_Sun < 5*10^9, for which we identify close companions based on projected separation (r_p) and systemic velocity difference (Del_V_sys).  In the stellar mass regime of 2*10^8 < M_* / M_Sun < 5*10^9, we find a three times higher frequency (11.6%) of dwarf companions than previously determined from optical spectroscopic studies, highlighting the power of HI for finding dwarf multiples. Furthermore, we find evidence for an increase in star formation rates (SFRs) of close dwarf galaxy pairs of galaxies with similar stellar masses.
+
 
 # 2025.08
 
@@ -4631,34 +4676,4 @@ Di Wang (王迪),1,2★ Scott M. Croom,1,2 Julia J. Bryant, et al.
 we separate
 our sample into regular galaxies (𝐶-index≥ −0.2) and galaxies with centrally concentrated star-formation (SF-concentrated;
 𝐶-index<−0.2). Our environments cover ungrouped galaxies, low-mass groups (𝑀 ≤ 1012.5𝑀 ), high-mass groups (𝑀 in the range 200 ⊙ 200
-1012.5−14𝑀⊙) and clusters (𝑀200>1014𝑀⊙). while ‘outside-in’ quenching can be effective in groups, the process will not quickly quench the entire galaxy.
-
-★: https://arxiv.org/pdf/2209.01720.pdf
-xGASS: The connection between angular momentum, mass and atomic gas fraction in nearby galaxies
-Jennifer A. Hardwick,1,2★ Luca Cortese,1,2 Danail Obreschkow1 and Barbara Catinella1,2
-We use a sample of 559 disc galaxies extracted from the eXtended GALEX Arecibo SDSS Survey (xGASS) to study the connection between baryonic angular momentum, mass and atomic gas fraction in the local Universe. Baryonic angular momenta are determined by combining Hi and H2 integrated profiles with two-dimensional stellar mass surface density profiles. We compare our findings with the predictions of the analytical stability model developed by Obreschkow et al. --> not so consistent.
-
-★: https://arxiv.org/pdf/2209.01583.pdf
-A giant umbrella-like stellar stream around the tidal ring galaxy NGC 922
-David Martínez-Delgado1,⋆, Santi Roca-Fàbrega et al.
-We present new deep images of the NGC 922 tidal ring galaxy and its surroundings from DESI. The deep images reveal that this tidal structure is mainly composed by a fainter giant umbrella-like shape and thus it was formed from the tidal disruption of a different satellite. a total stellar mass for the stream between 6.9 –8.5 ×108 M⊙. the formation of its tidal ring from the infall of a gas rich satellite around 150 Myr ago.
-
-https://arxiv.org/pdf/2209.02872.pdf
-PHANGS: Constraining Star Formation Timescales Using the Spatial Correlations of Star Clusters and Giant Molecular Clouds
-Jordan A. Turner,1 ⋆ Daniel A. Dale,1 James Lilly et al.
- Here we study the connection between young star clusters and cold gas across a range of extragalactic environments by combining the high resolution (1′′) PHANGS–ALMA catalogue of GMCs with the star cluster catalogues from PHANGS–HST. 
-after 4−6 Myr the star clusters are no longer associated with any gas clouds. 
-
-https://arxiv.org/pdf/2209.03298.pdf
-MaNGA 8313-1901: gas accretion observed in a blue compact dwarf galaxy?
-Mengting Ju (居梦婷)   ,1, 2 Jun Yin (尹君) et al.
-MaNGA data, HAlpha, the galaxy is experiencing an accretion of cold gas, instead of a merger event involving galaxies with significant pre-existing old stars. 
-
-https://arxiv.org/pdf/2209.03376.pdf
-Metal-Enriched Neutral Gas Reservoir around a Strongly-lensed, Low-mass Galaxy at z = 4 Identified by JWST/NIRISS and VLT/MUSE
-Xiaojing Lin   ,1 Zheng Cai   ,1 Siwei Zou et al.
-
-https://arxiv.org/pdf/2209.03380.pdf
-Physics of ULIRGs with MUSE and ALMA: PUMA IV.
-No tight relation between cold molecular outflow rates and AGN luminosities
-I. La
+1012.5−14𝑀⊙) and clusters (𝑀200>1014𝑀⊙). while ‘o
