@@ -3,6 +3,36 @@ Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 
 # 2026.03  
+https://arxiv.org/pdf/2603.18926  
+Interaction-induced HI gas concentration with centrally-enhanced star formation in ALFALFA-SDSS galaxies  
+Yanhan Guo, Cheng Li  
+They have used our CoG method. We present a statistical analysis for the interaction-induced central concentration of HI gas distributions and its connection with interaction-induced central star formation enhancement, using a large sample of ∼104 galaxies from the ALFALFA and SDSS surveys. Tidal interactions drive a statistical synchrony between the central concentration of atomic gas and the enhancement of central star formation. Gas concentration appears to be a necessary condition for central star formation enhancement in interacting systems at all but the smallest separations. Compared to satellite galaxies, central galaxies exhibit stronger enhancement of gas fraction, gas concentration and sSFR, suggesting the role of environmental regulation.
+
+https://arxiv.org/pdf/2603.15752  
+BASS. LI. Cool gas supply of HI-massive local Seyfert galaxies  
+Jeein Kim, Aeree Chung, O. Ivy Wong, Junhyun Baek, Chandrashekar Murugeshan, Michael J. Koss, Kyuseok Oh, and et al.  
+We present neutral atomic hydrogen (HI) imaging observations of 22 HI-rich (MHI≳109.7M⊙), hard X-ray-selected local Seyferts to explore how cool gas is supplied to active galactic nuclei (AGN) hosts. We examine the HI size-mass relation and star formation properties of these HI-rich AGN hosts, finding no systematic deviations from known scaling relations. Interestingly, galaxies with more extended HI disks show stronger AGN activity. Considering that extended HI is often associated with external processes, this finding suggests that environmentally accreted gas - through galaxy interactions and gas exchange with neighboring systems - may have played a role in supplying additional fuel to the AGNs in our sample. 
+
+https://arxiv.org/pdf/2603.15239  
+Molecular gas and star formation in GASP jellyfish galaxies  
+A. Moretti, R. Paladino, C. Bacchini, A. Marasco, E. Giunchi, B. M. Poggianti, L. K. Hunt, and et al.  
+We find that ram-pressure-stripped galaxies show normal-to-low star formation efficiencies, depending on the position within the galaxy and on the local gas density: the inner dense regions in the disk show higher efficiencies with respect to the outer regions, including the gaseous tails. 
+
+https://arxiv.org/pdf/2603.12429  
+M. Chow-Martínez, A. Robleto-Orús, Y. D. Mayya, J. P. Torres-Papaqui, R. A. Ortega-Minakata, D. F. Castro-Hidalgo, and et al.  
+NGC 2793 presents a positive stellar age gradient, dismissing the collision hypothesis. For Arp~143 and VII~Zw~466, we found negative stellar age gradients for the youngest stellar populations, up to the ring radii, consistent with the collision hypothesis. 
+Integral Field Spectroscopy of Collisional Ring Galaxies I: Stellar Populations Analysis
+
+https://arxiv.org/pdf/2603.12379  
+The SMUGGLE-Ring project: Bar and bulge effects on nuclear disk and ring formation  
+SungWon Kwak, Federico Marinacci, Matthias Steinmetz, Ivan Minchev, Cristina Chiappini, Mathias Schultheis, and et al.  
+We present the first results from the SMUGGLE-Ring project, a suite of simulations employing the SMUGGLE ISM and stellar feedback model to explore nuclear structures in Milky Way-mass galaxies. Nuclear stellar disks and rings emerge exclusively in our bulge models, with more massive bulges associated with earlier formation and more extended initial gas reservoirs shortly after bar formation. After gas depletion via active star formation, the nuclear stellar disks bifurcate into pressure-supported nuclear star clusters (NSCs, vφ/σR<0.7) and rotationally supported nuclear stellar rings (NSRs, vφ/σR=1.2--1.7, radii 0.64--0.76 kpc). 
+
+https://arxiv.org/pdf/2603.11899  
+HI 21-cm Line Properties of the Nearby LIRG IRAS 04296+2923  
+Guixiang Feng, Zhongzu Wu, Chuanpeng Zhang, Ming Zhu  
+Both galaxies exhibit regular \HI\ velocity fields and characteristic double-horn profiles in the VLA and FAST data, accompanied by only subtle asymmetries and extended \HI\ structures, indicating rotation-dominated kinematics with early signs of weak tidal interaction.  the luminous infrared galaxy (LIRG) nature of IRAS~04296+2923 is more plausibly driven by internal processes, such as bar-induced gas inflow, possibly modulated by long-timescale, low-level tidal interactions with nearby group companions.
+
 https://arxiv.org/pdf/2603.09207  
 HI Observations of Giant Low Surface Brightness Galaxies  
 Philip Lah, Nikhil Arora, Ivan Yu. Katko, Joseph D. Gelfand, Anna S. Saburova, Igor V. Chilingarian, Ivan Gerasimov, Damir Gasymov  
@@ -4611,38 +4641,4 @@ Rokas Žemaitis1⋆, Annette M. N. Ferguson et al.
 
 * https://arxiv.org/pdf/2209.09906.pdf
 The volume density of giant low surface brightness galaxies
-Anna S. Saburova,1,2★ Igor V. Chilingarian et al.
-Giant disky galaxies represent the large-size end of the volume density distribution of normal-sized spirals, suggesting the non-exceptional nature of giant discs. We observe a high active galactic nucleus fraction among the newly found gLSBGs.
-
-https://arxiv.org/pdf/2209.07189.pdf
-A GMOS/IFU Study of Jellyfish Galaxies in Massive Clusters
-Jeong Hwan Lee,1 Myung Gyoon Lee,1 Jae Yeon Mun,2 Brian S. Cho,1 and Jisu Kang1
-BPT diagrams show that various mechanisms (star formation, AGN, or mixed effects) are ionizing gas in these galaxies. These high SFR values imply that RPS triggers intense star formation activity in these extreme jellyfish galaxies. The phase-space diagrams demonstrate that the jellyfish galaxies with higher stellar masses and higher host cluster velocity dispersion are likely to have more enhanced star formation activity.
-
-https://arxiv.org/pdf/2209.06875.pdf
-The luminosity function of ringed galaxies
-Daniil V. Smirnov, Vladimir P. Reshetnikov
-
-* https://arxiv.org/pdf/2209.07613.pdf
-Galaxy mergers can rapidly shut down star formation
-Sara L. Ellison1, Scott Wilkinson et al. 
-Use CNN to identify galaxy post mergers (~500), and build samples of close galaxy pairs and non-mergers. frequency of post-merger galaxies that have rapidly shutdown their star formation following a previous starburst is 30-60 times higher than expected from a control sample of non-merging galaxies. No such excess for close galaxy pairs. 
-
-https://arxiv.org/pdf/2209.07539.pdf
-Origin and evolution of ultra-diffuse galaxies in different environments
-Jos ́e A. Benavides1,2 ⋆, Laura V. Sales
-Illustris-TNG. tidal effects, particularly in the lower mass dwarfs, are also a viable formation mechanism for some of these dwarfs, although subdominant in this simulation.
-
-https://arxiv.org/pdf/2209.07691.pdf
-Conditional Hi mass functions and the Hi-to-halo mass relation in the local Universe 
-Xiao Li   ,1 Cheng Li   ,1 H.J. Mo   ,2 Ting Xiao   ,3 and Jing Wang 
-
-* https://arxiv.org/pdf/2209.05500.pdf
-Ultra-Diffuse Galaxies as Extreme Star-forming Environments II: Star Formation and Pressure Balance in H I-Rich UDGs
-Erin Kado-Fong   ,1 Chang-Goo Kim   ,1 Jenny E. Greene   ,1 and Lachlan Lancaster
-we compare the spatially resolved star formation activity of 22 H I-selected UDGs and 21 “normal” dwarf galaxies within 120 Mpc to predictions within the pressure-regulated, feedback-modulated (PRFM) theory of star formation. Our results suggest that despite their low star formation efficiencies, the H I-rich UDGs need not be forming stars in an exotic manner. Spatially resolved relation between Sigma_SFR and Sigma_HI.
-
-* https://arxiv.org/pdf/2209.05497.pdf
-The edges of galaxies: tracing the limits of star formation
-Nushkia Chamba,1⋆ Ignacio Trujillo2, 3 and Johan H. Knapen2, 3
-we define the edge of a galaxy as the outermost radial location associated with
+Anna S. Saburova,1,2★ Igor 
