@@ -3,6 +3,16 @@ Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 
 # 2026.03  
+https://arxiv.org/pdf/2603.27097  
+A MeerKAT view of the Neutral Atomic Gas in Stephan's Quintet  
+K. Rajpurohit, E. O'Sullivan, G. Schellenberger, J. M. Vrtilek, L. P. David, S. Giacintucci, P. N. Appleton and et al.  
+We find no gaseous connection between the tidal tails and NGC 7320C, but reaffirm the close connection between the shocked gas in the ridge (traced by X-ray, radio continuum and warm H2 emission) and the southern tidal tail. Based on the integrated spectrum, we find a total HI mass in the group of 3.5±0.4×1010M⊙, higher than the VLA estimate and comparable to FAST.
+
+https://arxiv.org/pdf/2603.25386  
+Tracing neutral hydrogen in UGCA 320: A MHONGOOSE perspective on an edge-on dwarf galaxy in a group environment  
+Nikki Zabel, D. J. Pisano, Sushma Kurapati, Omri Scannell, Notahiana Ranaivoharimina, Julia Healy, Erwin de Blok and et al.  
+Detailed kinematic modelling shows that UGCA 320 contains a substantial amount of (kinematically) anomalous gas (>=20%), at least ~30% of which is likely the result of a tidal interaction with its neighbour UGCA 319. It also reveals that UGCA 320 likely harbours a star-formation driven outflow, and that ~10% of its HI is extra-planar and has a filamentary structure.
+
 https://arxiv.org/pdf/2603.22693  
 HI Gas and Star Formation in Major Galaxy Pairs from the FAST All-Sky HI Survey (FASHI)   
 Shulan Yan, Qingzheng Yu, Taotao Fang, Chuan He, Andrew Ma, Junfeng Wang, C. Kevin Xu, Ming Zhu  
@@ -4574,14 +4584,4 @@ Detailed study of galaxies with the stellar counter-rotation phenomenon
 Gasymov Damir𝑎,∗ and Katkov Ivan
 
 https://arxiv.org/pdf/2209.11784.pdf
-Lack of influence of the environment in the earliest stages of massive galaxy formation
-MariannaAnnunziatella,1,2 PabloG.Pe ́rez-Gonza ́lez et al.
-This expedites a sufficiently accurate estimate of the local environment and a robust
-derivation of the star formation histories of a complete sample of 332 massive galaxies (> 1010M⊙) at redshift
-1 ≤ z ≤ 1.5 in the GOODS-N field.  those massive galaxies starting their formation first would merge with neigh- bors and sweep their environment earlier. On the other hand, galaxies formed more recently (zM−w < 2.5) are accreted into large scale structures at later times and we are observing them before sweeping their environment or, alternatively, they are less likely to affect their environment. 
-
-https://arxiv.org/pdf/2209.12422.pdf
-Six More Ultra-Faint Milky Way Companions Discovered in the DECam Local Volume Exploration Survey
- W. Cerny   ,1, 2, 3 C. E. Mart ́ınez-Va ́zquez et al.
-
-https://arxiv.o
+Lack of influence of the environment in the earliest stages of massive 
