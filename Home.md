@@ -3,6 +3,15 @@ Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 
 # 2026.03  
+https://arxiv.org/pdf/2603.22693  
+HI Gas and Star Formation in Major Galaxy Pairs from the FAST All-Sky HI Survey (FASHI)   
+Shulan Yan, Qingzheng Yu, Taotao Fang, Chuan He, Andrew Ma, Junfeng Wang, C. Kevin Xu, Ming Zhu  
+
+https://arxiv.org/pdf/2603.22239  
+A bending in the size-mass relation of star-forming galaxies across 0.5<z<6.0 at a critical stellar mass of 1010M⊙ revealed by JWST  
+Longyue Chen, Tao Wang, Hanwen Sun, Ke Xu, Luwenjia Zhou, Tiancheng Yang, Maxime Tarrasse, Houjun Mo and et al.  
+The size distribution of quiescent galaxies (QGs) is well described by a mixture power-law model, with the pivot mass increasing with redshift, from Mp∼1010.0M⊙ at z=0.75 to Mp∼1010.5M⊙ at z=2.6, suggesting the minimum halo mass required to quench a high-mass QG increases with redshifts. The bending in the size-mass relation of SFGs supports two distinct size growth modes. 
+
 https://arxiv.org/pdf/2603.18926  
 Interaction-induced HI gas concentration with centrally-enhanced star formation in ALFALFA-SDSS galaxies  
 Yanhan Guo, Cheng Li  
@@ -4575,70 +4584,4 @@ https://arxiv.org/pdf/2209.12422.pdf
 Six More Ultra-Faint Milky Way Companions Discovered in the DECam Local Volume Exploration Survey
  W. Cerny   ,1, 2, 3 C. E. Mart ́ınez-Va ́zquez et al.
 
-https://arxiv.org/pdf/2209.12850.pdf
-SIT 45: An interacting, compact, and star-forming isolated galaxy triplet.
-D. Grajales-Medina1, 2, M. Argudo-Fernández et al.
-
-https://arxiv.org/pdf/2209.13059.pdf
-Barbell shaped giant radio galaxy with ∼ 100 kpc kink in the jet
-Pratik Dabhade1⋆, Timothy W. Shimwell et al.
-Our observations have firmly established its redshift of 0.09956 and unveiled its exceptional jet structure extending more than ∼ 200 kpc leading to a peculiar ‘kink’ structure of ∼ 100 kpc. 
-
-https://arxiv.org/pdf/2209.13069.pdf
-Signs of environmental effects on star-forming galaxies in the Spiderweb protocluster at z=2.16
-J. M. Pérez-Martínez,1,2,3★ H. Dannerbauer et al.
-
-https://arxiv.org/pdf/2209.14526.pdf
-Appreciating mergers for understanding the non-linear Mbh–M∗,spheroid and Mbh–M∗,galaxy relations, updated herein, and the implications for the (reduced) role of AGN feedback
-Alister W. Graham1⋆, Nandini Sahu1,2  
-We present revised (black hole mass)-(spheroid stellar mass) and (black hole mass)-(galaxy stellar mass, size) scaling relations based on colour-dependent (stellar mass)-to-light ratios, for LTG, ETG, S0s. We use the spheroid (i.e., bulge and elliptical)
-size-mass relation to reveal how disc-galaxy mergers explain this offset and the dramatically
-lower Mbh/M∗,sph ratios in the elliptical galaxies. How mergers, rather than (only) feedback from active galactic nuclei, have shaped the high-mass end of the galaxy mass function.
-
-https://arxiv.org/pdf/2209.14326.pdf
-
-A UFO Seen Edge-On:
-Resolving Ultrafast Outflow Emission on ∼200-pc Scales with Chandra in the Active Nucleus of Mrk 34
-W. Peter Maksym,1 Martin Elvis et al.
- These features indicate high-velocity (∼> 15, 000 km s−1 ′′
-line-of-sight) material separated spanning ∼ 0.5, within ∼ 200pc of the nucleus.
-
-https://arxiv.org/pdf/2209.14159.pdf
-Spiral Arms are Metal Freeways: Azimuthal Gas-Phase Metallicity Variations in Simulated Cosmological Zoom-in Flocculent Disks
-Matthew E. Orr,1,2★ Blakesley Burkhart et al.
-We examine the azimuthal variations in gas-phase metallicity profiles in simulated Milky Way mass disk galaxies from FIRE2. Local enrichment does not appear to be the dominant source of the azimuthal metallicity variations at 𝑧 ≈ 0, arms act as freeways channeling relatively metal poor gas radially inwards, and relatively enriched gas radially outwards.
-
-https://arxiv.org/pdf/2209.13604.pdf
-The Three Hundred project: Galaxy groups do not survive cluster infall
-Roan Haggar,1,2⋆ Ulrike Kuchner, et al.
-We find that half of group galaxies become gravitationally unbound from the group by the first pericentre, typically just 0.5 − 1 Gyr after cluster entry. 
-
-https://arxiv.org/pdf/2209.09088.pdf
-The shape of dark matter haloes: results from weak lensing in the Ultraviolet Near-Infrared Optical Northern Survey (UNIONS)
-Bailey Robison1,2★, Michael J. Hudson1 et al.
-masses 𝑀 ∼ 2.5×1013M⊙/h have halo ellipticities 𝑒 = 0.35 ± 0.09. Expressed as a fraction of the galaxy ellipticity, we find 𝑓h = 1.4 ± 0.4.
-
-https://arxiv.org/pdf/2209.14166.pdf
-Colour gradients of low-redshift galaxies in the DESI Legacy Imaging Survey
-Li-Wen Liao,1,2★ Andrew P. Cooper
-Our sample comprises ∼ 93, 000 galaxies with
-spectroscopic redshifts and ∼ 574,000 galaxies with photometric redshifts. We focus on
-gradients across a radial range 0.5𝑅eff to 𝑅eff.  the colour gradients of most galaxies in our sample are negative (redder towards the
-centre).
-
-* https://arxiv.org/pdf/2209.09269.pdf
-ASymba: HI global profile asymmetries in the Simba simulation
-M. Glowacki1,2,3★, N. Deg4†, S.-L. Blyth5, N. Hank6, R. Davé7,3, E. Elson3, K. Spekkens
-𝑀HI has the strongest correlation with all asymmetry measures, with weaker correlations also found with the number of mergers a galaxy has undergone, and gas and galaxy rotation.
-
-* https://arxiv.org/pdf/2209.09264.pdf
-Probing galaxy evolution through H i 21-cm emission and absorption: cur- rent status and prospects with the Square Kilometre Array
-Rajeshwari Dutta1,2*, Sushma Kurapati3, J. N. H. S. Aditya4 et al.
-
-https://arxiv.org/pdf/2209.09713.pdf
-A Tale of a Tail: A Tidally-Disrupting Ultra-Diffuse Galaxy in the M81 Group
-Rokas Žemaitis1⋆, Annette M. N. Ferguson et al.
-
-* https://arxiv.org/pdf/2209.09906.pdf
-The volume density of giant low surface brightness galaxies
-Anna S. Saburova,1,2★ Igor 
+https://arxiv.o
