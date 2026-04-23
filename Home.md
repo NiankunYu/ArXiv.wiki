@@ -2,6 +2,8 @@ Welcome to the ArXiv wiki!
 Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 
+# 2026.04
+
 # 2026.03  
 https://arxiv.org/pdf/2603.27097  
 A MeerKAT view of the Neutral Atomic Gas in Stephan's Quintet  
@@ -4564,24 +4566,4 @@ E.-D. Paspaliaris1, 2, E. M. Xilouris et al.
 * https://arxiv.org/pdf/2209.12199.pdf
 RC100: Rotation Curves of 100 Massive Star-Forming Galaxies at z=0.6-2.5 Reveal Little Dark Matter on Galactic Scales
 A. Nestor Shachar1, S.H. Price2, N.M. Förster Schreiber2, R. Genzel et al.
-We analyze Hα or CO rotation curves (RCs) extending out to several galaxy effective radii for 100
-massive, large, star-forming disk galaxies (SFGs) across the peak of cosmic galaxy star formation
-(𝑧~0.6 − 2.5)
-
-* https://arxiv.org/pdf/2209.11238.pdf
-Cosmicflows-4
-R. Brent Tully,1 Ehsan Kourkchi et al.
-With Cosmicflows-4, distances are compiled for 55,877 galaxies gathered into 38,065 groups. Eight methodologies are employed, with the largest numbers coming from the correlations between the pho- tometric and kinematic properties of spiral galaxies (TF) and elliptical galaxies (FP). 
-
-* https://arxiv.org/pdf/2209.10994.pdf
-The Arecibo Galaxy Environment Survey XII : Optically dark HI clouds in the Leo I Group
-Rhys Taylor   ,1 Joachim Ko ̈ppen et al.
-we report the discovery of five Hi clouds in the Leo I group without detected optical counterparts.
-Hi masses range from 2.6×106 – 9.0×106M⊙ and velocity widths (W50) from 16 – 42 km s−1. we favour a tidal debris scenario to explain the clouds, we cannot rule out a primordial origin.
-
-https://arxiv.org/pdf/2209.11240.pdf
-Detailed study of galaxies with the stellar counter-rotation phenomenon
-Gasymov Damir𝑎,∗ and Katkov Ivan
-
-https://arxiv.org/pdf/2209.11784.pdf
-Lack of influence of the environment in the earliest stages of massive 
+We analyze Hα or CO rotation curves (RCs) extending out to several galaxy effe
