@@ -3,6 +3,38 @@ Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 
 # 2026.04
+https://arxiv.org/pdf/2604.09082  
+Optical identification of the FASHI sources: toward the extended Local Volume
+Aleksandra E. Nazarova, Dmitry I. Makarov, Igor D. Karachentsev, Chuan-Peng Zhang, Maksim I. Chazov, Ming Zhu
+We extracted a list of 662 nearby (within ∼16 Mpc) HI-detection sources from FASHI, the new optical observation led to the discovery of 71 new dwarf galaxies. All of them are dwarf irregular galaxies with ongoing star formation. 
+
+https://arxiv.org/pdf/2604.09353  
+Constraining the Molecular Kennicutt-Schmidt Relation with Multi-Transition CO Observations of Nearby Galaxies  
+Victoria G. G. Samboco, Ryan P. Keenan  
+a uniform sample of 36 nearby galaxies from the AMISS survey, focusing on the CO(1-0), CO(2-1), and CO(3-2) transitions. e derive the slope, scatter, and intercept of the ΣSFR-ΣCO relation for each transition. We find power-law slopes of 1.26, 1.14, and 1.07 for CO(1-0), CO(2-1), and CO(3-2), respectively, consistent with a trend toward increasingly linear star formation relations at higher-J transitions. 
+
+https://arxiv.org/pdf/2604.07450   
+The Structure of Molecular Gas in PHANGS-ALMA Galaxies: Cloud Spacing, Two-Point Correlation and Stacked Intensity Profiles  
+Hao He, Adam Leroy, Erik Rosolowsky, Annie Hughes, Jiayi Sun, Joshua Machado, Frank Bigiel, and et al.  
+
+https://arxiv.org/pdf/2604.07440  
+The assembly and fate of a giant disc galaxy in a protocluster at z=3  
+Francesca Rizzo, Pavel E. Mancera Piña, Gabriele Pezzulli, Giulia Despali  
+RecentJWSTobservationsrevealedtwomassive(𝑀★ ≳ 1011 𝑀⊙),unexpectedlylargespiralgalaxiesat𝑧∼3,bothinoverdense
+environments. We focus on one of these, ADF22.1 at 𝑧 = 3.09, which hosts an active galactic nucleus (AGN), exploiting its
+extended [CII] emission (∼30 kpc in diameter) with high-resolution observations from the Atacama Large Millimetre Array
+and JWST. We find a flat outer rotation curve reaching∼530 kms−1, and perform, for the first time for a system of this type,
+a rotation-curve decomposition. 
+
+https://arxiv.org/pdf/2604.05532    
+WALLABY pilot survey: HI depletion times within the stellar discs of nearby galaxies  
+Seona Lee, Barbara Catinella, Tobias Westmeier, Luca Cortese, Lister Staveley-Smith, Federico Lelli, O. Ivy Wong and et al.  
+Using841gas-richgalaxiesfromtheWidefieldASKAPL-bandLegacy All-sky Blind Survey (WALLABY) pilot observations, we investigate how Hi depletion time and its scaling relations change when Hi and star formation are both confined to the stellar disc (𝑅25, the isophotal radius at 25 mag arcsec−2 in i-band). We find that depletion times within this region are on average 1.4 Gyr shorter than global values, though some remain very long, indicating that a substantial fraction of Hi remains inactive for star formation.
+
+https://arxiv.org/pdf/2604.05479  
+One sightline, many systems: a FLASH discovery of HI towards scintillating quasar PKS 0405-385  
+E. F. Kerrison, H. Yoon, E. M. Sadler, Y. Kang, P. G. Edwards, A. Tuntsov and et al.  
+We report the discovery of an intervening 21\,cm absorption line at z = 0.882 towards the z = 1.284 quasar PKS 0405-385, identified in the First Large Absorption Survey in HI (FLASH).
 
 # 2026.03  
 https://arxiv.org/pdf/2603.27097  
@@ -4566,4 +4598,4 @@ E.-D. Paspaliaris1, 2, E. M. Xilouris et al.
 * https://arxiv.org/pdf/2209.12199.pdf
 RC100: Rotation Curves of 100 Massive Star-Forming Galaxies at z=0.6-2.5 Reveal Little Dark Matter on Galactic Scales
 A. Nestor Shachar1, S.H. Price2, N.M. Förster Schreiber2, R. Genzel et al.
-We analyze Hα or CO rotation curves (RCs) extending out to several galaxy effe
+We analyze Hα or CO rotation curves (RCs) extending out to several 
