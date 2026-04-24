@@ -3,6 +3,11 @@ Post on interesting papers daily, mainly focusing on my interests.
 ★★: quite important and have read carefully
 
 # 2026.04
+https://arxiv.org/pdf/2604.11892  
+A Post-starburst Galaxy Undergoing Ram-pressure Stripping at Redshift 3.06  
+Mingyu Li, Zheng Cai, Bjorn H. C. Emonts, Fengwu Sun, Ming Sun, Fuyan Bian, Zihao Li, Xiaojing Lin and et al.  
+Here, we utilize JWST and ALMA observations to present direct evidence of RPS in the post-starburst galaxy A2744-JF-z3, residing in a galaxy group at redshift 3.06, the earliest such detection to date. highlighting RPS as a previously overlooked decisive pathway to rapid quenching in nascent groups and protoclusters in the early Universe.
+
 https://arxiv.org/pdf/2604.09082  
 Optical identification of the FASHI sources: toward the extended Local Volume
 Aleksandra E. Nazarova, Dmitry I. Makarov, Igor D. Karachentsev, Chuan-Peng Zhang, Maksim I. Chazov, Ming Zhu
@@ -4563,39 +4568,4 @@ we report a new configuration in two galaxies where both contain two gas disks m
 
 https://arxiv.org/pdf/2209.15235.pdf
 Ram Pressure Stripping and ISM disc Truncation : Prediction vs. Observation
-Seona Lee1, Yun-Kyeong Sheen2, Hyein Yoon1,3,4, Yara Jaffé5 and Aeree Chung1
-
-https://arxiv.org/pdf/2210.01556.pdf
-Nuclear star cluster formation in star-forming dwarf galaxies⋆ Katja Fahrion⋆⋆,1, Teodora-Elena Bulichi et al.
-we present the first spectroscopic analysis of a sample of nine nucleated late-type dwarf galaxies with the aim of identifying the dominant NSC formation pathway.  The NSCs of the most massive galaxies in our sample show significant contributions from young and enriched populations that indicate additional mass growth through central star formation.
-
-https://arxiv.org/pdf/2210.01140.pdf
-Optimized Photometric Redshifts for the Cosmic Assembly Near-Infrared Deep Extragalactic Legacy Survey (CANDELS)
-Dritan Kodra,1, 2 Brett H. Andrews,1, 2 Jeffrey A. Newman et al.
-We present the first comprehensive release of photometric redshifts (photo-𝑧’s) from the Cosmic Assembly Near-Infrared Deep Extragalactic Legacy Survey (CANDELS) team.
-
-https://arxiv.org/pdf/2210.01982.pdf
-The correlation between WISE 12 𝜇m emission and molecular gas tracers on sub-kpc scales in nearby star-forming galaxies
-Yang Gao,1 Qing-Hua Tan,1 Yu Gao,2, 1 Min Fang,1 Ryan Chown,3 Qian Jiao,4, 1 and Chun-Sheng Luo
-We complement the MALATANG sample of dense gas in nearby galaxies with archival observations of 12CO and its isotopologues to determine scaling relations between WISE 12 𝜇m emission and molecular gas tracers at sub-kiloparsec scales. WISE 12 𝜇m emission can be used to trace total molecular gas instead of dense molecular gas.
-
-https://arxiv.org/pdf/2210.02818.pdf
-Outflows Driven by Direct and Reprocessed Radiation Pressure in Massive Star Clusters
-Shyam H. Menon ,1★ Christoph Federrath ,1,2† Mark R. Krumholz 
-
-# 2022.09
-
-* https://arxiv.org/pdf/2209.14677.pdf
-Tracing the Giant Outer Halo of the Mysterious Massive Disk Galaxy M104 I. Photometry of the Extended Globular Cluster Systems∗
-Jisu Kang,1 Myung Gyoon Lee,1 In Sung Jang et al.
-M104 (NGC 4594, the Sombrero galaxy) is a mysterious massive early-type galaxy that shows a dominant bulge and a prominent disk. we detect a large number of globular clusters (GCs) found out to R ≈ 35′ (∼ 100 kpc). The color distribution of these GCs shows two subpopulations: a blue (metal-poor) system and a red (metal-rich) system.  Our results imply that the metal-rich inner halo of M104 formed first via major mergers, and the metal-poor outer halo grew via numerous minor mergers.
-
-* https://arxiv.org/pdf/2209.13437.pdf
-Star-forming early- and quiescent late-type galaxies in the local Universe
-E.-D. Paspaliaris1, 2, E. M. Xilouris et al.
- We find that about 47% of E/S0 galaxies in our sample show ongoing star-formation activity and 8% of late-type galaxies are quiescent. star-forming galaxies preferably reside in lower-density environments compared to the quiescent ones, which exhibit a higher percentage of sources being members of groups.
-
-* https://arxiv.org/pdf/2209.12199.pdf
-RC100: Rotation Curves of 100 Massive Star-Forming Galaxies at z=0.6-2.5 Reveal Little Dark Matter on Galactic Scales
-A. Nestor Shachar1, S.H. Price2, N.M. Förster Schreiber2, R. Genzel et al.
-We analyze Hα or CO rotation curves (RCs) extending out to several 
+Seona Lee1, Yun-Kyeong Sheen2, Hy
